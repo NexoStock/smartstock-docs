@@ -1260,7 +1260,7 @@ Las tareas se identifican como T-TS##.# (Technical Stories), T-SH3.# (setup comp
 | 3 | TS-REV | Revisión cruzada | T-REV3.2 | Review IAM PR | Revisar PR de IAM. | 2 | Vizcarra Mamani, Candy Milagros (@candyvizz) | Done |
 | 3 | TS-SH | Soporte técnico | T-SH3.1 | Backend repository and base | Repo smartstock-backend, ramas, Initializr, pom (Java 27, Boot 4.1.1), shared, Result, i18n, perfiles local/prod. | 6 | Vizcarra Mamani, Candy Milagros (@candyvizz) | Done |
 | 3 | TS-SH | Soporte técnico | T-SH3.2 | Dockerfile and CI | Dockerfile Java 27, perfil prod, CI con Java 27. | 5 | Crispin Valdivia, Angel Gabriel (@FaureGalliard) | Done |
-| 3 | TS-SH | Soporte técnico | T-SH3.3 | Deploy Web Services and MySQL | Render (Docker) + Railway, variables, CORS, health; nivel 1 parcial; versiones v1.0.0, v1.1.0 y v1.1.1. | 8 | Crispin Valdivia, Angel Gabriel (@FaureGalliard) | Done |
+| 3 | TS-SH | Soporte técnico | T-SH3.3 | Despliegue de Web Services y MySQL | Railway (Docker y MySQL), variables, CORS, health; nivel 1 parcial; versiones v1.0.0, v1.1.0 y v1.1.1. | 8 | Crispin Valdivia, Angel Gabriel (@FaureGalliard) | Done |
 | 3 | TS-SH | Soporte técnico | T-SH3.4 | Business rule tests | JUnit del motor de stock y reglas; ventas concurrentes contra MySQL. | 4 | Tuesta Girón, Kiara Lucia (@kitu05g) | Done |
 
 *Nota.* Elaboración propia. Todas las tareas cerraron en Done. El sprint sumó 164 horas estimadas (Ángel 31, Candy 37, Kiara 33, Leo 36 y Lore 27), de las cuales 28 corresponden a Alertas y Ventas. Los commits de la Tabla 50 respaldan su implementación. Quedan sin verificar las horas efectivas por tarea y la entrega de notificaciones por correo y WhatsApp en producción.
@@ -1659,13 +1659,13 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
-Durante el Sprint 3 el alcance de despliegue incluyó los Web Services, la base de datos y la conexión de la Frontend Web Application con la API real. Los Web Services (Spring Boot, Java 27) se empaquetaron con un Dockerfile multi-stage y se desplegaron en Railway con el perfil `prod`, que recibe su configuración por variables de entorno. La base de datos MySQL se alojó en (completar - ANGEL: Railway o Aiven) y su esquema, de 16 tablas, se creó mediante (completar - ANGEL: cómo se crearon las tablas, porque el perfil prod usa `ddl-auto=validate` y no las crea solo). La Frontend Web Application y el Landing Page continúan publicados en GitHub Pages; el frontend se actualizó para consumir la API desplegada cambiando la dirección base del servicio (`apiBaseUrl`). Las actividades de despliegue fueron:
+Durante el Sprint 3 el alcance de despliegue incluyó los Web Services, la base de datos y la conexión de la Frontend Web Application con la API real. Los Web Services (Spring Boot, Java 27) se empaquetaron con un Dockerfile *multi-stage* y se desplegaron en Railway con el perfil `prod`, que recibe su configuración por variables de entorno. La base de datos MySQL se alojó también en Railway. Su esquema, de 15 tablas, lo generó Hibernate al arrancar la aplicación: el perfil `prod` define `ddl-auto=validate` y el proyecto no incluye scripts de migración, por lo que en Railway se sobrescribió ese valor con la variable `SPRING_JPA_HIBERNATE_DDL_AUTO=update`. La Frontend Web Application y el Landing Page continúan publicados en GitHub Pages; el frontend se actualizó para consumir la API desplegada cambiando la dirección base del servicio (`apiBaseUrl`). Las actividades de despliegue fueron:
 
-1. Empaquetar los Web Services con Docker y publicarlos en Railway, disponibles en `https://smartstock-backend-production-36b6ce8c.up.railway.app`, con la documentación de Swagger UI en la ruta `/swagger-ui/index.html`.
-2. Alojar la base de datos MySQL en (completar - ANGEL) y crear sus 16 tablas.
+1. Empaquetar los Web Services con Docker y publicarlos en Railway, disponibles en `https://smartstock-backend-production-df40118a.up.railway.app`, con la documentación de Swagger UI en la ruta `/swagger-ui/index.html`.
+2. Alojar la base de datos MySQL en Railway y generar sus 15 tablas.
 3. Configurar en Railway las variables de entorno del perfil `prod` (base de datos, clave JWT, orígenes permitidos de CORS, correo y WhatsApp), sin publicar sus valores.
-4. Verificar el servicio con el health check `/actuator/health` y con la ejecución del flujo de integración continua en GitHub Actions (compilación, pruebas con MySQL y construcción de la imagen Docker).
-5. Actualizar la Frontend Web Application para que consuma la API desplegada y publicarla en GitHub Pages, disponible en (completar - ANGEL: dirección del frontend, como texto simple).
+4. Verificar el servicio con Swagger UI, con una ruta protegida (sin y con token JWT) y con el flujo de integración continua en GitHub Actions (compilación, pruebas con MySQL y construcción de la imagen Docker).
+5. Actualizar la Frontend Web Application para que consuma la API desplegada y publicarla en GitHub Pages, disponible en `https://nexostock.github.io/smartstock-frontend/`.
 
 **Tabla 53**
 
@@ -1673,51 +1673,57 @@ Durante el Sprint 3 el alcance de despliegue incluyó los Web Services, la base 
 
 | **Producto** | **Repositorio** | **URL desplegada** | **Versión** | **Estado** |
 |---|---|---|---|---|
-| Web Services (Spring Boot) | NexoStock/smartstock-backend | `https://smartstock-backend-production-36b6ce8c.up.railway.app` (documentación: `/swagger-ui/index.html`) | v1.1.1 | Desplegado (Railway) |
-| Base de datos MySQL | NexoStock/smartstock-backend | (completar - ANGEL: servicio y plataforma, sin host ni credenciales) | (completar - ANGEL: versión de MySQL) | (completar - ANGEL: Running) |
-| Frontend Web Application | NexoStock/smartstock-frontend | (completar - ANGEL: dirección en GitHub Pages) | (completar - ANGEL) | Desplegado (GitHub Pages) |
+| Web Services (Spring Boot) | NexoStock/smartstock-backend | `https://smartstock-backend-production-df40118a.up.railway.app` (documentación: `/swagger-ui/index.html`) | v1.1.1 | Desplegado (Railway) |
+| Base de datos MySQL | NexoStock/smartstock-backend | MySQL en Railway (sin acceso público documentado) | Versión administrada por Railway | En funcionamiento (los Web Services registran y consultan datos) |
+| Frontend Web Application | NexoStock/smartstock-frontend | `https://nexostock.github.io/smartstock-frontend/` | v1.1.0 | Desplegado (GitHub Pages) |
 
 *Nota.* Elaboración propia
 
 **Figura 262**
 
-*Backend API de SmartStock desplegado en Railway*
+*Web Services de SmartStock en ejecución en Railway*
 
-(completar - ANGEL)
+![Swagger UI servido desde Railway](../assets/chapter-5/tb2-265a.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 263**
 
-*Servicio de base de datos MySQL creado (sin mostrar host ni credenciales)*
+*Persistencia de datos en la base MySQL desplegada*
 
-(completar - ANGEL)
+![Consulta de productos guardados en la base de datos](../assets/chapter-5/tb2-a13-con-jwt.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 264**
 
-*Tablas del esquema de SmartStock creadas en la base de datos*
+*Tablas del esquema de SmartStock*
 
-(completar - ANGEL)
+`accounts`, `alerts`, `businesses`, `movements`, `notification_channels`, `outbound_messages`, `password_reset_tokens`, `products`, `purchase_items`, `purchases`, `sale_items`, `sales`, `sensor_readings`, `sensors`, `suppliers`.
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia. Lista de las 15 tablas que genera el modelo de datos, obtenida en una base MySQL 8.4 de pruebas.
 
 **Figura 265**
 
-*Verificación del despliegue: respuesta de `/actuator/health` y documentación en `/swagger-ui/index.html`*
+*Verificación del despliegue: Swagger UI en `/swagger-ui/index.html` y documento OpenAPI en `/v3/api-docs`*
 
-(completar - ANGEL)
+**(a) Swagger UI**
 
-*Nota.* Elaboración propia
+![(a) Swagger UI](../assets/chapter-5/tb2-265a.png)
+
+**(b) Documento OpenAPI**
+
+![(b) Documento OpenAPI](../assets/chapter-5/tb2-265b.png)
+
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 266**
 
 *Ejecución del workflow de integración continua en GitHub Actions: compilación, pruebas y construcción de la imagen Docker*
 
-(completar - ANGEL)
+![Workflow de integración continua del release 1.1.1](../assets/chapter-5/tb2-266.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia. Ejecución del 13/11/2026 sobre la rama main (release v1.1.1).
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
