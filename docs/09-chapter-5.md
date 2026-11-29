@@ -93,7 +93,8 @@ A continuación se detallan los productos de software que utilizan los miembros 
 | Producto | Propósito de uso en el proyecto | Ruta |
 | --- | --- | --- |
 | GitHub Pages | Publicación del sitio web estático correspondiente al Landing Page. |`https://pages.github.com`|
-| Vercel | Despliegue continuo de la Frontend Web Application (Angular), con integración directa a GitHub para actualizar automáticamente cada nueva versión. |`https://vercel.com`|
+| GitHub Actions | Construcción y publicación de la Frontend Web Application (Angular) en GitHub Pages, y ejecución de la integración continua de los Web Services. | `https://github.com/features/actions` |
+| Render | Publicación de la Fake API (json-server) utilizada en el Sprint 2. | `https://render.com` |
 | Railway | Despliegue de los Web Services (Spring Boot) y de la base de datos MySQL administrada utilizada para su persistencia. |`https://railway.app`|
 | Git | Sistema de control de versiones utilizado localmente por cada miembro del equipo. |`https://git-scm.com/downloads`|
 
@@ -111,8 +112,8 @@ El equipo utiliza GitHub como plataforma de alojamiento y Git como sistema de co
 | --- | --- |
 | Project Report |`https://github.com/NexoStock/smartstock-docs`|
 | Landing Page |`https://github.com/NexoStock/smartstock-landing-page`|
-| Frontend Web Application | Pendiente de creación. |
-| Web Services | Pendiente de creación. En este repositorio se incluye el proyecto junto con los archivos de pruebas, tanto unitarias como de integración y aceptación. |
+| Frontend Web Application | `https://github.com/NexoStock/smartstock-frontend` |
+| Web Services | `https://github.com/NexoStock/smartstock-backend` |
 
 *Nota. Elaboración propia.*
 
