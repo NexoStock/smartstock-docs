@@ -185,11 +185,9 @@ El equipo adopta la nomenclatura en inglés para todos los lenguajes utilizados 
 
 ### 5.1.4. Software Deployment Configuration
 
-Aquí ya hay evidencia real del Sprint 2, así que Frontend y la Fake API sí se pueden documentar. Los Web Services los dejo como pendientes, igual que en tu 5.1.2. Esto corrige tu Tabla 26 y la sección 5.1.4.
+El despliegue de SmartStock comprende tres productos: el Landing Page y la Frontend Web Application en GitHub Pages, y los Web Services con su base de datos MySQL en Railway.
 
 #### Landing Page
-
-Esta parte queda igual. Es correcta y coincide con tu Sprint 1 y 2:
 
 El Landing Page se publica como sitio web estático en GitHub Pages, a partir del repositorio correspondiente de la organización NexoStock. Los pasos de configuración son los siguientes:
 
@@ -200,7 +198,7 @@ El Landing Page se publica como sitio web estático en GitHub Pages, a partir de
 
 El Landing Page se encuentra desplegado y accesible públicamente en el siguiente URL:
 
-`https://github.com/NexoStock/smartstock-landing-page.git`
+`https://nexostock.github.io/smartstock-landing-page/`
 
 Al no requerir el sitio un proceso de construcción, GitHub Pages publica directamente el contenido de la rama main, de modo que cada integración de una release branch a dicha rama genera una nueva versión publicada sin pasos adicionales.
 La figura 200 muestra la configuración del repositorio, con main como rama por defecto y develop como rama de integración, conforme a GitFlow.
@@ -221,17 +219,30 @@ La Frontend Web Application se publica en GitHub Pages mediante GitHub Actions, 
 
 2. Crear el workflow `deploy.yml` («Deploy to GitHub Pages»), que al integrar en la rama `main` ejecuta un job `build` (Node 22, `npm ci` y `ng build` con `--base-href /smartstock-frontend/`, además de copiar `index.html` como `404.html` para el enrutamiento) y un job `deploy`.
 
-3. Configurar la URL base del RESTful API en `apiBaseUrl`, dentro de `src/environments/environment.ts`, según el ambiente. Mientras no exista el backend real, apunta a la Fake API.
+3. Configurar la URL base del RESTful API en `apiBaseUrl`, dentro de `src/environments/environment.ts`, según el ambiente. En el Sprint 2 apuntaba a la Fake API; desde el Sprint 3 apunta a los Web Services desplegados en Railway.
 
 4. Integrar la versión a publicar en `main` mediante una release branch, etiquetarla con Semantic Versioning y verificar la URL pública.
 
-La Frontend Web Application se encuentra desplegada y accesible públicamente en el siguiente URL:`https://github.com/NexoStock/smartstock-frontend.git`
+La Frontend Web Application se encuentra desplegada y accesible públicamente en el siguiente URL: `https://nexostock.github.io/smartstock-frontend/`
 
 Como json-server no corre en GitHub Pages, la Fake API se publicó como Web Service de Node en Render (plan gratuito), desde la rama main del repositorio smartstock-frontend, con el comando de inicio node server/server.js --simulate y la variable NODE_VERSION=22. Su URL es `https://smartstock-fake-api-angular.onrender.com`
 
 #### Web Services
 
-Los Web Services (Spring Boot) se despliegan a partir del Sprint 3. Los pasos de construcción, despliegue, configuración de variables de entorno y de la conexión a la base de datos, y la publicación de la documentación OpenAPI mediante Swagger se documentan en la sección 5.2.3.7.
+Los Web Services (Spring Boot, Java 27) se despliegan en Railway desde el Sprint 3, a partir del repositorio `smartstock-backend`. El Dockerfile es *multi-stage*: una primera etapa con `eclipse-temurin:27-jdk` descarga las dependencias y empaqueta la aplicación con Maven Wrapper; la segunda, con `eclipse-temurin:27-jre`, ejecuta solo el archivo JAR con un usuario sin privilegios de administrador y activa el perfil `prod`. Los pasos de configuración son los siguientes:
+
+1. Integrar en la rama `main` la versión a desplegar y etiquetarla con Semantic Versioning.
+2. En Railway, crear un proyecto con un servicio de base de datos MySQL.
+3. Agregar un servicio desde el repositorio `NexoStock/smartstock-backend`, rama `main`; Railway construye la imagen a partir del Dockerfile.
+4. Configurar las variables de entorno del servicio, sin guardar sus valores en el repositorio: conexión a la base de datos (`SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD`), `SPRING_JPA_HIBERNATE_DDL_AUTO`, `JWT_SECRET`, `CORS_ALLOWED_ORIGINS`, `PUBLIC_API_URL`, `PORT`, `SPRINGDOC_API_DOCS_ENABLED` y `SPRINGDOC_SWAGGER_UI_ENABLED`. El envío de correo y de WhatsApp se configura con las variables propias de cada proveedor.
+5. Generar el dominio público del servicio.
+6. Verificar que la documentación abra por HTTPS y que una ruta protegida responda 401 sin token JWT.
+
+Los Web Services se encuentran desplegados en el siguiente URL: `https://smartstock-backend-production-df40118a.up.railway.app`
+
+Swagger UI: `https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html`
+
+Documento OpenAPI: `https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs`
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
