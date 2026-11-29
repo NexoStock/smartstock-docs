@@ -93,8 +93,8 @@ A continuación se detallan los productos de software que utilizan los miembros 
 | Producto | Propósito de uso en el proyecto | Ruta |
 | --- | --- | --- |
 | GitHub Pages | Publicación del sitio web estático correspondiente al Landing Page. |`https://pages.github.com`|
-| GitHub Actions | Construcción y publicación de la Frontend Web Application (Angular) en GitHub Pages, y ejecución de la integración continua de los Web Services. | `https://github.com/features/actions` |
-| Render | Publicación de la Fake API (json-server) utilizada en el Sprint 2. | `https://render.com` |
+| GitHub Actions | Construcción y publicación de la Frontend Web Application (Angular) en GitHub Pages, y ejecución de la integración continua de los Web Services. | <https://github.com/features/actions> |
+| Render | Publicación de la Fake API (json-server) utilizada en el Sprint 2. | <https://render.com> |
 | Railway | Despliegue de los Web Services (Spring Boot) y de la base de datos MySQL administrada utilizada para su persistencia. |`https://railway.app`|
 | Git | Sistema de control de versiones utilizado localmente por cada miembro del equipo. |`https://git-scm.com/downloads`|
 
@@ -112,8 +112,8 @@ El equipo utiliza GitHub como plataforma de alojamiento y Git como sistema de co
 | --- | --- |
 | Project Report |`https://github.com/NexoStock/smartstock-docs`|
 | Landing Page |`https://github.com/NexoStock/smartstock-landing-page`|
-| Frontend Web Application | `https://github.com/NexoStock/smartstock-frontend` |
-| Web Services | `https://github.com/NexoStock/smartstock-backend` |
+| Frontend Web Application | <https://github.com/NexoStock/smartstock-frontend> |
+| Web Services | <https://github.com/NexoStock/smartstock-backend> |
 
 *Nota. Elaboración propia.*
 
@@ -198,7 +198,7 @@ El Landing Page se publica como sitio web estático en GitHub Pages, a partir de
 
 El Landing Page se encuentra desplegado y accesible públicamente en el siguiente URL:
 
-`https://nexostock.github.io/smartstock-landing-page/`
+<https://nexostock.github.io/smartstock-landing-page/>
 
 Al no requerir el sitio un proceso de construcción, GitHub Pages publica directamente el contenido de la rama main, de modo que cada integración de una release branch a dicha rama genera una nueva versión publicada sin pasos adicionales.
 La figura 200 muestra la configuración del repositorio, con main como rama por defecto y develop como rama de integración, conforme a GitFlow.
@@ -223,7 +223,7 @@ La Frontend Web Application se publica en GitHub Pages mediante GitHub Actions, 
 
 4. Integrar la versión a publicar en `main` mediante una release branch, etiquetarla con Semantic Versioning y verificar la URL pública.
 
-La Frontend Web Application se encuentra desplegada y accesible públicamente en el siguiente URL: `https://nexostock.github.io/smartstock-frontend/`
+La Frontend Web Application se encuentra desplegada y accesible públicamente en el siguiente URL: <https://nexostock.github.io/smartstock-frontend/>
 
 Como json-server no corre en GitHub Pages, la Fake API se publicó como Web Service de Node en Render (plan gratuito), desde la rama main del repositorio smartstock-frontend, con el comando de inicio node server/server.js --simulate y la variable NODE_VERSION=22. Su URL es `https://smartstock-fake-api-angular.onrender.com`
 
@@ -238,11 +238,11 @@ Los Web Services (Spring Boot, Java 27) se despliegan en Railway desde el Sprint
 5. Generar el dominio público del servicio.
 6. Verificar que la documentación abra por HTTPS y que una ruta protegida responda 401 sin token JWT.
 
-Los Web Services se encuentran desplegados en el siguiente URL: `https://smartstock-backend-production-df40118a.up.railway.app`
+Los Web Services se encuentran desplegados en el siguiente URL: <https://smartstock-backend-production-df40118a.up.railway.app>
 
-Swagger UI: `https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html`
+Swagger UI: <https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html>
 
-Documento OpenAPI: `https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs`
+Documento OpenAPI: <https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs>
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
@@ -1460,7 +1460,7 @@ Al intentar vincular un sensor que ya está en uso, la aplicación rechaza la op
 
 En el Sprint 3 el equipo documentó con OpenAPI los endpoints de los Web Services de SmartStock, que se visualizan mediante Swagger UI (springdoc), con las anotaciones @Operation y @ApiResponses en cada controlador. Las rutas protegidas exigen el token JWT en la cabecera Authorization y cada negocio solo accede a sus propios datos. Los errores se devuelven con un código y un mensaje en inglés o en español, según el encabezado Accept-Language, sin mostrar el stack trace. En el contexto IAM se probaron los casos de registro (201 y 409) y de inicio de sesión (200 y 400) con datos de muestra.
 Repositorio de Web Services: github.com/NexoStock/smartstock-backend
-Documentación desplegada (Swagger UI):`https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html`
+Documentación desplegada (Swagger UI):<https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html>
 Documentación local (Swagger UI): localhost:8080/swagger-ui.html
 Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
@@ -1661,11 +1661,11 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 Durante el Sprint 3 el alcance de despliegue incluyó los Web Services, la base de datos y la conexión de la Frontend Web Application con la API real. Los Web Services (Spring Boot, Java 27) se empaquetaron con un Dockerfile *multi-stage* y se desplegaron en Railway con el perfil `prod`, que recibe su configuración por variables de entorno. La base de datos MySQL se alojó también en Railway. Su esquema, de 15 tablas, lo generó Hibernate al arrancar la aplicación: el perfil `prod` define `ddl-auto=validate` y el proyecto no incluye scripts de migración, por lo que en Railway se sobrescribió ese valor con la variable `SPRING_JPA_HIBERNATE_DDL_AUTO=update`. La Frontend Web Application y el Landing Page continúan publicados en GitHub Pages; el frontend se actualizó para consumir la API desplegada cambiando la dirección base del servicio (`apiBaseUrl`). Las actividades de despliegue fueron:
 
-1. Empaquetar los Web Services con Docker y publicarlos en Railway, disponibles en `https://smartstock-backend-production-df40118a.up.railway.app`, con la documentación de Swagger UI en la ruta `/swagger-ui/index.html`.
+1. Empaquetar los Web Services con Docker y publicarlos en Railway, disponibles en <https://smartstock-backend-production-df40118a.up.railway.app>, con la documentación de Swagger UI en la ruta `/swagger-ui/index.html`.
 2. Alojar la base de datos MySQL en Railway y generar sus 15 tablas.
 3. Configurar en Railway las variables de entorno del perfil `prod` (base de datos, clave JWT, orígenes permitidos de CORS, correo y WhatsApp), sin publicar sus valores.
 4. Verificar el servicio con Swagger UI, con una ruta protegida (sin y con token JWT) y con el flujo de integración continua en GitHub Actions (compilación, pruebas con MySQL y construcción de la imagen Docker).
-5. Actualizar la Frontend Web Application para que consuma la API desplegada y publicarla en GitHub Pages, disponible en `https://nexostock.github.io/smartstock-frontend/`.
+5. Actualizar la Frontend Web Application para que consuma la API desplegada y publicarla en GitHub Pages, disponible en <https://nexostock.github.io/smartstock-frontend/>.
 
 **Tabla 53**
 
@@ -1673,9 +1673,9 @@ Durante el Sprint 3 el alcance de despliegue incluyó los Web Services, la base 
 
 | **Producto** | **Repositorio** | **URL desplegada** | **Versión** | **Estado** |
 |---|---|---|---|---|
-| Web Services (Spring Boot) | NexoStock/smartstock-backend | `https://smartstock-backend-production-df40118a.up.railway.app` (documentación: `/swagger-ui/index.html`) | v1.1.1 | Desplegado (Railway) |
+| Web Services (Spring Boot) | NexoStock/smartstock-backend | <https://smartstock-backend-production-df40118a.up.railway.app> (documentación: `/swagger-ui/index.html`) | v1.1.1 | Desplegado (Railway) |
 | Base de datos MySQL | NexoStock/smartstock-backend | MySQL en Railway (sin acceso público documentado) | Versión administrada por Railway | En funcionamiento (los Web Services registran y consultan datos) |
-| Frontend Web Application | NexoStock/smartstock-frontend | `https://nexostock.github.io/smartstock-frontend/` | v1.1.0 | Desplegado (GitHub Pages) |
+| Frontend Web Application | NexoStock/smartstock-frontend | <https://nexostock.github.io/smartstock-frontend/> | v1.1.0 | Desplegado (GitHub Pages) |
 
 *Nota.* Elaboración propia
 
@@ -1832,9 +1832,9 @@ Los identificadores N y T corresponden a las tareas del plan TB2. Las validacion
 
 En el Sprint 4 se dejó disponible en producción la documentación OpenAPI de los Web Services. El perfil `prod` habilita Swagger UI y el documento OpenAPI, y usa las cabeceras que envía el proxy de Railway para publicar la dirección HTTPS. La documentación es de consulta pública, pero las operaciones de negocio siguen exigiendo el token JWT: una solicitud sin token recibe 401. La recepción de lecturas de los sensores se autentica con la cabecera `X-Device-Key`.
 
-Swagger UI: `https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html`
+Swagger UI: <https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html>
 
-Documento OpenAPI: `https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs`
+Documento OpenAPI: <https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs>
 
 **Tabla 64**
 
@@ -1896,9 +1896,9 @@ En el Sprint 4 se publicó la versión final de los tres productos. El Landing P
 
 | Producto | Plataforma | URL desplegada | Versión desplegada |
 | --- | --- | --- | --- |
-| Landing Page | GitHub Pages | `https://nexostock.github.io/smartstock-landing-page/` | Rama `main`, commit `00caa57` |
-| Frontend Web Application | GitHub Pages | `https://nexostock.github.io/smartstock-frontend/` | Rama `main`, commit `539c8de` |
-| Web Services | Railway | `https://smartstock-backend-production-df40118a.up.railway.app` | Rama `main`, commit `3c83df1` |
+| Landing Page | GitHub Pages | <https://nexostock.github.io/smartstock-landing-page/> | Rama `main`, commit `00caa57` |
+| Frontend Web Application | GitHub Pages | <https://nexostock.github.io/smartstock-frontend/> | Rama `main`, commit `539c8de` |
+| Web Services | Railway | <https://smartstock-backend-production-df40118a.up.railway.app> | Rama `main`, commit `3c83df1` |
 
 *Nota.* Elaboración propia
 
