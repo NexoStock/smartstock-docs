@@ -1830,7 +1830,99 @@ Los identificadores N y T corresponden a las tareas del plan TB2. Las validacion
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
+En el Sprint 4 se dejó disponible en producción la documentación OpenAPI de los Web Services. El perfil `prod` habilita Swagger UI y el documento OpenAPI, y usa las cabeceras que envía el proxy de Railway para publicar la dirección HTTPS. La documentación es de consulta pública, pero las operaciones de negocio siguen exigiendo el token JWT: una solicitud sin token recibe 401. La recepción de lecturas de los sensores se autentica con la cabecera `X-Device-Key`.
+
+Swagger UI: `https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html`
+
+Documento OpenAPI: `https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs`
+
+**Tabla 64**
+
+*Operaciones documentadas en producción por grupo*
+
+| Grupo en Swagger | Operaciones | Ruta base |
+| --- | --- | --- |
+| Authentication | 4 | `/api/auth` |
+| Products | 6 | `/api/productos` |
+| Inventory | 2 | `/api/productos/{id}` |
+| Inventory monitoring | 3 | `/api/inventario, /api/movimientos-stock` |
+| Sensors | 9 | `/api/sensores` |
+| Device readings | 1 | `/api/device-readings` |
+| Sales | 3 | `/api/ventas` |
+| Purchasing - Suppliers | 5 | `/api/proveedores` |
+| Purchasing - Purchases | 5 | `/api/compras` |
+| Alerts | 1 | `/api/alertas` |
+| Notifications | 2 | `/api/notificaciones` |
+| Notification channels | 2 | `/api/canales-notificacion` |
+| Analytics | 2 | `/api/dashboard, /api/reportes` |
+
+*Nota.* Elaboración propia
+
+**Figura 278**
+
+*Swagger UI y documento OpenAPI en producción*
+
+**(a) Swagger UI en producción**
+
+![(a) Swagger UI en producción](../assets/chapter-5/tb2-265a.png)
+
+**(b) Documento OpenAPI**
+
+![(b) Documento OpenAPI](../assets/chapter-5/tb2-265b.png)
+
+*Nota.* Elaboración propia
+
+**Figura 279**
+
+*Ruta protegida sin token JWT (401) y con token (200)*
+
+**(a) Sin token: 401**
+
+![(a) Sin token: 401](../assets/chapter-5/tb2-a13-sin-jwt.png)
+
+**(b) Con token: 200**
+
+![(b) Con token: 200](../assets/chapter-5/tb2-a13-con-jwt.png)
+
+*Nota.* Elaboración propia
+
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+En el Sprint 4 se publicó la versión final de los tres productos. El Landing Page y la Frontend Web Application se despliegan en GitHub Pages; los Web Services y la base de datos MySQL, en Railway.
+
+**Tabla 65**
+
+*Despliegue de la versión final*
+
+| Producto | Plataforma | URL desplegada | Versión desplegada |
+| --- | --- | --- | --- |
+| Landing Page | GitHub Pages | `https://nexostock.github.io/smartstock-landing-page/` | Rama `main`, commit `00caa57` |
+| Frontend Web Application | GitHub Pages | `https://nexostock.github.io/smartstock-frontend/` | Rama `main`, commit `539c8de` |
+| Web Services | Railway | `https://smartstock-backend-production-df40118a.up.railway.app` | Rama `main`, commit `3c83df1` |
+
+*Nota.* Elaboración propia
+
+**Figura 280**
+
+*Despliegue de la versión final en GitHub Pages y Railway*
+
+**(a) Landing Page**
+
+![(a) Landing Page](../assets/chapter-5/tb2-s4-landing.png)
+
+**(b) Frontend Web Application**
+
+![(b) Frontend Web Application](../assets/chapter-5/tb2-s4-frontend.png)
+
+**(c) Publicación del frontend en GitHub Pages**
+
+![(c) Publicación del frontend en GitHub Pages](../assets/chapter-5/tb2-s4-pages.png)
+
+**(d) Integración continua de los Web Services**
+
+![(d) Integración continua de los Web Services](../assets/chapter-5/tb2-s4-backend-ci.png)
+
+*Nota.* Elaboración propia
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
