@@ -1339,9 +1339,21 @@ En el Sprint 3 la Frontend Web Application Angular quedó conectada a los Web Se
 
 *Vinculación de sensor a un producto y error de sensor en uso (US04)*
 
-(completar - ANGEL)
+**(a) Sensor disponible y producto seleccionados**
 
-*Nota.* Elaboración propia
+![(a) Sensor disponible y producto seleccionados](../assets/chapter-5/tb2-240a.png)
+
+**(b) Lista de sensores tras la vinculación**
+
+![(b) Lista de sensores tras la vinculación](../assets/chapter-5/tb2-240c.png)
+
+**(c) Rechazo al elegir un sensor ya vinculado**
+
+![(c) Rechazo al elegir un sensor ya vinculado](../assets/chapter-5/tb2-240b.png)
+
+Al intentar vincular un sensor que ya está en uso, la aplicación rechaza la operación con un mensaje de error general.
+
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 241**
 
@@ -1412,7 +1424,13 @@ En el Sprint 3 la Frontend Web Application Angular quedó conectada a los Web Se
 
 *Prueba de integración: lectura de 2.0 kg en el sensor, estado en línea y discrepancia con su alerta (R20), en Swagger y en la aplicación, con fecha de la prueba*
 
-(completar - ANGEL: lectura en Swagger y estado en línea)
+**(a) Sensor en línea en Swagger, con la fecha de la lectura**
+
+![(a) Sensor en línea en Swagger, con la fecha de la lectura](../assets/chapter-5/tb2-247a.png)
+
+**(b) Sensor en línea en la aplicación**
+
+![(b) Sensor en línea en la aplicación](../assets/chapter-5/tb2-247b.png)
 
 (completar - LEO: alerta de discrepancia en la app. La imagen del archivo es una alerta LOW_STOCK, no una discrepancia R20, así que no sirve aquí.)
 
@@ -1430,7 +1448,7 @@ En el Sprint 3 la Frontend Web Application Angular quedó conectada a los Web Se
 
 En el Sprint 3 el equipo documentó con OpenAPI los endpoints de los Web Services de SmartStock, que se visualizan mediante Swagger UI (springdoc), con las anotaciones @Operation y @ApiResponses en cada controlador. Las rutas protegidas exigen el token JWT en la cabecera Authorization y cada negocio solo accede a sus propios datos. Los errores se devuelven con un código y un mensaje en inglés o en español, según el encabezado Accept-Language, sin mostrar el stack trace. En el contexto IAM se probaron los casos de registro (201 y 409) y de inicio de sesión (200 y 400) con datos de muestra.
 Repositorio de Web Services: github.com/NexoStock/smartstock-backend
-Documentación desplegada (Swagger UI):`https://smartstock-backend-production-36b6ce8c.up.railway.app/swagger-ui/index.html`
+Documentación desplegada (Swagger UI):`https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html`
 Documentación local (Swagger UI): localhost:8080/swagger-ui.html
 Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
@@ -1445,7 +1463,7 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 | `/api/auth/forgot-password` | POST | Solicita el restablecimiento de contraseña | Cuerpo: email | `{"email": "ana@bodega.pe"}` | 200 con un mensaje genérico, exista o no el correo, para no revelar qué cuentas están registradas; 400 si el correo no es válido. El token se guarda con hash y dura 1 hora. | TS04 |
 | `/api/auth/reset-password` | POST | Cambia la contraseña con el token de un solo uso | Cuerpo: token y newPassword (de 8 a 72 caracteres) | `{"token": "•••", "newPassword": "•••"}` | 200 con un mensaje de confirmación; 400 si el token es inválido, venció o ya se usó (INVALID_OR_EXPIRED_TOKEN), o si la contraseña no cumple el largo. | TS04 |
 | `/api/*` (rutas protegidas) | Todos | Exigen el token JWT | Cabecera: Authorization: Bearer token | `Authorization: Bearer •••` | 401 si falta el token o es inválido o venció. Cada negocio solo ve sus datos: si pide un recurso de otro negocio recibe 404. | TS04 |
-| `/api/device-readings/{deviceCode}` | POST | Recibe una lectura de peso del sensor | Ruta: deviceCode; cabecera: X-Device-Key; cuerpo: peso | `{"peso": 12.4}` | 201 si la lectura se guarda; 400 si el peso es inválido o la fecha es futura; 401 si falta o es incorrecta la clave X-Device-Key; 409 si la lectura está duplicada o fuera de orden. | TS01 |
+| `/api/device-readings/{deviceCode}` | POST | Recibe una lectura de peso del sensor | Ruta: deviceCode; cabecera: X-Device-Key; cuerpo: pesoKg y medidoEn (opcional) | `{"pesoKg": 12.4}` | 201 si la lectura se guarda; 400 si el peso es inválido o la fecha es futura; 401 si falta o es incorrecta la clave X-Device-Key; 409 si la lectura está duplicada o fuera de orden. | TS01 |
 | `/api/sensores` | POST | Registra un sensor | Cuerpo: código del sensor | `{"codigo": "SENSOR-001"}` | 201 con el sensor y su clave de dispositivo; 400 si el código es inválido; 409 si el código ya está registrado. | TS05 |
 | `/api/sensores` | GET | Lista los sensores del negocio con su estado | — | — | 200 con la lista de sensores y su estado de conexión. | US06 |
 | `/api/sensores/{id}` | GET | Consulta un sensor | Ruta: id | — | 200 con el sensor; 404 si no existe. | US06 y US07 |
@@ -1501,17 +1519,47 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 *Swagger de sensores: registro, listado, detalle, lecturas, vinculación, desvinculación, rotación de clave y eliminación (TS05, US04, US06 y US07)*
 
-(completar - ANGEL)
+**(a) Registro**
 
-*Nota.* Elaboración propia
+![(a) Registro](../assets/chapter-5/tb2-250a.png)
+
+**(b) Listado**
+
+![(b) Listado](../assets/chapter-5/tb2-250b.png)
+
+**(c) Detalle**
+
+![(c) Detalle](../assets/chapter-5/tb2-250c.png)
+
+**(d) Lecturas**
+
+![(d) Lecturas](../assets/chapter-5/tb2-250e.png)
+
+**(e) Vinculación**
+
+![(e) Vinculación](../assets/chapter-5/tb2-250d.png)
+
+**(f) Desvinculación**
+
+![(f) Desvinculación](../assets/chapter-5/tb2-250f.png)
+
+**(g) Rotación de clave**
+
+![(g) Rotación de clave](../assets/chapter-5/tb2-250g.png)
+
+**(h) Eliminación**
+
+![(h) Eliminación](../assets/chapter-5/tb2-250h.png)
+
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 251**
 
 *POST /api/device-readings/{deviceCode} con la cabecera X-Device-Key en Swagger (TS01)*
 
-(completar - ANGEL)
+![Lectura enviada con la cabecera X-Device-Key](../assets/chapter-5/tb2-251.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 252**
 
