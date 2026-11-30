@@ -93,7 +93,8 @@ A continuación se detallan los productos de software que utilizan los miembros 
 | Producto | Propósito de uso en el proyecto | Ruta |
 | --- | --- | --- |
 | GitHub Pages | Publicación del sitio web estático correspondiente al Landing Page. |`https://pages.github.com`|
-| Vercel | Despliegue continuo de la Frontend Web Application (Angular), con integración directa a GitHub para actualizar automáticamente cada nueva versión. |`https://vercel.com`|
+| GitHub Actions | Construcción y publicación de la Frontend Web Application (Angular) en GitHub Pages, y ejecución de la integración continua de los Web Services. | <https://github.com/features/actions> |
+| Render | Publicación de la Fake API (json-server) utilizada en el Sprint 2. | <https://render.com> |
 | Railway | Despliegue de los Web Services (Spring Boot) y de la base de datos MySQL administrada utilizada para su persistencia. |`https://railway.app`|
 | Git | Sistema de control de versiones utilizado localmente por cada miembro del equipo. |`https://git-scm.com/downloads`|
 
@@ -111,8 +112,8 @@ El equipo utiliza GitHub como plataforma de alojamiento y Git como sistema de co
 | --- | --- |
 | Project Report |`https://github.com/NexoStock/smartstock-docs`|
 | Landing Page |`https://github.com/NexoStock/smartstock-landing-page`|
-| Frontend Web Application | Pendiente de creación. |
-| Web Services | Pendiente de creación. En este repositorio se incluye el proyecto junto con los archivos de pruebas, tanto unitarias como de integración y aceptación. |
+| Frontend Web Application | <https://github.com/NexoStock/smartstock-frontend> |
+| Web Services | <https://github.com/NexoStock/smartstock-backend> |
 
 *Nota. Elaboración propia.*
 
@@ -184,11 +185,9 @@ El equipo adopta la nomenclatura en inglés para todos los lenguajes utilizados 
 
 ### 5.1.4. Software Deployment Configuration
 
-Aquí ya hay evidencia real del Sprint 2, así que Frontend y la Fake API sí se pueden documentar. Los Web Services los dejo como pendientes, igual que en tu 5.1.2. Esto corrige tu Tabla 26 y la sección 5.1.4.
+El despliegue de SmartStock comprende tres productos: el Landing Page y la Frontend Web Application en GitHub Pages, y los Web Services con su base de datos MySQL en Railway.
 
 #### Landing Page
-
-Esta parte queda igual. Es correcta y coincide con tu Sprint 1 y 2:
 
 El Landing Page se publica como sitio web estático en GitHub Pages, a partir del repositorio correspondiente de la organización NexoStock. Los pasos de configuración son los siguientes:
 
@@ -199,7 +198,7 @@ El Landing Page se publica como sitio web estático en GitHub Pages, a partir de
 
 El Landing Page se encuentra desplegado y accesible públicamente en el siguiente URL:
 
-`https://github.com/NexoStock/smartstock-landing-page.git`
+<https://nexostock.github.io/smartstock-landing-page/>
 
 Al no requerir el sitio un proceso de construcción, GitHub Pages publica directamente el contenido de la rama main, de modo que cada integración de una release branch a dicha rama genera una nueva versión publicada sin pasos adicionales.
 La figura 200 muestra la configuración del repositorio, con main como rama por defecto y develop como rama de integración, conforme a GitFlow.
@@ -220,17 +219,30 @@ La Frontend Web Application se publica en GitHub Pages mediante GitHub Actions, 
 
 2. Crear el workflow `deploy.yml` («Deploy to GitHub Pages»), que al integrar en la rama `main` ejecuta un job `build` (Node 22, `npm ci` y `ng build` con `--base-href /smartstock-frontend/`, además de copiar `index.html` como `404.html` para el enrutamiento) y un job `deploy`.
 
-3. Configurar la URL base del RESTful API en `apiBaseUrl`, dentro de `src/environments/environment.ts`, según el ambiente. Mientras no exista el backend real, apunta a la Fake API.
+3. Configurar la URL base del RESTful API en `apiBaseUrl`, dentro de `src/environments/environment.ts`, según el ambiente. En el Sprint 2 apuntaba a la Fake API; desde el Sprint 3 apunta a los Web Services desplegados en Railway.
 
 4. Integrar la versión a publicar en `main` mediante una release branch, etiquetarla con Semantic Versioning y verificar la URL pública.
 
-La Frontend Web Application se encuentra desplegada y accesible públicamente en el siguiente URL:`https://github.com/NexoStock/smartstock-frontend.git`
+La Frontend Web Application se encuentra desplegada y accesible públicamente en el siguiente URL: <https://nexostock.github.io/smartstock-frontend/>
 
 Como json-server no corre en GitHub Pages, la Fake API se publicó como Web Service de Node en Render (plan gratuito), desde la rama main del repositorio smartstock-frontend, con el comando de inicio node server/server.js --simulate y la variable NODE_VERSION=22. Su URL es `https://smartstock-fake-api-angular.onrender.com`
 
 #### Web Services
 
-Los Web Services (Spring Boot) se despliegan a partir del Sprint 3. Los pasos de construcción, despliegue, configuración de variables de entorno y de la conexión a la base de datos, y la publicación de la documentación OpenAPI mediante Swagger se documentan en la sección 5.2.3.7.
+Los Web Services (Spring Boot, Java 27) se despliegan en Railway desde el Sprint 3, a partir del repositorio `smartstock-backend`. El Dockerfile es *multi-stage*: una primera etapa con `eclipse-temurin:27-jdk` descarga las dependencias y empaqueta la aplicación con Maven Wrapper; la segunda, con `eclipse-temurin:27-jre`, ejecuta solo el archivo JAR con un usuario sin privilegios de administrador y activa el perfil `prod`. Los pasos de configuración son los siguientes:
+
+1. Integrar en la rama `main` la versión a desplegar y etiquetarla con Semantic Versioning.
+2. En Railway, crear un proyecto con un servicio de base de datos MySQL.
+3. Agregar un servicio desde el repositorio `NexoStock/smartstock-backend`, rama `main`; Railway construye la imagen a partir del Dockerfile.
+4. Configurar las variables de entorno del servicio, sin guardar sus valores en el repositorio: conexión a la base de datos (`SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD`), `SPRING_JPA_HIBERNATE_DDL_AUTO`, `JWT_SECRET`, `CORS_ALLOWED_ORIGINS`, `PUBLIC_API_URL`, `PORT`, `SPRINGDOC_API_DOCS_ENABLED` y `SPRINGDOC_SWAGGER_UI_ENABLED`. El envío de correo y de WhatsApp se configura con las variables propias de cada proveedor.
+5. Generar el dominio público del servicio.
+6. Verificar que la documentación abra por HTTPS y que una ruta protegida responda 401 sin token JWT.
+
+Los Web Services se encuentran desplegados en el siguiente URL: <https://smartstock-backend-production-df40118a.up.railway.app>
+
+Swagger UI: <https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html>
+
+Documento OpenAPI: <https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs>
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
@@ -1248,7 +1260,7 @@ Las tareas se identifican como T-TS##.# (Technical Stories), T-SH3.# (setup comp
 | 3 | TS-REV | Revisión cruzada | T-REV3.2 | Review IAM PR | Revisar PR de IAM. | 2 | Vizcarra Mamani, Candy Milagros (@candyvizz) | Done |
 | 3 | TS-SH | Soporte técnico | T-SH3.1 | Backend repository and base | Repo smartstock-backend, ramas, Initializr, pom (Java 27, Boot 4.1.1), shared, Result, i18n, perfiles local/prod. | 6 | Vizcarra Mamani, Candy Milagros (@candyvizz) | Done |
 | 3 | TS-SH | Soporte técnico | T-SH3.2 | Dockerfile and CI | Dockerfile Java 27, perfil prod, CI con Java 27. | 5 | Crispin Valdivia, Angel Gabriel (@FaureGalliard) | Done |
-| 3 | TS-SH | Soporte técnico | T-SH3.3 | Deploy Web Services and MySQL | Render (Docker) + Railway, variables, CORS, health; nivel 1 parcial; versiones v1.0.0, v1.1.0 y v1.1.1. | 8 | Crispin Valdivia, Angel Gabriel (@FaureGalliard) | Done |
+| 3 | TS-SH | Soporte técnico | T-SH3.3 | Despliegue de Web Services y MySQL | Railway (Docker y MySQL), variables, CORS, health; nivel 1 parcial; versiones v1.0.0, v1.1.0 y v1.1.1. | 8 | Crispin Valdivia, Angel Gabriel (@FaureGalliard) | Done |
 | 3 | TS-SH | Soporte técnico | T-SH3.4 | Business rule tests | JUnit del motor de stock y reglas; ventas concurrentes contra MySQL. | 4 | Tuesta Girón, Kiara Lucia (@kitu05g) | Done |
 
 *Nota.* Elaboración propia. Todas las tareas cerraron en Done. El sprint sumó 164 horas estimadas (Ángel 31, Candy 37, Kiara 33, Leo 36 y Lore 27), de las cuales 28 corresponden a Alertas y Ventas. Los commits de la Tabla 50 respaldan su implementación. Quedan sin verificar las horas efectivas por tarea y la entrega de notificaciones por correo y WhatsApp en producción.
@@ -1339,9 +1351,21 @@ En el Sprint 3 la Frontend Web Application Angular quedó conectada a los Web Se
 
 *Vinculación de sensor a un producto y error de sensor en uso (US04)*
 
-(completar - ANGEL)
+**(a) Sensor disponible y producto seleccionados**
 
-*Nota.* Elaboración propia
+![(a) Sensor disponible y producto seleccionados](../assets/chapter-5/tb2-240a.png)
+
+**(b) Lista de sensores tras la vinculación**
+
+![(b) Lista de sensores tras la vinculación](../assets/chapter-5/tb2-240c.png)
+
+**(c) Rechazo al elegir un sensor ya vinculado**
+
+![(c) Rechazo al elegir un sensor ya vinculado](../assets/chapter-5/tb2-240b.png)
+
+Al intentar vincular un sensor que ya está en uso, la aplicación rechaza la operación con un mensaje de error general.
+
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 241**
 
@@ -1412,7 +1436,13 @@ En el Sprint 3 la Frontend Web Application Angular quedó conectada a los Web Se
 
 *Prueba de integración: lectura de 2.0 kg en el sensor, estado en línea y discrepancia con su alerta (R20), en Swagger y en la aplicación, con fecha de la prueba*
 
-(completar - ANGEL: lectura en Swagger y estado en línea)
+**(a) Sensor en línea en Swagger, con la fecha de la lectura**
+
+![(a) Sensor en línea en Swagger, con la fecha de la lectura](../assets/chapter-5/tb2-247a.png)
+
+**(b) Sensor en línea en la aplicación**
+
+![(b) Sensor en línea en la aplicación](../assets/chapter-5/tb2-247b.png)
 
 (completar - LEO: alerta de discrepancia en la app. La imagen del archivo es una alerta LOW_STOCK, no una discrepancia R20, así que no sirve aquí.)
 
@@ -1430,7 +1460,7 @@ En el Sprint 3 la Frontend Web Application Angular quedó conectada a los Web Se
 
 En el Sprint 3 el equipo documentó con OpenAPI los endpoints de los Web Services de SmartStock, que se visualizan mediante Swagger UI (springdoc), con las anotaciones @Operation y @ApiResponses en cada controlador. Las rutas protegidas exigen el token JWT en la cabecera Authorization y cada negocio solo accede a sus propios datos. Los errores se devuelven con un código y un mensaje en inglés o en español, según el encabezado Accept-Language, sin mostrar el stack trace. En el contexto IAM se probaron los casos de registro (201 y 409) y de inicio de sesión (200 y 400) con datos de muestra.
 Repositorio de Web Services: github.com/NexoStock/smartstock-backend
-Documentación desplegada (Swagger UI):`https://smartstock-backend-production-36b6ce8c.up.railway.app/swagger-ui/index.html`
+Documentación desplegada (Swagger UI):<https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html>
 Documentación local (Swagger UI): localhost:8080/swagger-ui.html
 Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
@@ -1445,7 +1475,7 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 | `/api/auth/forgot-password` | POST | Solicita el restablecimiento de contraseña | Cuerpo: email | `{"email": "ana@bodega.pe"}` | 200 con un mensaje genérico, exista o no el correo, para no revelar qué cuentas están registradas; 400 si el correo no es válido. El token se guarda con hash y dura 1 hora. | TS04 |
 | `/api/auth/reset-password` | POST | Cambia la contraseña con el token de un solo uso | Cuerpo: token y newPassword (de 8 a 72 caracteres) | `{"token": "•••", "newPassword": "•••"}` | 200 con un mensaje de confirmación; 400 si el token es inválido, venció o ya se usó (INVALID_OR_EXPIRED_TOKEN), o si la contraseña no cumple el largo. | TS04 |
 | `/api/*` (rutas protegidas) | Todos | Exigen el token JWT | Cabecera: Authorization: Bearer token | `Authorization: Bearer •••` | 401 si falta el token o es inválido o venció. Cada negocio solo ve sus datos: si pide un recurso de otro negocio recibe 404. | TS04 |
-| `/api/device-readings/{deviceCode}` | POST | Recibe una lectura de peso del sensor | Ruta: deviceCode; cabecera: X-Device-Key; cuerpo: peso | `{"peso": 12.4}` | 201 si la lectura se guarda; 400 si el peso es inválido o la fecha es futura; 401 si falta o es incorrecta la clave X-Device-Key; 409 si la lectura está duplicada o fuera de orden. | TS01 |
+| `/api/device-readings/{deviceCode}` | POST | Recibe una lectura de peso del sensor | Ruta: deviceCode; cabecera: X-Device-Key; cuerpo: pesoKg y medidoEn (opcional) | `{"pesoKg": 12.4}` | 201 si la lectura se guarda; 400 si el peso es inválido o la fecha es futura; 401 si falta o es incorrecta la clave X-Device-Key; 409 si la lectura está duplicada o fuera de orden. | TS01 |
 | `/api/sensores` | POST | Registra un sensor | Cuerpo: código del sensor | `{"codigo": "SENSOR-001"}` | 201 con el sensor y su clave de dispositivo; 400 si el código es inválido; 409 si el código ya está registrado. | TS05 |
 | `/api/sensores` | GET | Lista los sensores del negocio con su estado | — | — | 200 con la lista de sensores y su estado de conexión. | US06 |
 | `/api/sensores/{id}` | GET | Consulta un sensor | Ruta: id | — | 200 con el sensor; 404 si no existe. | US06 y US07 |
@@ -1501,17 +1531,47 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 *Swagger de sensores: registro, listado, detalle, lecturas, vinculación, desvinculación, rotación de clave y eliminación (TS05, US04, US06 y US07)*
 
-(completar - ANGEL)
+**(a) Registro**
 
-*Nota.* Elaboración propia
+![(a) Registro](../assets/chapter-5/tb2-250a.png)
+
+**(b) Listado**
+
+![(b) Listado](../assets/chapter-5/tb2-250b.png)
+
+**(c) Detalle**
+
+![(c) Detalle](../assets/chapter-5/tb2-250c.png)
+
+**(d) Lecturas**
+
+![(d) Lecturas](../assets/chapter-5/tb2-250e.png)
+
+**(e) Vinculación**
+
+![(e) Vinculación](../assets/chapter-5/tb2-250d.png)
+
+**(f) Desvinculación**
+
+![(f) Desvinculación](../assets/chapter-5/tb2-250f.png)
+
+**(g) Rotación de clave**
+
+![(g) Rotación de clave](../assets/chapter-5/tb2-250g.png)
+
+**(h) Eliminación**
+
+![(h) Eliminación](../assets/chapter-5/tb2-250h.png)
+
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 251**
 
 *POST /api/device-readings/{deviceCode} con la cabecera X-Device-Key en Swagger (TS01)*
 
-(completar - ANGEL)
+![Lectura enviada con la cabecera X-Device-Key](../assets/chapter-5/tb2-251.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 252**
 
@@ -1599,13 +1659,13 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
-Durante el Sprint 3 el alcance de despliegue incluyó los Web Services, la base de datos y la conexión de la Frontend Web Application con la API real. Los Web Services (Spring Boot, Java 27) se empaquetaron con un Dockerfile multi-stage y se desplegaron en Railway con el perfil `prod`, que recibe su configuración por variables de entorno. La base de datos MySQL se alojó en (completar - ANGEL: Railway o Aiven) y su esquema, de 16 tablas, se creó mediante (completar - ANGEL: cómo se crearon las tablas, porque el perfil prod usa `ddl-auto=validate` y no las crea solo). La Frontend Web Application y el Landing Page continúan publicados en GitHub Pages; el frontend se actualizó para consumir la API desplegada cambiando la dirección base del servicio (`apiBaseUrl`). Las actividades de despliegue fueron:
+Durante el Sprint 3 el alcance de despliegue incluyó los Web Services, la base de datos y la conexión de la Frontend Web Application con la API real. Los Web Services (Spring Boot, Java 27) se empaquetaron con un Dockerfile *multi-stage* y se desplegaron en Railway con el perfil `prod`, que recibe su configuración por variables de entorno. La base de datos MySQL se alojó también en Railway. Su esquema, de 15 tablas, lo generó Hibernate al arrancar la aplicación: el perfil `prod` define `ddl-auto=validate` y el proyecto no incluye scripts de migración, por lo que en Railway se sobrescribió ese valor con la variable `SPRING_JPA_HIBERNATE_DDL_AUTO=update`. La Frontend Web Application y el Landing Page continúan publicados en GitHub Pages; el frontend se actualizó para consumir la API desplegada cambiando la dirección base del servicio (`apiBaseUrl`). Las actividades de despliegue fueron:
 
-1. Empaquetar los Web Services con Docker y publicarlos en Railway, disponibles en `https://smartstock-backend-production-36b6ce8c.up.railway.app`, con la documentación de Swagger UI en la ruta `/swagger-ui/index.html`.
-2. Alojar la base de datos MySQL en (completar - ANGEL) y crear sus 16 tablas.
+1. Empaquetar los Web Services con Docker y publicarlos en Railway, disponibles en <https://smartstock-backend-production-df40118a.up.railway.app>, con la documentación de Swagger UI en la ruta `/swagger-ui/index.html`.
+2. Alojar la base de datos MySQL en Railway y generar sus 15 tablas.
 3. Configurar en Railway las variables de entorno del perfil `prod` (base de datos, clave JWT, orígenes permitidos de CORS, correo y WhatsApp), sin publicar sus valores.
-4. Verificar el servicio con el health check `/actuator/health` y con la ejecución del flujo de integración continua en GitHub Actions (compilación, pruebas con MySQL y construcción de la imagen Docker).
-5. Actualizar la Frontend Web Application para que consuma la API desplegada y publicarla en GitHub Pages, disponible en (completar - ANGEL: dirección del frontend, como texto simple).
+4. Verificar el servicio con Swagger UI, con una ruta protegida (sin y con token JWT) y con el flujo de integración continua en GitHub Actions (compilación, pruebas con MySQL y construcción de la imagen Docker).
+5. Actualizar la Frontend Web Application para que consuma la API desplegada y publicarla en GitHub Pages, disponible en <https://nexostock.github.io/smartstock-frontend/>.
 
 **Tabla 53**
 
@@ -1613,51 +1673,57 @@ Durante el Sprint 3 el alcance de despliegue incluyó los Web Services, la base 
 
 | **Producto** | **Repositorio** | **URL desplegada** | **Versión** | **Estado** |
 |---|---|---|---|---|
-| Web Services (Spring Boot) | NexoStock/smartstock-backend | `https://smartstock-backend-production-36b6ce8c.up.railway.app` (documentación: `/swagger-ui/index.html`) | v1.1.1 | Desplegado (Railway) |
-| Base de datos MySQL | NexoStock/smartstock-backend | (completar - ANGEL: servicio y plataforma, sin host ni credenciales) | (completar - ANGEL: versión de MySQL) | (completar - ANGEL: Running) |
-| Frontend Web Application | NexoStock/smartstock-frontend | (completar - ANGEL: dirección en GitHub Pages) | (completar - ANGEL) | Desplegado (GitHub Pages) |
+| Web Services (Spring Boot) | NexoStock/smartstock-backend | <https://smartstock-backend-production-df40118a.up.railway.app> (documentación: `/swagger-ui/index.html`) | v1.1.1 | Desplegado (Railway) |
+| Base de datos MySQL | NexoStock/smartstock-backend | MySQL en Railway (sin acceso público documentado) | Versión administrada por Railway | En funcionamiento (los Web Services registran y consultan datos) |
+| Frontend Web Application | NexoStock/smartstock-frontend | <https://nexostock.github.io/smartstock-frontend/> | v1.1.0 | Desplegado (GitHub Pages) |
 
 *Nota.* Elaboración propia
 
 **Figura 262**
 
-*Backend API de SmartStock desplegado en Railway*
+*Web Services de SmartStock en ejecución en Railway*
 
-(completar - ANGEL)
+![Swagger UI servido desde Railway](../assets/chapter-5/tb2-265a.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 263**
 
-*Servicio de base de datos MySQL creado (sin mostrar host ni credenciales)*
+*Persistencia de datos en la base MySQL desplegada*
 
-(completar - ANGEL)
+![Consulta de productos guardados en la base de datos](../assets/chapter-5/tb2-a13-con-jwt.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 264**
 
-*Tablas del esquema de SmartStock creadas en la base de datos*
+*Tablas del esquema de SmartStock*
 
-(completar - ANGEL)
+`accounts`, `alerts`, `businesses`, `movements`, `notification_channels`, `outbound_messages`, `password_reset_tokens`, `products`, `purchase_items`, `purchases`, `sale_items`, `sales`, `sensor_readings`, `sensors`, `suppliers`.
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia. Lista de las 15 tablas que genera el modelo de datos, obtenida en una base MySQL 8.4 de pruebas.
 
 **Figura 265**
 
-*Verificación del despliegue: respuesta de `/actuator/health` y documentación en `/swagger-ui/index.html`*
+*Verificación del despliegue: Swagger UI en `/swagger-ui/index.html` y documento OpenAPI en `/v3/api-docs`*
 
-(completar - ANGEL)
+**(a) Swagger UI**
 
-*Nota.* Elaboración propia
+![(a) Swagger UI](../assets/chapter-5/tb2-265a.png)
+
+**(b) Documento OpenAPI**
+
+![(b) Documento OpenAPI](../assets/chapter-5/tb2-265b.png)
+
+*Nota.* Elaboración propia. Capturas del 29/11/2026 sobre la versión desplegada en producción.
 
 **Figura 266**
 
 *Ejecución del workflow de integración continua en GitHub Actions: compilación, pruebas y construcción de la imagen Docker*
 
-(completar - ANGEL)
+![Workflow de integración continua del release 1.1.1](../assets/chapter-5/tb2-266.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia. Ejecución del 13/11/2026 sobre la rama main (release v1.1.1).
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -1764,7 +1830,99 @@ Los identificadores N y T corresponden a las tareas del plan TB2. Las validacion
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
+En el Sprint 4 se dejó disponible en producción la documentación OpenAPI de los Web Services. El perfil `prod` habilita Swagger UI y el documento OpenAPI, y usa las cabeceras que envía el proxy de Railway para publicar la dirección HTTPS. La documentación es de consulta pública, pero las operaciones de negocio siguen exigiendo el token JWT: una solicitud sin token recibe 401. La recepción de lecturas de los sensores se autentica con la cabecera `X-Device-Key`.
+
+Swagger UI: <https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html>
+
+Documento OpenAPI: <https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs>
+
+**Tabla 64**
+
+*Operaciones documentadas en producción por grupo*
+
+| Grupo en Swagger | Operaciones | Ruta base |
+| --- | --- | --- |
+| Authentication | 4 | `/api/auth` |
+| Products | 6 | `/api/productos` |
+| Inventory | 2 | `/api/productos/{id}` |
+| Inventory monitoring | 3 | `/api/inventario, /api/movimientos-stock` |
+| Sensors | 9 | `/api/sensores` |
+| Device readings | 1 | `/api/device-readings` |
+| Sales | 3 | `/api/ventas` |
+| Purchasing - Suppliers | 5 | `/api/proveedores` |
+| Purchasing - Purchases | 5 | `/api/compras` |
+| Alerts | 1 | `/api/alertas` |
+| Notifications | 2 | `/api/notificaciones` |
+| Notification channels | 2 | `/api/canales-notificacion` |
+| Analytics | 2 | `/api/dashboard, /api/reportes` |
+
+*Nota.* Elaboración propia
+
+**Figura 278**
+
+*Swagger UI y documento OpenAPI en producción*
+
+**(a) Swagger UI en producción**
+
+![(a) Swagger UI en producción](../assets/chapter-5/tb2-265a.png)
+
+**(b) Documento OpenAPI**
+
+![(b) Documento OpenAPI](../assets/chapter-5/tb2-265b.png)
+
+*Nota.* Elaboración propia
+
+**Figura 279**
+
+*Ruta protegida sin token JWT (401) y con token (200)*
+
+**(a) Sin token: 401**
+
+![(a) Sin token: 401](../assets/chapter-5/tb2-a13-sin-jwt.png)
+
+**(b) Con token: 200**
+
+![(b) Con token: 200](../assets/chapter-5/tb2-a13-con-jwt.png)
+
+*Nota.* Elaboración propia
+
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+En el Sprint 4 se publicó la versión final de los tres productos. El Landing Page y la Frontend Web Application se despliegan en GitHub Pages; los Web Services y la base de datos MySQL, en Railway.
+
+**Tabla 65**
+
+*Despliegue de la versión final*
+
+| Producto | Plataforma | URL desplegada | Versión desplegada |
+| --- | --- | --- | --- |
+| Landing Page | GitHub Pages | <https://nexostock.github.io/smartstock-landing-page/> | Rama `main`, commit `00caa57` |
+| Frontend Web Application | GitHub Pages | <https://nexostock.github.io/smartstock-frontend/> | Rama `main`, commit `539c8de` |
+| Web Services | Railway | <https://smartstock-backend-production-df40118a.up.railway.app> | Rama `main`, commit `3c83df1` |
+
+*Nota.* Elaboración propia
+
+**Figura 280**
+
+*Despliegue de la versión final en GitHub Pages y Railway*
+
+**(a) Landing Page**
+
+![(a) Landing Page](../assets/chapter-5/tb2-s4-landing.png)
+
+**(b) Frontend Web Application**
+
+![(b) Frontend Web Application](../assets/chapter-5/tb2-s4-frontend.png)
+
+**(c) Publicación del frontend en GitHub Pages**
+
+![(c) Publicación del frontend en GitHub Pages](../assets/chapter-5/tb2-s4-pages.png)
+
+**(d) Integración continua de los Web Services**
+
+![(d) Integración continua de los Web Services](../assets/chapter-5/tb2-s4-backend-ci.png)
+
+*Nota.* Elaboración propia
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
