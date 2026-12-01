@@ -61,7 +61,7 @@ A continuación se detallan los productos de software que utilizan los miembros 
 | --- | --- | --- |
 | IntelliJ IDEA Ultimate | Entorno de desarrollo integrado para la implementación de los Web Services en Java con Spring Boot. Disponible mediante la JetBrains Educational License. |`https://www.jetbrains.com/idea/download`|
 | WebStorm | Entorno de desarrollo integrado para la implementación de la Frontend Web Application en Angular y del Landing Page. Disponible mediante la JetBrains Educational License. |`https://www.jetbrains.com/webstorm/download`|
-| Java Development Kit (JDK) 21 LTS | Kit de desarrollo del lenguaje Java utilizado para la implementación de los Web Services. |`https://adoptium.net/temurin/releases`|
+| Java Development Kit (JDK) 27 | Kit de desarrollo del lenguaje Java utilizado para la implementación de los Web Services. |`https://adoptium.net/temurin/releases`|
 | Spring Boot | Framework open source utilizado para la implementación del RESTful API, junto con Spring Data JPA para la persistencia. |`https://start.spring.io`|
 | Node.js y npm | Entorno de ejecución y gestor de paquetes requeridos por Angular CLI. |`https://nodejs.org/en/download`|
 | Angular CLI | Herramienta de línea de comandos para la creación, ejecución y construcción de la Frontend Web Application. |`https://angular.dev/tools/cli`|
@@ -1764,7 +1764,7 @@ En el Sprint 3 los cinco integrantes aportaron commits en el repositorio de Web 
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
-Los aspectos de este sprint son los bounded contexts del backend del Sprint 3 (IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring y Analytics & Reporting) más dos aspectos propios del cierre del producto: el despliegue y la documentación de los servicios en Railway (Swagger UI y OpenAPI públicos, release v1.0.0) y la integración y las pruebas finales de la versión entregada. Cada integrante conserva el liderazgo del contexto que construyó, y L indica el líder del aspecto y C a quienes colaboran.
+Los aspectos de este sprint son los bounded contexts del backend del Sprint 3 (IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring y Analytics & Reporting) más dos aspectos propios del cierre del producto: el despliegue y la documentación de los servicios en Railway (Swagger UI y OpenAPI públicos, release v1.2.0) y la integración y las pruebas finales de la versión entregada. Cada integrante conserva el liderazgo del contexto que construyó, y L indica el líder del aspecto y C a quienes colaboran.
 
 **Tabla XX**
 
@@ -1898,7 +1898,7 @@ En el Sprint 4 se publicó la versión final de los tres productos. El Landing P
 | --- | --- | --- | --- |
 | Landing Page | GitHub Pages | <https://nexostock.github.io/smartstock-landing-page/> | Rama `main`, commit `00caa57` |
 | Frontend Web Application | GitHub Pages | <https://nexostock.github.io/smartstock-frontend/> | Rama `main`, commit `539c8de` |
-| Web Services | Railway | <https://smartstock-backend-production-df40118a.up.railway.app> | Rama `main`, commit `3c83df1` |
+| Web Services | Railway | <https://smartstock-backend-production-df40118a.up.railway.app> | Rama `main`, commit `46d6061`, versión v1.2.0 |
 
 *Nota.* Elaboración propia
 
