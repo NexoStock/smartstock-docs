@@ -1,0 +1,26 @@
+@page { size: A4; margin: 2cm 1.8cm; @bottom-center { content: counter(page); font-family: "Segoe UI", Arial, sans-serif; font-size: 10pt; color: #555; } }
+@page :first { @bottom-center { content: none; } }
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 11pt; line-height: 1.5; color: #222; margin: 0; max-width: none; }
+h1, h2, h3, h4, h5, h6 { line-height: 1.25; break-after: avoid; }
+h1 { break-before: page; }
+div[align="center"] h1, div[align="center"] h2 { break-before: auto; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 9.5pt; }
+thead { display: table-row-group; }
+th, td { border: 1px solid #888; padding: 4px 8px; vertical-align: top; }
+th { background: #f0f0f0; text-align: left; }
+tr { break-inside: auto; }
+td, th { overflow-wrap: break-word; }
+td:first-child, th:first-child { min-width: 6.5em; }
+hr { display: none; }
+table { table-layout: auto; max-width: 100%; }
+td img, th img { max-width: 100%; height: auto; }
+a, code { overflow-wrap: anywhere; }
+a { color: #1a5fb4; }
+code { font-size: 9.5pt; }
+html, body { max-width: 100%; overflow-x: hidden; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 9pt; }
+table { table-layout: auto; width: 100%; max-width: 100%; }
+td:not(:first-child), th:not(:first-child) { overflow-wrap: anywhere; word-break: break-word; }
+img, svg, video, iframe { max-width: 100% !important; height: auto; }
+td:nth-child(2), th:nth-child(2) { min-width: 5.5em; }
