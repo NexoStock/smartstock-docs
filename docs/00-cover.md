@@ -1,9 +1,6 @@
 <div align="center">
-
 <img width="150" alt="Logo UPC" src="../assets/cover/logo-upc.png"/>
-
 <br><br><br>
-
 <div align="center">
 
 # Universidad Peruana de Ciencias Aplicadas
@@ -41,6 +38,6 @@ Mori Paiva, Hugo Allan
 <div align="center">
 
 
-**Noviembre, 2026**
+**Diciembre, 2026**
 
 </div>
