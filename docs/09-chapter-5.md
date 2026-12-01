@@ -61,7 +61,7 @@ A continuación se detallan los productos de software que utilizan los miembros 
 | --- | --- | --- |
 | IntelliJ IDEA Ultimate | Entorno de desarrollo integrado para la implementación de los Web Services en Java con Spring Boot. Disponible mediante la JetBrains Educational License. |`https://www.jetbrains.com/idea/download`|
 | WebStorm | Entorno de desarrollo integrado para la implementación de la Frontend Web Application en Angular y del Landing Page. Disponible mediante la JetBrains Educational License. |`https://www.jetbrains.com/webstorm/download`|
-| Java Development Kit (JDK) 21 LTS | Kit de desarrollo del lenguaje Java utilizado para la implementación de los Web Services. |`https://adoptium.net/temurin/releases`|
+| Java Development Kit (JDK) 27 | Kit de desarrollo del lenguaje Java utilizado para la implementación de los Web Services. |`https://adoptium.net/temurin/releases`|
 | Spring Boot | Framework open source utilizado para la implementación del RESTful API, junto con Spring Data JPA para la persistencia. |`https://start.spring.io`|
 | Node.js y npm | Entorno de ejecución y gestor de paquetes requeridos por Angular CLI. |`https://nodejs.org/en/download`|
 | Angular CLI | Herramienta de línea de comandos para la creación, ejecución y construcción de la Frontend Web Application. |`https://angular.dev/tools/cli`|
@@ -1764,7 +1764,7 @@ En el Sprint 3 los cinco integrantes aportaron commits en el repositorio de Web 
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
-Los aspectos de este sprint son los bounded contexts del backend del Sprint 3 (IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring y Analytics & Reporting) más dos aspectos propios del cierre del producto: el despliegue y la documentación de los servicios en Railway (Swagger UI y OpenAPI públicos, release v1.0.0) y la integración y las pruebas finales de la versión entregada. Cada integrante conserva el liderazgo del contexto que construyó, y L indica el líder del aspecto y C a quienes colaboran.
+Los aspectos de este sprint son los bounded contexts del backend del Sprint 3 (IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring y Analytics & Reporting) más dos aspectos propios del cierre del producto: el despliegue y la documentación de los servicios en Railway (Swagger UI y OpenAPI públicos, release v1.2.0) y la integración y las pruebas finales de la versión entregada. Cada integrante conserva el liderazgo del contexto que construyó, y L indica el líder del aspecto y C a quienes colaboran.
 
 **Tabla XX**
 
@@ -1827,6 +1827,36 @@ Los identificadores N y T corresponden a las tareas del plan TB2. Las validacion
 #### 5.2.4.4. Development Evidence for Sprint Review
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
+
+Para el cierre del Sprint 4 se verificó, en el entorno local, el flujo de recuperación de contraseña del contexto IAM. La prueba se ejecutó con el perfil `local`, con la entrega de recuperación configurada en `log` (`APP_PASSWORDRESET_DELIVERY=log`) y con un usuario de prueba de datos ficticios, registrado antes con `POST /api/auth/register`. En este perfil el token de recuperación se muestra en el registro de la aplicación; en producción no se muestra. El envío del correo no formó parte de esta prueba. Los valores de los tokens se ocultaron en las capturas.
+
+**Figura 277**
+
+*Flujo de recuperación de contraseña verificado en el entorno local*
+
+**(a) Solicitud de recuperación (POST /api/auth/forgot-password)**
+
+![(a) Solicitud de recuperación](../assets/chapter-5/tb2-277a.png)
+
+**(b) Token de recuperación en el registro de la aplicación**
+
+![(b) Token en el registro de la aplicación](../assets/chapter-5/tb2-277b.png)
+
+**(c) Restablecimiento de la contraseña (POST /api/auth/reset-password)**
+
+![(c) Restablecimiento de la contraseña](../assets/chapter-5/tb2-277c.png)
+
+**(d) Inicio de sesión con la contraseña nueva (POST /api/auth/login)**
+
+![(d) Inicio de sesión con la contraseña nueva](../assets/chapter-5/tb2-277d.png)
+
+**(e) Inicio de sesión con la contraseña anterior (POST /api/auth/login)**
+
+![(e) Inicio de sesión con la contraseña anterior](../assets/chapter-5/tb2-277e.png)
+
+*Nota.* Elaboración propia
+
+En (a), la solicitud responde 200 con un mensaje genérico, redactado de forma condicional. En (b), el backend registra el token generado para el usuario de prueba. En (c), el token y una contraseña nueva restablecen la contraseña y la API responde 200 con el mensaje "Password updated". En (d), el inicio de sesión con la contraseña nueva responde 200 y entrega un token JWT. En (e), el inicio de sesión con la contraseña anterior es rechazado con código 400 y el detalle `INVALID_CREDENTIALS`.
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -1898,7 +1928,7 @@ En el Sprint 4 se publicó la versión final de los tres productos. El Landing P
 | --- | --- | --- | --- |
 | Landing Page | GitHub Pages | <https://nexostock.github.io/smartstock-landing-page/> | Rama `main`, commit `00caa57` |
 | Frontend Web Application | GitHub Pages | <https://nexostock.github.io/smartstock-frontend/> | Rama `main`, commit `539c8de` |
-| Web Services | Railway | <https://smartstock-backend-production-df40118a.up.railway.app> | Rama `main`, commit `3c83df1` |
+| Web Services | Railway | <https://smartstock-backend-production-df40118a.up.railway.app> | Rama `main`, commit `46d6061`, versión v1.2.0 |
 
 *Nota.* Elaboración propia
 
