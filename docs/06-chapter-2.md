@@ -103,6 +103,8 @@ Mientras Trax emplea principalmente visión computacional e inteligencia artific
 | **Registros manuales** | Sin costo directo de software | — | Manual | 06/10/2026 | Alternativa tradicional |
 | **Trax Retail** | No publicado | — | Cotización personalizada | 06/10/2026 | `https://traxretail.com/es/get-in-touch/` |
 
+*Nota. Elaboración propia.*
+
 A partir del benchmark se observa que las soluciones dirigidas a pequeños negocios utilizan principalmente modelos de suscripción, mientras que las soluciones empresariales como Trax Retail requieren cotización personalizada. SmartStock busca diferenciarse al integrar la gestión digital del inventario con el monitoreo físico mediante sensores IoT, orientándose específicamente a bodegas y minimarkets.
 
 ### 2.1.1. Competitive Analysis
@@ -335,7 +337,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 
 ### 2.2.2. Interview Recording
 
-**Needfinding Interviews Link:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>
+**Needfinding Interviews Link:** `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D`
 
 **Figura 7**
 
@@ -354,7 +356,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle |
 |---|---|
 | **Screenshot** | ![Entrevista 1 - José Martín Montañez](../assets/chapter-2/entrevista11.png) |
-| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
+| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
 | **Inicia** | 00:00 |
 | **Duración** | 17:10 |
 | **Nombre completo** | José Martín Montañez |
@@ -373,7 +375,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 |---|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Screenshot** | ![Entrevista 2 - Cristopher Benavides](../assets/chapter-2/entrevista12.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
+| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
 | **Inicia** | 17:16                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Duración** | 06:25                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Nombre completo** | Cristopher Benavides                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
@@ -391,7 +393,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle |
 |---|---|
 | **Screenshot** | ![Entrevista 3 - Yngrid Ruiz](../assets/chapter-2/entrevista13.png) |
-| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
+| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
 | **Inicia** | 23:47 |
 | **Duración** | 07:16 |
 | **Nombre completo** | Yngrid Ruiz |
@@ -410,7 +412,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle |
 |---|---|
 | **Screenshot** | ![Entrevista 1 - Lincoln Bruno](../assets/chapter-2/entrevista21.png) |
-| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
+| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
 | **Inicia** | 31:08 |
 | **Duración** | 06:39 |
 | **Nombre completo** | Lincoln Bruno |
@@ -428,7 +430,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle |
 |---|---|
 | **Screenshot** | ![Entrevista 2 - Ian San Martin](../assets/chapter-2/entrevista22.png) |
-| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
+| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
 | **Inicia** | 37:53 |
 | **Duración** | 05:12 |
 | **Nombre completo** | Ian San Martin |
@@ -446,7 +448,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle |
 |---|---|
 | **Screenshot** | ![Entrevista 3 - Pablo Ludeña](../assets/chapter-2/entrevista23.png) |
-| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
+| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
 | **Inicia** | 43:10 |
 | **Duración** | 05:15 |
 | **Nombre completo** | Pablo Ludeña |

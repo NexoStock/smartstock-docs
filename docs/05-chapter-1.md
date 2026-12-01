@@ -34,6 +34,8 @@ A continuación, se presentan la misión, visión y valores que guían a nuestra
 | **Visión** | Convertirnos en una startup referente en soluciones inteligentes para la gestión de inventarios en pequeños comercios, contribuyendo a su transformación digital, eficiencia operativa y crecimiento sostenible. |
 | **Valores** | Innovación: buscamos mejorar continuamente nuestras soluciones tecnológicas.<br>Confianza: brindamos información clara y confiable para la toma de decisiones.<br>Eficiencia: promovemos una mejor gestión de recursos e inventarios.<br>Responsabilidad: desarrollamos soluciones orientadas a las necesidades reales de los usuarios.<br>Colaboración: fomentamos una mejor comunicación entre los comercios y sus proveedores mediante información oportuna. |
 
+*Nota. Elaboración propia*
+
 ### 1.1.2. Perfiles de integrantes del equipo
 
 ![Perfil de Angel Gabriel Crispin Valdivia](../assets/chapter-1/angelphoto.png)
