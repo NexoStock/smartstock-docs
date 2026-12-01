@@ -1828,6 +1828,36 @@ Los identificadores N y T corresponden a las tareas del plan TB2. Las validacion
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
+Para el cierre del Sprint 4 se verificó, en el entorno local, el flujo de recuperación de contraseña del contexto IAM. La prueba se ejecutó con el perfil `local`, con la entrega de recuperación configurada en `log` (`APP_PASSWORDRESET_DELIVERY=log`) y con un usuario de prueba de datos ficticios, registrado antes con `POST /api/auth/register`. En este perfil el token de recuperación se muestra en el registro de la aplicación; en producción no se muestra. El envío del correo no formó parte de esta prueba. Los valores de los tokens se ocultaron en las capturas.
+
+**Figura 277**
+
+*Flujo de recuperación de contraseña verificado en el entorno local*
+
+**(a) Solicitud de recuperación (POST /api/auth/forgot-password)**
+
+![(a) Solicitud de recuperación](../assets/chapter-5/tb2-277a.png)
+
+**(b) Token de recuperación en el registro de la aplicación**
+
+![(b) Token en el registro de la aplicación](../assets/chapter-5/tb2-277b.png)
+
+**(c) Restablecimiento de la contraseña (POST /api/auth/reset-password)**
+
+![(c) Restablecimiento de la contraseña](../assets/chapter-5/tb2-277c.png)
+
+**(d) Inicio de sesión con la contraseña nueva (POST /api/auth/login)**
+
+![(d) Inicio de sesión con la contraseña nueva](../assets/chapter-5/tb2-277d.png)
+
+**(e) Inicio de sesión con la contraseña anterior (POST /api/auth/login)**
+
+![(e) Inicio de sesión con la contraseña anterior](../assets/chapter-5/tb2-277e.png)
+
+*Nota.* Elaboración propia
+
+En (a), la solicitud responde 200 con un mensaje genérico, redactado de forma condicional. En (b), el backend registra el token generado para el usuario de prueba. En (c), el token y una contraseña nueva restablecen la contraseña y la API responde 200 con el mensaje "Password updated". En (d), el inicio de sesión con la contraseña nueva responde 200 y entrega un token JWT. En (e), el inicio de sesión con la contraseña anterior es rechazado con código 400 y el detalle `INVALID_CREDENTIALS`.
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 En el Sprint 4 se dejó disponible en producción la documentación OpenAPI de los Web Services. El perfil `prod` habilita Swagger UI y el documento OpenAPI, y usa las cabeceras que envía el proxy de Railway para publicar la dirección HTTPS. La documentación es de consulta pública, pero las operaciones de negocio siguen exigiendo el token JWT: una solicitud sin token recibe 401. La recepción de lecturas de los sensores se autentica con la cabecera `X-Device-Key`.
