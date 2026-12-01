@@ -1452,7 +1452,7 @@ Al intentar vincular un sensor que ya está en uso, la aplicación rechaza la op
 
 *Dashboard con ventas y compras del día, y reporte por período (US15 y US25)*
 
-(completar - KIARA)
+![(a) Dashboard con ventas y compras del día](../assets/chapter-5/tb2-248.png)
 
 *Nota.* Elaboración propia
 
@@ -1585,7 +1585,7 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 *Swagger de stock: ajuste e historial de movimientos de un producto (TS14)*
 
-(completar - KIARA)
+![Ajuste e historial de movimientos](../assets/chapter-5/tb2-253.png)
 
 *Nota.* Elaboración propia
 
@@ -1593,7 +1593,9 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 *Swagger de monitoreo de inventario: comparación físico vs. registrado, detalle de stock y movimientos por fechas (TS02, US11 y TS15)*
 
-(completar - KIARA)
+![Monitoreo de inventario](../assets/chapter-5/tb2-254a.png)
+![Monitoreo de inventario](../assets/chapter-5/tb2-254b.png)
+![Monitoreo de inventario](../assets/chapter-5/tb2-254c.png)
 
 *Nota.* Elaboración propia
 
@@ -1609,7 +1611,9 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 *GET /api/dashboard y GET /api/reportes en Swagger (US15 y US25)*
 
-(completar - KIARA)
+![Dashboard y reportes en swagger](../assets/chapter-5/tb2-256a.png)
+![Dashboard y reportes en swagger](../assets/chapter-5/tb2-256b.png)
+![Dashboard y reportes en swagger](../assets/chapter-5/tb2-256c.png)
 
 *Nota.* Elaboración propia
 
