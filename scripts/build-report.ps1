@@ -41,8 +41,15 @@ try {
         if ([IO.Path]::IsPathRooted($PdfOutput)) { $pdfPath = $PdfOutput } else { $pdfPath = Join-Path $root $PdfOutput }
         $pdfDir = Split-Path -Parent $pdfPath
         if (-not (Test-Path $pdfDir)) { New-Item -ItemType Directory -Path $pdfDir | Out-Null }
-        pandoc $outPath --from gfm --standalone --toc --resource-path="." --pdf-engine=xelatex -V colorlinks=true -V urlcolor=blue -o $pdfPath
+        $htmlPath = Join-Path $root "informe-temp.html"
+        pandoc $outPath --from gfm --to html5 --standalone --metadata pagetitle="Informe de Trabajo Final" --css scripts/report.css --resource-path="." -o $htmlPath
         if ($LASTEXITCODE -ne 0) { throw "Pandoc termino con error" }
+        $edge = @("C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe", "C:\Program Files\Microsoft\Edge\Application\msedge.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
+        if (-not $edge) { throw "No se encontro Microsoft Edge" }
+        $htmlUri = "file:///" + ($htmlPath -replace '\\', '/')
+        Start-Process $edge -ArgumentList @("--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--virtual-time-budget=60000", "--print-to-pdf=`"$pdfPath`"", "`"$htmlUri`"") -Wait
+        Remove-Item $htmlPath -ErrorAction SilentlyContinue
+        if (-not (Test-Path $pdfPath)) { throw "No se genero el PDF" }
         Write-Host "PDF generado: $pdfPath"
     }
 }

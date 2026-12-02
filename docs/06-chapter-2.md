@@ -28,7 +28,7 @@ A diferencia de SmartStock, Alegra se concentra principalmente en el registro di
 - **Fuente:** Alegra Perú.
 - **URL de costos:** Planes de Alegra Punto de Venta
 
-`https://www.alegra.com/peru/punto-venta/precios/`
+<https://www.alegra.com/peru/punto-venta/precios/>
 
 ### Vendty
 
@@ -45,7 +45,7 @@ Vendty se enfoca principalmente en el registro transaccional y la gestión del p
 - **Fuente:** Vendty.
 - **URL de costos:** Planes de Vendty
 
-`https://www.vendty.com/precios`
+<https://www.vendty.com/precios>
 
 ### Microsoft Excel y registros manuales
 
@@ -67,7 +67,7 @@ SmartStock busca reducir estas limitaciones mediante el registro digital de movi
 - **Fuente:** Microsoft Perú.
 - **URL de costos:** Microsoft 365 Personal
 
-`https://www.microsoft.com/es-pe/microsoft-365/buy/microsoft-365-family`
+<https://www.microsoft.com/es-pe/microsoft-365/buy/microsoft-365-family>
 
 ### Trax Retail
 
@@ -87,7 +87,7 @@ Mientras Trax emplea principalmente visión computacional e inteligencia artific
 - **Fuente:** Trax Retail.
 - **URL de costos / contacto:** Trax Retail - Contacto
 
-`https://traxretail.com/es/get-in-touch/`
+<https://traxretail.com/es/get-in-touch/>
 
 ### Benchmark de precios
 
@@ -97,11 +97,13 @@ Mientras Trax emplea principalmente visión computacional e inteligencia artific
 
 | Solución | Precio de referencia | Moneda | Modalidad | Fecha de consulta | Fuente / URL |
 | --- | --- | --- | --- | --- | --- |
-| **Alegra POS** | Desde S/ 81.00/mes | PEN | Suscripción mensual o anual | 06/10/2026 | `https://www.alegra.com/peru/punto-venta/precios/` |
-| **Vendty** | Según plan publicado | Según mercado | Suscripción mensual o anual | 06/10/2026 | `https://www.vendty.com/precios` |
-| **Microsoft 365 Personal / Excel** | S/ 30.99/mes o S/ 308.99/año | PEN | Suscripción | 06/10/2026 | `https://www.microsoft.com/es-pe/microsoft-365/buy/microsoft-365-family` |
+| **Alegra POS** | Desde S/ 81.00/mes | PEN | Suscripción mensual o anual | 06/10/2026 | <https://www.alegra.com/peru/punto-venta/precios/> |
+| **Vendty** | Según plan publicado | Según mercado | Suscripción mensual o anual | 06/10/2026 | <https://www.vendty.com/precios> |
+| **Microsoft 365 Personal / Excel** | S/ 30.99/mes o S/ 308.99/año | PEN | Suscripción | 06/10/2026 | <https://www.microsoft.com/es-pe/microsoft-365/buy/microsoft-365-family> |
 | **Registros manuales** | Sin costo directo de software | — | Manual | 06/10/2026 | Alternativa tradicional |
-| **Trax Retail** | No publicado | — | Cotización personalizada | 06/10/2026 | `https://traxretail.com/es/get-in-touch/` |
+| **Trax Retail** | No publicado | — | Cotización personalizada | 06/10/2026 | <https://traxretail.com/es/get-in-touch/> |
+
+*Nota. Elaboración propia.*
 
 A partir del benchmark se observa que las soluciones dirigidas a pequeños negocios utilizan principalmente modelos de suscripción, mientras que las soluciones empresariales como Trax Retail requieren cotización personalizada. SmartStock busca diferenciarse al integrar la gestión digital del inventario con el monitoreo físico mediante sensores IoT, orientándose específicamente a bodegas y minimarkets.
 
@@ -335,7 +337,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 
 ### 2.2.2. Interview Recording
 
-**Needfinding Interviews Link:** `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D`
+**Needfinding Interviews Link:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>
 
 **Figura 7**
 
@@ -354,7 +356,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle |
 |---|---|
 | **Screenshot** | ![Entrevista 1 - José Martín Montañez](../assets/chapter-2/entrevista11.png) |
-| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
+| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
 | **Inicia** | 00:00 |
 | **Duración** | 17:10 |
 | **Nombre completo** | José Martín Montañez |
@@ -373,7 +375,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 |---|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Screenshot** | ![Entrevista 2 - Cristopher Benavides](../assets/chapter-2/entrevista12.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
+| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
 | **Inicia** | 17:16                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Duración** | 06:25                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Nombre completo** | Cristopher Benavides                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
@@ -391,7 +393,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle |
 |---|---|
 | **Screenshot** | ![Entrevista 3 - Yngrid Ruiz](../assets/chapter-2/entrevista13.png) |
-| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
+| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
 | **Inicia** | 23:47 |
 | **Duración** | 07:16 |
 | **Nombre completo** | Yngrid Ruiz |
@@ -410,7 +412,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle |
 |---|---|
 | **Screenshot** | ![Entrevista 1 - Lincoln Bruno](../assets/chapter-2/entrevista21.png) |
-| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
+| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
 | **Inicia** | 31:08 |
 | **Duración** | 06:39 |
 | **Nombre completo** | Lincoln Bruno |
@@ -428,7 +430,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle |
 |---|---|
 | **Screenshot** | ![Entrevista 2 - Ian San Martin](../assets/chapter-2/entrevista22.png) |
-| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
+| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
 | **Inicia** | 37:53 |
 | **Duración** | 05:12 |
 | **Nombre completo** | Ian San Martin |
@@ -446,7 +448,7 @@ Las guías de entrevista para ambos segmentos combinan preguntas demográficas c
 | Campo | Detalle |
 |---|---|
 | **Screenshot** | ![Entrevista 3 - Pablo Ludeña](../assets/chapter-2/entrevista23.png) |
-| **URL** | `https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D` |
+| **URL** | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQAv4Fpj5KQORod7BZT5LtxkAfyOpDpCzMJ6LMflgGguH1w?e=9x1CUM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D> |
 | **Inicia** | 43:10 |
 | **Duración** | 05:15 |
 | **Nombre completo** | Pablo Ludeña |
@@ -627,7 +629,7 @@ Para el desarrollo del Big Picture Event Storming se aplicó la guía Step-by-St
 - Close
 
 Enlace al tablero de Miro:
-`https://miro.com/welcomeonboard/UHk1SzhpUVZrN1hGMDFlMnpHa2NUOUJMbHBId2xlc2YydGhaYmxUcC96S2hnOWpMWmdwaUVkbGRMWHFlSkhiS0t2TXR6V0JXWEhDU0JKWUNhRWFWRncyeXpmaS84aTEyUHJyU1VmcDNrWWhLd1BTZ09xNlphNUFlVWsxb1h1UXVNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=472690857440`
+<https://miro.com/welcomeonboard/UHk1SzhpUVZrN1hGMDFlMnpHa2NUOUJMbHBId2xlc2YydGhaYmxUcC96S2hnOWpMWmdwaUVkbGRMWHFlSkhiS0t2TXR6V0JXWEhDU0JKWUNhRWFWRncyeXpmaS84aTEyUHJyU1VmcDNrWWhLd1BTZ09xNlphNUFlVWsxb1h1UXVNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=472690857440>
 
 **Figura 14**
 
