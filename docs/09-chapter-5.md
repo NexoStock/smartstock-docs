@@ -1684,8 +1684,6 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 ![Detalle de stock en Swagger](../assets/chapter-5/254b.png)
 
-![Movimientos por fechas en Swagger](../assets/chapter-5/254b.png)
-
 *Nota.* Elaboración propia.
 
 **Figura 255**
