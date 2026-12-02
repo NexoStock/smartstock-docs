@@ -18,8 +18,8 @@ A continuación se detallan los productos de software que utilizan los miembros 
 
 | Producto | Propósito de uso en el proyecto | Ruta |
 | --- | --- | --- |
-| Trello | Gestión del Product Backlog y de los Sprint Backlogs mediante tableros por sprint, con el registro de los work-items y su estado. |`https://trello.com`|
-| Microsoft Teams | Realización de las sesiones síncronas del equipo, incluyendo Sprint Planning, Sprint Review y Retrospective. |`https://www.microsoft.com/microsoft-teams`|
+| Trello | Gestión del Product Backlog y de los Sprint Backlogs mediante tableros por sprint, con el registro de los work-items y su estado. |<https://trello.com>|
+| Microsoft Teams | Realización de las sesiones síncronas del equipo, incluyendo Sprint Planning, Sprint Review y Retrospective. |<https://www.microsoft.com/microsoft-teams>|
 
 *Nota. Elaboración propia.*
 
@@ -31,8 +31,8 @@ A continuación se detallan los productos de software que utilizan los miembros 
 
 | Producto | Propósito de uso en el proyecto | Ruta |
 | --- | --- | --- |
-| UXPressia | Elaboración de los User Personas, Empathy Maps, User Journey Maps e Impact Maps de los segmentos objetivo. |`https://uxpressia.com`|
-| Miro | Realización de las sesiones de Big Picture Event Storming y Design-Level Event Storming. |`https://miro.com`|
+| UXPressia | Elaboración de los User Personas, Empathy Maps, User Journey Maps e Impact Maps de los segmentos objetivo. |<https://uxpressia.com>|
+| Miro | Realización de las sesiones de Big Picture Event Storming y Design-Level Event Storming. |<https://miro.com>|
 
 *Nota. Elaboración propia.*
 
@@ -44,10 +44,10 @@ A continuación se detallan los productos de software que utilizan los miembros 
 
 | Producto | Propósito de uso en el proyecto | Ruta |
 | --- | --- | --- |
-| Figma | Elaboración de los wireframes, mock-ups y prototipos del Landing Page y de la Web Application, en sus versiones para Desktop y Mobile Web Browser. |`https://www.figma.com`|
-| FigJam | Elaboración de los Wireflow Diagrams y de los User Flow Diagrams de la Web Application. |`https://www.figma.com/figjam`|
-| LucidChart | Elaboración de los Class Diagrams de UML y de los Database Diagrams de cada bounded context. |`https://www.lucidchart.com`|
-| Structurizr | Elaboración de los diagramas de C4 Model en sus niveles de Context, Container y Component. |`https://structurizr.com`|
+| Figma | Elaboración de los wireframes, mock-ups y prototipos del Landing Page y de la Web Application, en sus versiones para Desktop y Mobile Web Browser. |<https://www.figma.com>|
+| FigJam | Elaboración de los Wireflow Diagrams y de los User Flow Diagrams de la Web Application. |<https://www.figma.com/figjam>|
+| LucidChart | Elaboración de los Class Diagrams de UML y de los Database Diagrams de cada bounded context. |<https://www.lucidchart.com>|
+| Structurizr | Elaboración de los diagramas de C4 Model en sus niveles de Context, Container y Component. |<https://structurizr.com>|
 
 *Nota. Elaboración propia.*
 
@@ -59,15 +59,15 @@ A continuación se detallan los productos de software que utilizan los miembros 
 
 | Producto | Propósito de uso en el proyecto | Ruta |
 | --- | --- | --- |
-| IntelliJ IDEA Ultimate | Entorno de desarrollo integrado para la implementación de los Web Services en Java con Spring Boot. Disponible mediante la JetBrains Educational License. |`https://www.jetbrains.com/idea/download`|
-| WebStorm | Entorno de desarrollo integrado para la implementación de la Frontend Web Application en Angular y del Landing Page. Disponible mediante la JetBrains Educational License. |`https://www.jetbrains.com/webstorm/download`|
-| Java Development Kit (JDK) 27 | Kit de desarrollo del lenguaje Java utilizado para la implementación de los Web Services. |`https://adoptium.net/temurin/releases`|
-| Spring Boot | Framework open source utilizado para la implementación del RESTful API, junto con Spring Data JPA para la persistencia. |`https://start.spring.io`|
-| Node.js y npm | Entorno de ejecución y gestor de paquetes requeridos por Angular CLI. |`https://nodejs.org/en/download`|
-| Angular CLI | Herramienta de línea de comandos para la creación, ejecución y construcción de la Frontend Web Application. |`https://angular.dev/tools/cli`|
-| Angular Material | Biblioteca de componentes de interfaz de usuario basada en Material Design, utilizada en la Web Application. |`https://material.angular.io`|
-| MySQL Community Server | Sistema de gestión de base de datos relacional utilizado para la persistencia de los Web Services. |`https://dev.mysql.com/downloads/mysql`|
-| Postman | Verificación manual de las solicitudes y respuestas de los endpoints del RESTful API durante el desarrollo. |`https://www.postman.com/downloads`|
+| IntelliJ IDEA Ultimate | Entorno de desarrollo integrado para la implementación de los Web Services en Java con Spring Boot. Disponible mediante la JetBrains Educational License. |<https://www.jetbrains.com/idea/download>|
+| WebStorm | Entorno de desarrollo integrado para la implementación de la Frontend Web Application en Angular y del Landing Page. Disponible mediante la JetBrains Educational License. |<https://www.jetbrains.com/webstorm/download>|
+| Java Development Kit (JDK) 27 | Kit de desarrollo del lenguaje Java utilizado para la implementación de los Web Services. |<https://adoptium.net/temurin/releases>|
+| Spring Boot | Framework open source utilizado para la implementación del RESTful API, junto con Spring Data JPA para la persistencia. |<https://start.spring.io>|
+| Node.js y npm | Entorno de ejecución y gestor de paquetes requeridos por Angular CLI. |<https://nodejs.org/en/download>|
+| Angular CLI | Herramienta de línea de comandos para la creación, ejecución y construcción de la Frontend Web Application. |<https://angular.dev/tools/cli>|
+| Angular Material | Biblioteca de componentes de interfaz de usuario basada en Material Design, utilizada en la Web Application. |<https://material.angular.io>|
+| MySQL Community Server | Sistema de gestión de base de datos relacional utilizado para la persistencia de los Web Services. |<https://dev.mysql.com/downloads/mysql>|
+| Postman | Verificación manual de las solicitudes y respuestas de los endpoints del RESTful API durante el desarrollo. |<https://www.postman.com/downloads>|
 
 *Nota. Elaboración propia.*
 
@@ -79,8 +79,8 @@ A continuación se detallan los productos de software que utilizan los miembros 
 
 | Producto | Propósito de uso en el proyecto | Ruta |
 | --- | --- | --- |
-| Swagger UI (springdoc-openapi) | Generación y publicación de la documentación del RESTful API bajo la especificación OpenAPI. |`https://springdoc.org`|
-| GitHub | Alojamiento del informe del proyecto en formato Markdown y de la documentación de cada repositorio. |`https://github.com/NexoStock`|
+| Swagger UI (springdoc-openapi) | Generación y publicación de la documentación del RESTful API bajo la especificación OpenAPI. |<https://springdoc.org>|
+| GitHub | Alojamiento del informe del proyecto en formato Markdown y de la documentación de cada repositorio. |<https://github.com/NexoStock>|
 
 *Nota. Elaboración propia.*
 
@@ -92,11 +92,11 @@ A continuación se detallan los productos de software que utilizan los miembros 
 
 | Producto | Propósito de uso en el proyecto | Ruta |
 | --- | --- | --- |
-| GitHub Pages | Publicación del sitio web estático correspondiente al Landing Page. |`https://pages.github.com`|
+| GitHub Pages | Publicación del sitio web estático correspondiente al Landing Page. |<https://pages.github.com>|
 | GitHub Actions | Construcción y publicación de la Frontend Web Application (Angular) en GitHub Pages, y ejecución de la integración continua de los Web Services. | <https://github.com/features/actions> |
 | Render | Publicación de la Fake API (json-server) utilizada en el Sprint 2. | <https://render.com> |
-| Railway | Despliegue de los Web Services (Spring Boot) y de la base de datos MySQL administrada utilizada para su persistencia. |`https://railway.app`|
-| Git | Sistema de control de versiones utilizado localmente por cada miembro del equipo. |`https://git-scm.com/downloads`|
+| Railway | Despliegue de los Web Services (Spring Boot) y de la base de datos MySQL administrada utilizada para su persistencia. |<https://railway.app>|
+| Git | Sistema de control de versiones utilizado localmente por cada miembro del equipo. |<https://git-scm.com/downloads>|
 
 *Nota. Elaboración propia.*
 
@@ -110,8 +110,8 @@ El equipo utiliza GitHub como plataforma de alojamiento y Git como sistema de co
 
 | Producto | Repositorio |
 | --- | --- |
-| Project Report |`https://github.com/NexoStock/smartstock-docs`|
-| Landing Page |`https://github.com/NexoStock/smartstock-landing-page`|
+| Project Report |<https://github.com/NexoStock/smartstock-docs>|
+| Landing Page |<https://github.com/NexoStock/smartstock-landing-page>|
 | Frontend Web Application | <https://github.com/NexoStock/smartstock-frontend> |
 | Web Services | <https://github.com/NexoStock/smartstock-backend> |
 
@@ -123,7 +123,7 @@ El equipo aplica GitFlow, siguiendo el modelo de ramificación descrito por Vinc
 
 **Tabla 28**
 
-*Ramas de GitFlow y convención de nombres *
+*Ramas de GitFlow y convención de nombres*
 
 | Rama | Propósito | Convención de nombre |
 | --- | --- | --- |
@@ -133,7 +133,7 @@ El equipo aplica GitFlow, siguiendo el modelo de ramificación descrito por Vinc
 | Release branches | Rama de preparación de una versión a entregar. Nace de `develop` y se integra tanto a `main` como a `develop`. | `release/<major>.<minor>.<patch>`, por ejemplo `release/1.0.0` |
 | Hotfix branches | Rama de corrección urgente sobre una versión ya publicada. Nace de `main` y se integra tanto a `main` como a `develop`. | `hotfix/<nombre-en-kebab-case>`, por ejemplo `hotfix/broken-toc-links` |
 
-**Nota. Elaboración propia."
+*Nota. Elaboración propia.*
 
 #### Semantic Versioning
 
@@ -145,7 +145,7 @@ Cada release se registra como un tag de Git sobre `main`, bajo el formato:
 
 #### Conventional Commits
 
-LLos mensajes de commit siguen la especificación de Conventional Commits, bajo la estructura <type>(<scope>): <description>. Los tipos utilizados por el equipo son los siguientes:
+Los mensajes de commit siguen la especificación de Conventional Commits, bajo la estructura <type>(<scope>): <description>. Los tipos utilizados por el equipo son los siguientes:
 
 **Tabla 29**
 
@@ -185,8 +185,6 @@ El equipo adopta la nomenclatura en inglés para todos los lenguajes utilizados 
 
 ### 5.1.4. Software Deployment Configuration
 
-El despliegue de SmartStock comprende tres productos: el Landing Page y la Frontend Web Application en GitHub Pages, y los Web Services con su base de datos MySQL en Railway.
-
 #### Landing Page
 
 El Landing Page se publica como sitio web estático en GitHub Pages, a partir del repositorio correspondiente de la organización NexoStock. Los pasos de configuración son los siguientes:
@@ -225,7 +223,7 @@ La Frontend Web Application se publica en GitHub Pages mediante GitHub Actions, 
 
 La Frontend Web Application se encuentra desplegada y accesible públicamente en el siguiente URL: <https://nexostock.github.io/smartstock-frontend/>
 
-Como json-server no corre en GitHub Pages, la Fake API se publicó como Web Service de Node en Render (plan gratuito), desde la rama main del repositorio smartstock-frontend, con el comando de inicio node server/server.js --simulate y la variable NODE_VERSION=22. Su URL es `https://smartstock-fake-api-angular.onrender.com`
+Como json-server no corre en GitHub Pages, la Fake API se publicó como Web Service de Node en Render (plan gratuito), desde la rama main del repositorio smartstock-frontend, con el comando de inicio node server/server.js --simulate y la variable NODE_VERSION=22. Su URL es <https://smartstock-fake-api-angular.onrender.com>
 
 #### Web Services
 
@@ -279,7 +277,7 @@ Los aspectos considerados son: el Design System, que define la identidad visual 
 
 **Tabla 32**
 
-*Matriz de líderes (L) y colaboradores (C) por aspecto del Sprint 1 *
+*Matriz de líderes (L) y colaboradores (C) por aspecto del Sprint 1*
 
 | Team Member (Last Name, First Name) | GitHub Username | Design System | Estructura y contenido visual | Redacción y prueba social | Accesibilidad e i18n | Configuración y despliegue |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
@@ -293,10 +291,10 @@ Los aspectos considerados son: el Design System, que define la identidad visual 
 
 #### 5.2.1.3. Sprint Backlog 1
 
-El Sprint Backlog 1 se estructuró en torno a la construcción del sitio web estático (Landing Page) de SmartStock, encargado de comunicar la propuesta de valor del producto, los casos de uso diferenciados para bodegas de barrio y minimarkets, los planes y precios, la comparación frente a otras soluciones del mercado, y el flujo de contacto y registro de nuevos usuarios. Cada User Story del Epic EP08 se descompuso en tareas técnicas concretas, asignadas a los integrantes del subequipo de Landing Page (Angel Crispin y Kiara Tuesta) según su rol de diseño y desarrollo dentro del proyecto."
+El Sprint Backlog 1 se estructuró en torno a la construcción del sitio web estático (Landing Page) de SmartStock, encargado de comunicar la propuesta de valor del producto, los casos de uso diferenciados para bodegas de barrio y minimarkets, los planes y precios, la comparación frente a otras soluciones del mercado, y el flujo de contacto y registro de nuevos usuarios. Cada User Story del Epic EP08 se descompuso en tareas técnicas concretas, asignadas a los integrantes del subequipo de Landing Page (Angel Crispin y Kiara Tuesta) según su rol de diseño y desarrollo dentro del proyecto.
 
 **Trello link:**  
-`https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello`
+<https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello>
 
 **Figura 201**
 
@@ -359,9 +357,9 @@ A continuación, la Tabla 34 presenta los commits relacionados con la implementa
 
 #### 5.2.1.5. Execution Evidence for Sprint Review
 
-Durante el Sprint 1 se implementó y desplegó la primera versión del Landing Page, que cubre las User Stories del sitio web estático especificadas en la sección 3.1. El sitio se encuentra accesible en:`https://nexostock.github.io/smartstock-landing-page/`
+Durante el Sprint 1 se implementó y desplegó la primera versión del Landing Page, que cubre las User Stories del sitio web estático especificadas en la sección 3.1. El sitio se encuentra accesible en:<https://nexostock.github.io/smartstock-landing-page/>
 
-Landing Page Demonstration Video:`https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQA-Q3weXz9fQKE42Q-KkgoIAadgYrZxWARopglSvgvHunk?e=hNwpTf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D`
+Landing Page Demonstration Video:<https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQA-Q3weXz9fQKE42Q-KkgoIAadgYrZxWARopglSvgvHunk?e=hNwpTf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>
 
 A continuación se presentan las principales vistas implementadas.
 
@@ -500,7 +498,7 @@ La Tabla 35 resume el estado de despliegue de cada producto.
 
 | Producto | Repositorio | URL desplegado | Estado |
 | --- | --- | --- | --- |
-| Landing Page |`https://github.com/NexoStock/smartstock-landing-page`|`https://nexostock.github.io/smartstock-landing-page/`| Desplegado |
+| Landing Page |<https://github.com/NexoStock/smartstock-landing-page>|<https://nexostock.github.io/smartstock-landing-page/>| Desplegado |
 | Frontend Web Application | Pendiente de despliegue. | — | Fuera del alcance del Sprint 1 |
 | Web Services | Pendiente de despliegue. | — | Fuera del alcance del Sprint 1 |
 
@@ -609,7 +607,7 @@ Según la matriz, Lorena lidera IAM; Ángel, IoT Device; Sebastián, Alerts & Re
 
 #### 5.2.2.3. Sprint Backlog 2
 
-El Sprint 2 contiene las 23 User Stories que no son del Landing Page (84 Story Points). Las Technical Stories TS01 a TS15 pasan al Sprint 3 con los Web Services reales; en este sprint solo se incluyen sus tareas de simulación (mock), marcadas "(mock)" y sin Story Points propios. El tablero está en Trello:`https://trello.com/invite/b/6ac18a7abca5e0a5a2507958/ATTI5da625d2f61dff20dbdf0a2396f6b06f27A47625/sprint-backlog-2-source`
+El Sprint 2 contiene las 23 User Stories que no son del Landing Page (84 Story Points). Las Technical Stories TS01 a TS15 pasan al Sprint 3 con los Web Services reales; en este sprint solo se incluyen sus tareas de simulación (mock), marcadas "(mock)" y sin Story Points propios. El tablero está en Trello:<https://trello.com/invite/b/6ac18a7abca5e0a5a2507958/ATTI5da625d2f61dff20dbdf0a2396f6b06f27A47625/sprint-backlog-2-source>
 
 La figura 214 muestra el board del Sprint 2.
 
@@ -814,12 +812,12 @@ A continuación se presenta la tabla de commits relacionados con la implementaci
 
 La tabla sigue el orden de integración del equipo: primero feature/shared-sprint2-setup y feature/shared-mock-server, luego los contextos, y al final la rama chore/gitignore-ide y la rama release/1.0.0 con las que se cerró el sprint. En el repositorio del frontend son 21 ramas y 71 commits  (se excluyen los commits de merge generados por GitHub al integrar cada pull request, así como el commit inicial de la base del frontend). Los pull requests del sprint van del #1 al #22.
 
-En el repositorio NexoStock/smartstock-landing-page se registró además un commit en la rama feature/signup-frontend-link, que actualiza la variable APP_URL de script.js para que el botón de registro redirija a `https://nexostock.github.io/smartstock-frontend`. La rama se integró a develop mediante el PR #1 y develop se integró a main mediante el PR #2, con lo que el Landing Page actualizado quedó publicado. 
+En el repositorio NexoStock/smartstock-landing-page se registró además un commit en la rama feature/signup-frontend-link, que actualiza la variable APP_URL de script.js para que el botón de registro redirija a <https://nexostock.github.io/smartstock-frontend>. La rama se integró a develop mediante el PR #1 y develop se integró a main mediante el PR #2, con lo que el Landing Page actualizado quedó publicado.
 
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
-En este sprint el frontend alcanzó las vistas de los seis contextos funcionando con datos simulados por la Fake API: registro e inicio de sesión, ventas, productos, proveedores y compras, sensores, alertas, stock, dashboard y reportes. La aplicación está desplegada y accesible en https://nexostock.github.io/smartstock-frontend/ (sección 5.2.2.7), con soporte para inglés y español. Cada captura se rotula con la historia que cubre. El video que muestra la visualización y la navegación logradas en el sprint, al cual se puede acceder desde el siguiente link:
-https://upcedupe-my.sharepoint.com/:v:/g/personal/u202421125_upc_edu_pe/IQAKt8LsBsB6TYBsqSsYvpp4AcDMBR0NPQsC-caANRmNjBQ?e=xXLq46
+En este sprint el frontend alcanzó las vistas de los seis contextos funcionando con datos simulados por la Fake API: registro e inicio de sesión, ventas, productos, proveedores y compras, sensores, alertas, stock, dashboard y reportes. La aplicación está desplegada y accesible en <https://nexostock.github.io/smartstock-frontend/> (sección 5.2.2.7), con soporte para inglés y español. Cada captura se rotula con la historia que cubre. El video que muestra la visualización y la navegación logradas en el sprint, al cual se puede acceder desde el siguiente link:
+<https://upcedupe-my.sharepoint.com/:v:/g/personal/u202421125_upc_edu_pe/IQAKt8LsBsB6TYBsqSsYvpp4AcDMBR0NPQsC-caANRmNjBQ?e=xXLq46>
 
 **Tabla 41**  
 *Evidencia de ejecución por contexto e historia de usuario del Sprint 2*
@@ -1036,14 +1034,14 @@ Durante el Sprint 2 el alcance de despliegue correspondió a la primera versión
 
 | Producto | Repositorio | URL desplegada | Versión | Estado |
 | --- | --- | --- | --- | --- |
-| Landing Page |`https://github.com/NexoStock/smartstock-landing-page`|`https://nexostock.github.io/smartstock-landing-page/`| v1.1.0 | Desplegado en el Sprint 1; actualizado en el Sprint 2 (registro hacia el frontend) |
-| Frontend Web Application |`https://github.com/NexoStock/smartstock-frontend`|`https://nexostock.github.io/smartstock-frontend/`| v1.0.0 | Primera versión desplegada |
-| Fake API (json-server) |`https://github.com/NexoStock/smartstock-frontend/tree/main/server`|`https://smartstock-fake-api-angular.onrender.com`| v1.0.0 | Desplegada |
+| Landing Page |<https://github.com/NexoStock/smartstock-landing-page>|<https://nexostock.github.io/smartstock-landing-page/>| v1.1.0 | Desplegado en el Sprint 1; actualizado en el Sprint 2 (registro hacia el frontend) |
+| Frontend Web Application |<https://github.com/NexoStock/smartstock-frontend>|<https://nexostock.github.io/smartstock-frontend/>| v1.0.0 | Primera versión desplegada |
+| Fake API (json-server) |<https://github.com/NexoStock/smartstock-frontend/tree/main/server>|<https://smartstock-fake-api-angular.onrender.com>| v1.0.0 | Desplegada |
 | Web Services | [aún no creado; Spring Boot] | — | — | Previsto para el Sprint 3 |
 
 *Nota. Elaboración propia*
 
-Las actividades de despliegue fueron: (1) habilitar GitHub Pages con Source: GitHub Actions; (2) crear el workflow deploy.yml («Deploy to GitHub Pages»), que al integrar en main ejecuta un job build (Node 22, npm ci y ng build con --base-href /smartstock-frontend/, copia de index.html como 404.html para el enrutamiento) y un job deploy; (3) preparar la rama release/1.0.0 con cuatro commits de la tarea T-SH.1: versión 1.0.0 en package.json, el workflow, la ruta relativa de las traducciones (i18n/<contexto>/) para que funcionen bajo la ruta base de GitHub Pages, y la URL de la Fake API en environment.ts; (4) actualizar el Landing Page: en el repositorio del Landing Page se cambió APP_URL de `http://localhost:4200`a`https://nexostock.github.io/smartstock-frontend`y se integró a main mediante los PR #1 y #2; y (5) verificar la URL pública. 
+Las actividades de despliegue fueron: (1) habilitar GitHub Pages con Source: GitHub Actions; (2) crear el workflow deploy.yml («Deploy to GitHub Pages»), que al integrar en main ejecuta un job build (Node 22, npm ci y ng build con --base-href /smartstock-frontend/, copia de index.html como 404.html para el enrutamiento) y un job deploy; (3) preparar la rama release/1.0.0 con cuatro commits de la tarea T-SH.1: versión 1.0.0 en package.json, el workflow, la ruta relativa de las traducciones (i18n/<contexto>/) para que funcionen bajo la ruta base de GitHub Pages, y la URL de la Fake API en environment.ts; (4) actualizar el Landing Page: en el repositorio del Landing Page se cambió APP_URL de <http://localhost:4200> a <https://nexostock.github.io/smartstock-frontend> y se integró a main mediante los PR #1 y #2; y (5) verificar la URL pública.
 
 Como json-server no corre en GitHub Pages, la Fake API se publicó como Web Service de Node en Render (plan gratuito): repositorio NexoStock/smartstock-frontend, rama main, comando de inicio node server/server.js --simulate y variable NODE_VERSION=22. Implementa los contratos documentados en 5.2.2.6 y, al ser plan gratuito, se suspende tras unos 15 minutos sin uso: la primera petición tarda cerca de un minuto y sus datos en memoria se reinician. Cuando exista el backend, solo cambia apiBaseUrl en src/environments/environment.ts.
 
@@ -1071,7 +1069,7 @@ El despliegue se verificó abriendo el Landing Page y comprobando que el botón 
 
 ![Fake API desplegada en Render (Live, rama main)](../assets/chapter-5/sprint2-deploy-render.png)
 
-*Nota. Web Service de Node, plan Free, repositorio NexoStock/smartstock-frontend, rama main, URL `https://smartstock-fake-api-angular.onrender.com`. Elaboración propia*
+*Nota. Web Service de Node, plan Free, repositorio NexoStock/smartstock-frontend, rama main, URL <https://smartstock-fake-api-angular.onrender.com>. Elaboración propia*
 
 **Figura 232**
 
@@ -1204,7 +1202,7 @@ Los aspectos de este sprint corresponden a los bounded contexts del backend, imp
 #### 5.2.3.3. Sprint Backlog 3
 
 El objetivo del Sprint 3 es entregar la primera versión desplegada de los Web Services de SmartStock, para que la aplicación Angular funcione con datos reales y persistentes. El sprint contiene las 15 Technical Stories (TS01 a TS15), que suman 45 Story Points, y 40 tareas con 164 horas en total. Las tareas de soporte (setup, documentación, integración, revisión cruzada y pruebas) no tienen Story Points propios. La autenticación (T-TS04.1 a T-TS04.4) se implementa en este sprint: el despliegue inicial usó una seguridad temporal abierta y el filtro JWT la reemplazó al cierre. El tablero del sprint está en Trello (figura 236) y su dirección pública, escrita como texto simple, es: 
-URL pública del tablero de Trello:`https://trello.com/b/m2D1USjs/sprint-backlog-3-source`
+URL pública del tablero de Trello: <https://trello.com/b/m2D1USjs/sprint-backlog-3-source>
 
 **Figura 237**
 
@@ -1305,7 +1303,7 @@ En este sprint la implementación se concentró en el repositorio de Web Service
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
-En el Sprint 3 la Frontend Web Application Angular quedó conectada a los Web Services reales: las vistas de IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring (incluidas ventas, compras y proveedores) y Analytics & Reporting funcionan con datos persistentes en MySQL en lugar de la Fake API. El cambio se concentró en la dirección base del servicio (apiBaseUrl) y en el inicio de sesión: ahora la aplicación usa el token JWT y cada negocio solo ve sus propios datos. Cada captura se rotula con la historia que cubre. El video que muestra la navegación lograda en el sprint se llama upc-pre202620-1asi0729-7729-nexostock-product-navigation-sprint-3.mp4 y su dirección, escrita como texto simple, es:`https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f946_upc_edu_pe/IQBdzCqqjN2bRZw1igPd50NKAWzK-qGA2o6WDNVhILYWqao?e=ZpZHyF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D`
+En el Sprint 3 la Frontend Web Application Angular quedó conectada a los Web Services reales: las vistas de IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring (incluidas ventas, compras y proveedores) y Analytics & Reporting funcionan con datos persistentes en MySQL en lugar de la Fake API. El cambio se concentró en la dirección base del servicio (apiBaseUrl) y en el inicio de sesión: ahora la aplicación usa el token JWT y cada negocio solo ve sus propios datos. Cada captura se rotula con la historia que cubre. El video que muestra la navegación lograda en el sprint se llama upc-pre202620-1asi0729-7729-nexostock-product-navigation-sprint-3.mp4 y su dirección, escrita como texto simple, es:<https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f946_upc_edu_pe/IQBdzCqqjN2bRZw1igPd50NKAWzK-qGA2o6WDNVhILYWqao?e=ZpZHyF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>
 
 **Tabla 51**
 
@@ -1329,11 +1327,17 @@ En el Sprint 3 la Frontend Web Application Angular quedó conectada a los Web Se
 
 **Figura 238**
 
-*Autenticación en la aplicación: (a) registro de negocio, (b) inicio de sesión y (c) error por credenciales inválidas (US01, US02 y US03)*
+*Autenticación en la aplicación*
+
+**(a) registro de negocio**
 
 ![Registro de negocio en la aplicación Angular](../assets/chapter-5/angular-sign-up.png)
 
+**(b) inicio de sesión**
+
 ![Inicio de sesión en la aplicación Angular](../assets/chapter-5/angular-sign-in.png)
+
+**(c) error por credenciales inválidas (US01, US02 y US03)**
 
 ![Error por credenciales inválidas en la aplicación Angular](../assets/chapter-5/angular-sign-in-invalid.png)
 
@@ -1341,11 +1345,25 @@ En el Sprint 3 la Frontend Web Application Angular quedó conectada a los Web Se
 
 **Figura 239**
 
-*Pantalla de Ventas: (a) venta registrada, (b) rechazo por stock insuficiente, (c) historial por fechas y (d) detalle (US26, US27 y US28)*
+*Pantalla de Ventas (US26, US27 y US28)*
 
-![Flujo de registro de una venta con 2 unidades de arroz por S/ 16.00](../assets/chapter-5/A15_Flujo_de_venta.png)
+**(a) Venta registrada**
 
-*Nota.* Elaboración propia
+<img src="../assets/chapter-5/239a.png" style="max-height:6.6cm">
+
+**(b) Rechazo por stock insuficiente**
+
+<img src="../assets/chapter-5/239b.png" style="max-height:6.6cm">
+
+**(c) Historial de ventas por fechas**
+
+<img src="../assets/chapter-5/239c.png" style="max-height:6.6cm">
+
+**(d) Detalle de venta**
+
+<img src="../assets/chapter-5/239d.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
 
 **Figura 240**
 
@@ -1401,34 +1419,67 @@ Al intentar vincular un sensor que ya está en uso, la aplicación rechaza la op
 
 *Alertas activas y botón de compra desde una alerta de stock bajo (US12 y US32)*
 
-(completar - LEO)
+**(a) Alertas activas de stock bajo y opción de registrar compra**
 
-*Nota.* Elaboración propia
+<img src="../assets/chapter-5/alertas243.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
 
 **Figura 244**
 
-*Catálogo de productos: (a) registro, (b) edición y (c) umbral mínimo con su error de validación (US13, US14 y US05)*
+*Catálogo de productos (US13, US14 y US05)*
 
-(completar - CANDY)
+**(a) Registro de producto**
 
-*Nota.* Elaboración propia
+<img src="../assets/chapter-5/244itema.png" style="max-height:6.6cm">
+
+**(b) Edición de producto**
+
+<img src="../assets/chapter-5/244itemb.png" style="max-height:6.6cm">
+
+**(c) Umbral mínimo con error de validación**
+
+<img src="../assets/chapter-5/244itemc.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
 
 **Figura 245**
 
-*Proveedores y compras: (a) proveedor creado, (b) formulario de nueva compra, (c) compra recibida y (d) historial por fechas con una compra pendiente (US29, US30 y US31)*
+*Proveedores y compras (US29, US30 y US31)*
 
-(completar - CANDY)
+**(a) Proveedor creado**
 
-*Nota.* Elaboración propia
+<img src="../assets/chapter-5/245a.png" style="max-height:6.6cm">
+
+**(b) Formulario de nueva compra**
+
+<img src="../assets/chapter-5/245b.png" style="max-height:6.6cm">
+
+**(c) Compra recibida**
+
+<img src="../assets/chapter-5/245c.png" style="max-height:6.6cm">
+
+**(d) Historial por fechas con una compra pendiente**
+
+<img src="../assets/chapter-5/245d.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
 
 **Figura 246**
 
 *Monitoreo de inventario y alertas: (a) lista de productos con su nivel de stock, (b) comparación entre el stock físico y el registrado y (c) alerta de stock bajo del arroz (US08, US11 y US12)*
 
+**(a) Lista de productos con su nivel de stock (US08)**
+
+![Lista de productos con stock registrado y nivel de inventario](../assets/chapter-5/246a.png)
+
+**(b) Comparación entre el stock físico y el registrado (US11)**
+
+![Comparación del stock físico y registrado de los productos](../assets/chapter-5/246b.png)
 
 **(c) Alerta de stock bajo del arroz (US12)**
 
-![Alerta activa de stock bajo para el arroz con 2 unidades registradas](../assets/chapter-5/A15_Alerta_de_stock_bajo.png)
+![Alerta activa de stock bajo para el arroz con 2 unidades registradas](../assets/chapter-5/246c.png)
 
 *Nota.* Elaboración propia
 
@@ -1444,7 +1495,9 @@ Al intentar vincular un sensor que ya está en uso, la aplicación rechaza la op
 
 ![(b) Sensor en línea en la aplicación](../assets/chapter-5/tb2-247b.png)
 
-(completar - LEO: alerta de discrepancia en la app. La imagen del archivo es una alerta LOW_STOCK, no una discrepancia R20, así que no sirve aquí.)
+**(c) Alerta de discrepancia de stock en la aplicación (R20)**
+
+![(c) Alerta de discrepancia](../assets/chapter-5/247c.png)
 
 *Nota.* Elaboración propia
 
@@ -1452,9 +1505,15 @@ Al intentar vincular un sensor que ya está en uso, la aplicación rechaza la op
 
 *Dashboard con ventas y compras del día, y reporte por período (US15 y US25)*
 
-![(a) Dashboard con ventas y compras del día](../assets/chapter-5/tb2-248.png)
+**(a) Dashboard con ventas y compras del día (US15)**
 
-*Nota.* Elaboración propia
+<img src="../assets/chapter-5/248a.png" style="max-height:6.6cm">
+
+**(b) Reporte por período (US25)**
+
+<img src="../assets/chapter-5/248b.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -1577,27 +1636,55 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 *Swagger de productos: registro, listado, detalle, actualización, umbral mínimo y eliminación (TS13, US05, US13 y US14)*
 
-(completar - CANDY)
+**(a) Registro de producto**
 
-*Nota.* Elaboración propia
+![Registro de un nuevo producto mediante POST /api/productos](../assets/chapter-5/252a.png)
+
+**(b) Listado de productos**
+
+![Listado de productos registrados mediante GET /api/productos](../assets/chapter-5/252b.png)
+
+**(c) Detalle de producto**
+
+![Consulta de los datos de un producto mediante GET /api/productos/{id}](../assets/chapter-5/252c.png)
+
+**(d) Actualización de producto**
+
+![Actualización de los datos de un producto mediante PUT /api/productos/{id}](../assets/chapter-5/252d.png)
+
+**(e) Configuración del umbral mínimo**
+
+![Actualización del umbral mínimo de un producto](../assets/chapter-5/252e.png)
+
+**(f) Eliminación de producto**
+
+![Eliminación de un producto mediante el endpoint DELETE](../assets/chapter-5/252f.png)
+
+*Nota.* Elaboración propia.
 
 **Figura 253**
 
 *Swagger de stock: ajuste e historial de movimientos de un producto (TS14)*
 
-![Ajuste e historial de movimientos](../assets/chapter-5/tb2-253.png)
+**(a) Ajuste de stock de un producto**
 
-*Nota.* Elaboración propia
+<img src="../assets/chapter-5/253a.png" style="max-height:6.6cm">
+
+**(b) Historial de movimientos de un producto**
+
+<img src="../assets/chapter-5/253b.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
 
 **Figura 254**
 
 *Swagger de monitoreo de inventario: comparación físico vs. registrado, detalle de stock y movimientos por fechas (TS02, US11 y TS15)*
 
-![Monitoreo de inventario](../assets/chapter-5/tb2-254a.png)
-![Monitoreo de inventario](../assets/chapter-5/tb2-254b.png)
-![Monitoreo de inventario](../assets/chapter-5/tb2-254c.png)
+![Comparación físico vs. registrado en Swagger](../assets/chapter-5/254a.png)
 
-*Nota.* Elaboración propia
+![Detalle de stock en Swagger](../assets/chapter-5/254b.png)
+
+*Nota.* Elaboración propia.
 
 **Figura 255**
 
@@ -1611,11 +1698,11 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 *GET /api/dashboard y GET /api/reportes en Swagger (US15 y US25)*
 
-![Dashboard y reportes en swagger](../assets/chapter-5/tb2-256a.png)
-![Dashboard y reportes en swagger](../assets/chapter-5/tb2-256b.png)
-![Dashboard y reportes en swagger](../assets/chapter-5/tb2-256c.png)
+![Consulta del dashboard en Swagger](../assets/chapter-5/256a.png)
 
-*Nota.* Elaboración propia
+![Consulta de reportes en Swagger](../assets/chapter-5/256b.png)
+
+*Nota.* Elaboración propia.
 
 **Figura 257**
 
@@ -1641,25 +1728,43 @@ Commits de documentación: ver Tabla 50 (sección 5.2.3.4)
 
 *Swagger de canales de notificación: consulta y activación o desactivación (US09 y US10)*
 
-(completar - LEO)
+![Consulta de canales de notificación en Swagger](../assets/chapter-5/259a.png)
 
-*Nota.* Elaboración propia
+![Activación o desactivación de canales de notificación en Swagger](../assets/chapter-5/259b.png)
+
+*Nota.* Elaboración propia.
 
 **Figura 260**
 
 *Swagger de proveedores: registro, listado, detalle, actualización y desactivación (TS09 y US29)*
 
-(completar - CANDY)
+![Registro de proveedor en Swagger](../assets/chapter-5/260a.png)
 
-*Nota.* Elaboración propia
+![Listado de proveedores en Swagger](../assets/chapter-5/260b.png)
+
+![Detalle de proveedor en Swagger](../assets/chapter-5/260c.png)
+
+![Actualización de proveedor en Swagger](../assets/chapter-5/260d.png)
+
+![Desactivación de proveedor en Swagger](../assets/chapter-5/260e.png)
+
+*Nota.* Elaboración propia.
 
 **Figura 261**
 
 *Swagger de compras: registro, listado, detalle, recepción y cancelación (TS10, TS11, TS12, US30 y US31)*
 
-(completar - CANDY)
+![Registro de compra en Swagger](../assets/chapter-5/261a.png)
 
-*Nota.* Elaboración propia
+![Listado de compras en Swagger](../assets/chapter-5/261b.png)
+
+![Detalle de compra en Swagger](../assets/chapter-5/261c.png)
+
+![Recepción de compra en Swagger](../assets/chapter-5/261d.png)
+
+![Cancelación de compra en Swagger](../assets/chapter-5/261e.png)
+
+*Nota.* Elaboración propia.
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
@@ -1701,11 +1806,11 @@ Durante el Sprint 3 el alcance de despliegue incluyó los Web Services, la base 
 
 **Figura 264**
 
-*Tablas del esquema de SmartStock*
+*Tablas del esquema de SmartStock en MySQL*
 
-`accounts`, `alerts`, `businesses`, `movements`, `notification_channels`, `outbound_messages`, `password_reset_tokens`, `products`, `purchase_items`, `purchases`, `sale_items`, `sales`, `sensor_readings`, `sensors`, `suppliers`.
+![Tablas del esquema de SmartStock en Railway](../assets/chapter-5/264.png)
 
-*Nota.* Elaboración propia. Lista de las 15 tablas que genera el modelo de datos, obtenida en una base MySQL 8.4 de pruebas.
+*Nota.* Elaboración propia. Visualización de las 15 tablas del esquema de SmartStock en la base de datos MySQL alojada en Railway.
 
 **Figura 265**
 
@@ -1747,50 +1852,105 @@ En el Sprint 3 los cinco integrantes aportaron commits en el repositorio de Web 
 
 *Nota. Elaboración propia*
 
-**Figura 267**  
+**Figura 267**
+
 *Contributors del repositorio de Web Services*
 
-*Nota. Elaboración propia*
+![Contributors del repositorio de Web Services](../assets/chapter-5/267.png)
 
-**Figura 268**  
+*Nota.* Elaboración propia.
+
+**Figura 268**
+
 *Pulse del repositorio de Web Services*
 
-*Nota. Elaboración propia*
+![Pulse del repositorio de Web Services](../assets/chapter-5/268.png)
 
-**Figura 269**  
+*Nota.* Elaboración propia.
+
+**Figura 269**
+
 *Network graph del repositorio de Web Services*
 
-*Nota. Elaboración propia*
+![Network graph del repositorio de Web Services](../assets/chapter-5/269.png)
+
+*Nota.* Elaboración propia.
 
 ### 5.2.4. Sprint 4
 
 #### 5.2.4.1. Sprint Planning 4
 
+**Tabla 55**
+
+*Sprint Planning 4*
+
+| **Campo** | **Detalle** |
+|---|---|
+| Sprint # | 4 |
+| Date | 2026-11-25 |
+| Time | 3:00 PM |
+| Location | Reunión virtual |
+| Prepared By | Vizcarra Mamani, Candy Milagros |
+| Attendees | Crispin Valdivia, Angel Gabriel; Lopez Rimachi, Sebastian Leonardo; Montañez Salinas, Lorena Ariana; Tuesta Girón, Kiara Lucia; Vizcarra Mamani, Candy Milagros |
+| Sprint 3 – Review Summary | Durante el Sprint 3 se desarrolló y desplegó la primera versión de los Web Services de SmartStock, permitiendo conectar la aplicación Angular con los servicios del backend y los datos persistentes en MySQL. Se implementaron 15 Technical Stories (TS01 a TS15), que representaron 45 Story Points, distribuidos en 32 tareas con un esfuerzo estimado de 162 horas. Se trabajaron los bounded contexts de IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring y Analytics & Reporting. Esta integración permitió avanzar desde el uso de datos simulados hacia la utilización de servicios reales. |
+| Sprint 3 – Retrospective Summary | Durante el Sprint 3 se mantuvo la distribución del trabajo por bounded contexts y el uso de GitFlow mediante ramas de funcionalidad y pull requests. La comunicación entre contextos mediante ACL facades y eventos de Spring permitió organizar la integración del backend. Asimismo, se incorporó la autenticación mediante JWT para proteger las operaciones del sistema. Para el siguiente sprint se priorizó reforzar las pruebas de integración, verificar los contratos de las API, validar los despliegues en producción y completar las evidencias técnicas y documentales. |
+| Sprint 4 Goal | Our focus is on stabilizing, integrating, and releasing the final version of SmartStock. We believe it delivers reliable inventory management, secure access, and operational control to minimarket and bodega owners. This will be confirmed when the main business workflows are successfully validated, the Web Application communicates correctly with the deployed Web Services, Swagger UI and OpenAPI documentation are accessible through Railway using HTTPS, protected endpoints require valid JWT authentication, and the final software versions are verified with their corresponding deployment and testing evidence. |
+| Sprint 4 Velocity | Pendiente de estimación según el Sprint Backlog 4. |
+| Sum of Story Points | Pendiente de consolidación según el Sprint Backlog 4. |
+
+*Nota.* Elaboración propia.
+
+Para el Sprint 4, el equipo acordó los siguientes puntos:
+
+(1) Completar y validar las funcionalidades incorporadas en la versión de trabajo del backend, incluyendo la recuperación y el restablecimiento de contraseñas, la configuración SMTP y el control de solicitudes de venta mediante `Idempotency-Key`.
+
+(2) Incorporar el acceso a la página de Términos y Condiciones desde el footer de la Frontend Web Application, utilizando la página existente en el Landing Page y manteniendo la disponibilidad de los contenidos en inglés y español.
+
+(3) Habilitar y verificar Swagger UI y OpenAPI en el entorno de producción de Railway mediante HTTPS, manteniendo la autenticación JWT en los endpoints de negocio protegidos.
+
+(4) Ejecutar las verificaciones de calidad del backend y frontend antes de integrar los cambios, registrando los resultados reales de compilación y pruebas.
+
+(5) Mantener la organización del trabajo por bounded contexts, respetando las responsabilidades asignadas a cada integrante del equipo: IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring y Analytics & Reporting.
+
+(6) Trabajar mediante ramas de funcionalidad creadas desde `develop`, integrando los cambios mediante pull requests y revisiones cruzadas. No realizar modificaciones directas en las ramas `main` ni `develop`.
+
+(7) Mantener la compatibilidad de los contratos de las API. Cualquier modificación de rutas, parámetros, campos o respuestas deberá comunicarse al equipo antes de su integración.
+
+(8) Realizar las pruebas de integración de los bounded contexts y validar los principales flujos de negocio mediante datos persistentes, verificando la comunicación entre la Frontend Web Application, los Web Services y la base de datos MySQL.
+
+(9) Congelar el desarrollo de nuevas funcionalidades el viernes 27 de noviembre de 2026 a las 20:00 horas. El sábado 28 de noviembre se permitirá una ventana de correcciones críticas autorizadas por la líder del equipo hasta las 10:00 horas. Después de ese horario no se realizarán modificaciones de código, salvo una autorización excepcional debidamente documentada.
+
+(10) Preparar las versiones finales de los productos digitales de SmartStock, documentando los commits, pull requests, etiquetas de versión, resultados de pruebas y evidencias de despliegue correspondientes a los Web Services, la Frontend Web Application y el Landing Page.
+
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
-Los aspectos de este sprint son los bounded contexts del backend del Sprint 3 (IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring y Analytics & Reporting) más dos aspectos propios del cierre del producto: el despliegue y la documentación de los servicios en Railway (Swagger UI y OpenAPI públicos, release v1.2.0) y la integración y las pruebas finales de la versión entregada. Cada integrante conserva el liderazgo del contexto que construyó, y L indica el líder del aspecto y C a quienes colaboran.
+Los aspectos de este sprint comprenden los bounded contexts del backend desarrollados durante el Sprint 3 (IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring y Analytics & Reporting), además de dos aspectos propios del cierre del producto: el despliegue y la documentación de los servicios en Railway (Swagger UI, OpenAPI y release v1.2.0 del backend), y la integración y las pruebas finales de la versión entregada.
 
-**Tabla XX**
+Cada integrante conserva el liderazgo del bounded context que desarrolló. En la siguiente matriz, L representa al líder del aspecto y C a los integrantes que colaboran en su desarrollo.
+
+**Tabla 56**
 
 *Matriz de liderazgo y colaboración (LACX) del Sprint 4*
 
 | **Team Member (Last Name, First Name)** | **GitHub Username** | **IAM** | **IoT Device** | **Alerts & Restocking** | **Product Catalog** | **Inventory Monitoring** | **Analytics & Reporting** | **Despliegue y documentación de servicios** | **Integración y pruebas finales** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|---|---|---|---|
 | Crispin Valdivia, Angel Gabriel | @FaureGalliard | C | L | C | C | C | C | L | C |
 | Lopez Rimachi, Sebastian Leonardo | @leonardoXd1323 | C | C | L | C | C | C | C | C |
 | Montañez Salinas, Lorena Ariana | @Lore-MS | L | C | C | C | C | C | C | C |
 | Tuesta Girón, Kiara Lucia | @kitu05g | C | C | C | C | L | L | C | C |
 | Vizcarra Mamani, Candy Milagros | @candyvizz | C | C | C | L | C | C | C | L |
 
-*Nota. Elaboración propia*
+*Nota.* Elaboración propia.
 
 #### 5.2.4.3. Sprint Backlog 4
-El objetivo del Sprint 4 es estabilizar SmartStock, verificar los flujos principales con los Web Services desplegados y preparar la publicación de la versión final v1.0.0. El sprint reúne 19 tareas con un esfuerzo estimado de 63 horas. Las tareas abarcan la validación de la autenticación y las ventas, la integración de la aplicación web con la API y la preparación de las evidencias de la versión final.
 
-URL del tablero de Trello  
+El objetivo del Sprint 4 es estabilizar SmartStock, verificar los principales flujos de negocio mediante los Web Services desplegados y preparar la publicación de las versiones finales de los productos digitales. El sprint reúne 19 tareas con un esfuerzo estimado de 63 horas. Las tareas abarcan la validación de la autenticación y las ventas, la integración de la Frontend Web Application con la API, las pruebas finales y la preparación de las evidencias de desarrollo, ejecución y despliegue.
+
+URL del tablero de Trello:
+
 https://trello.com/b/m2D1USjs/sprint-backlog-4-source
 
-**Figura 269A**
+**Figura 270**
 
 *Tablero de Trello del Sprint Backlog 4*
 
@@ -1800,7 +1960,7 @@ https://trello.com/b/m2D1USjs/sprint-backlog-4-source
 
 Los identificadores N y T corresponden a las tareas del plan TB2. Las validaciones de recuperación de contraseña e idempotencia se vinculan con las historias técnicas TS04 y TS07, respectivamente.
 
-**Tabla 56A**
+**Tabla 57**
 
 *Sprint Backlog 4*
 
@@ -1818,7 +1978,7 @@ Los identificadores N y T corresponden a las tareas del plan TB2. Las validacion
 | 4 | TS-SH | Soporte técnico | T12 | Verify English and Spanish localization | Revisar los textos de la interfaz, los mensajes y la documentación en inglés y español latinoamericano en los tres productos. | 3 | Tuesta Girón, Kiara Lucia | To Do |
 | 4 | TS-SH | Soporte técnico | T13 | Verify accessibility | Probar la navegación por teclado y revisar los atributos ARIA del Landing Page y de la aplicación web. | 3 | Tuesta Girón, Kiara Lucia | To Do |
 | 4 | TS-SH | Soporte técnico | T14 | Verify terms links in both products | Abrir la página de términos desde el pie de página del Landing Page y desde el de la aplicación web publicada. | 2 | Lopez Rimachi, Sebastian Leonardo | To Do |
-| 4 | TS-SH | Soporte técnico | N16 | Release version v1.0.0 | Tras validar la integración, Candy autoriza el release y Ángel crea el tag `v1.0.0` y ejecuta el despliegue. Verificar las versiones publicadas. | 4 | Vizcarra Mamani, Candy Milagros y Crispin Valdivia, Angel Gabriel | To Do |
+| 4 | TS-SH | Soporte técnico | N16 | Release final software versions | Tras validar la integración, Candy autoriza el release y Ángel gestiona las etiquetas de versión y el despliegue correspondiente. Verificar las versiones finales publicadas de los productos digitales. | 4 | Vizcarra Mamani, Candy Milagros y Crispin Valdivia, Angel Gabriel | To Do |
 | 4 | TS-DOC | Documentación técnica | T04 | Consolidate development evidence | Registrar el repositorio, la rama, el hash, el mensaje y la fecha de los commits del Sprint 4. Incluir la referencia al release. | 3 | Lopez Rimachi, Sebastian Leonardo | To Do |
 | 4 | TS-DOC | Documentación técnica | T05 | Capture execution evidence | Tomar capturas y grabar un video de navegación de los flujos finales. Registrar la versión y la URL del despliegue probado. | 3 | Lopez Rimachi, Sebastian Leonardo | To Do |
 | 4 | TS-DOC | Documentación técnica | T06 | Document service evidence | Registrar las URLs públicas de Swagger UI y del JSON OpenAPI. Adjuntar capturas de la documentación y de la autorización mediante JWT. | 3 | Crispin Valdivia, Angel Gabriel | To Do |
@@ -1830,9 +1990,88 @@ Los identificadores N y T corresponden a las tareas del plan TB2. Las validacion
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
+Durante el Sprint 4, el equipo NexoStock orientó sus actividades de desarrollo hacia la estabilización, integración y preparación de las versiones finales de los productos digitales de SmartStock. Los cambios se concentraron en los repositorios de Web Services, Frontend Web Application y Landing Page.
+
+En los Web Services se incorporaron mejoras relacionadas con la recuperación de contraseñas, la configuración de notificaciones mediante Mailtrap y Twilio, la seguridad de los endpoints, la disponibilidad de Swagger UI en producción, el monitoreo de sensores y la consulta de información de compras y movimientos de inventario.
+
+En la Frontend Web Application se implementaron mejoras en el flujo de recuperación de contraseñas, el registro de sensores, la sincronización del estado del stock, la visualización de compras y ventas y la generación de comprobantes imprimibles. Asimismo, se incorporaron los términos y condiciones en español e inglés en la rama `develop` y se actualizó la dirección de la API de producción para mantener la comunicación con los Web Services desplegados en Railway.
+
+En el Landing Page se actualizaron las referencias a los videos del proyecto y se registraron cambios relacionados con la publicación de los contenidos audiovisuales del equipo.
+
+El desarrollo se gestionó mediante Git y GitHub, utilizando ramas de funcionalidad, integración mediante pull requests y sincronización entre las ramas principales. La siguiente tabla presenta una selección de 20 commits representativos registrados durante las actividades de desarrollo y cierre técnico comprendidas entre el 25 de noviembre y el 1 de diciembre de 2026, junto con las ramas en las que se verificó su integración.
+
+**Tabla 58**
+
+*Development Evidence for Sprint Review – Sprint 4*
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Committed on** | **Author** |
+|---|---|---|---|---|---|
+| smartstock-backend | main / develop | `b778e7a` | feat(devices): add sensor connection status endpoint TS05 | 2026-11-25 | candyvizz |
+| smartstock-frontend | develop | `f7f5093` | feat(frontend): add bilingual terms and conditions | 2026-11-26 | Sebastian Lopez |
+| smartstock-backend | main / develop | `60c55c6` | fix(purchasing): expose purchase date and stock movement metadata | 2026-11-27 | candyvizz |
+| smartstock-frontend | main | `8c533d9` | fix(purchasing): display purchase details and stock movements | 2026-11-27 | candyvizz |
+| smartstock-frontend | main | `ea2735c` | fix(config): update production Railway API URL | 2026-11-27 | candyvizz |
+| smartstock-backend | main / develop | `32f615e` | fix(swagger): enable API docs in production | 2026-11-28 | candyvizz |
+| smartstock-backend | main / develop | `5dfd42a` | fix(security): disable generated default user | 2026-11-28 | candyvizz |
+| smartstock-backend | main / develop | `bf4257b` | fix(iam): enable SMTP password reset delivery | 2026-11-29 | candyvizz |
+| smartstock-backend | main / develop | `1efc788` | feat(iam): add Mailtrap API password reset notifier | 2026-11-29 | candyvizz |
+| smartstock-frontend | main | `4541ddd` | feat(iam): implement password reset flow | 2026-11-29 | candyvizz |
+| smartstock-frontend | main | `8453499` | fix(sales): display stock movements in sale details | 2026-11-29 | candyvizz |
+| smartstock-backend | main / develop | `0f674a1` | fix(alerts): send stock notifications via Mailtrap API | 2026-11-30 | candyvizz |
+| smartstock-backend | main / develop | `fe5443e` | feat(alerts): configure Twilio WhatsApp content SID | 2026-11-30 | Lorena Montañez |
+| smartstock-frontend | main | `cdff426` | feat(devices): add sensor registration and sync product stock status | 2026-11-30 | candyvizz |
+| smartstock-frontend | main | `225edf4` | feat(receipts): add printable sales and purchase receipts | 2026-11-30 | candyvizz |
+| smartstock-frontend | main | `9099f1f` | fix(catalog): handle missing sensor weight in product details | 2026-11-30 | candyvizz |
+| smartstock-frontend | main | `f3cc99b` | fix(purchases): show supplier names in purchase list | 2026-11-30 | candyvizz |
+| smartstock-landing-page | main | `85b11f0` | fix(landing): update About the Team YouTube link | 2026-11-30 | candyvizz |
+| smartstock-landing-page | main | `bdb3ddd` | chore(landing): redeploy updated YouTube videos | 2026-11-30 | candyvizz |
+| smartstock-backend | main / develop | `8345883` | chore(release): prepare version 1.2.0 | 2026-12-01 | Lorena Montañez |
+
+*Nota.* Elaboración propia a partir del historial de commits de los repositorios de NexoStock. La tabla presenta una selección de cambios representativos del periodo analizado. Las ramas indicadas corresponden a las referencias remotas en las que se verificó la presencia de cada commit.
+
+La integración de los cambios se realizó mediante pull requests en GitHub. Entre las principales integraciones del backend se encuentran la configuración de las notificaciones mediante Mailtrap, la incorporación de la plantilla de WhatsApp mediante Twilio y la preparación de la release v1.2.0. En el frontend se integraron las mejoras de registro de sensores, comprobantes imprimibles, visualización del peso de los productos y consulta de los nombres de proveedores en el listado de compras.
+
+**Figura 271**
+
+*Historial de commits de los Web Services durante el Sprint 4 y su cierre técnico*
+
+![Historial de commits del backend](../assets/chapter-5/271.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 272**
+
+*Historial de commits de la Frontend Web Application durante el Sprint 4 y su cierre técnico*
+
+![Historial de commits del frontend](../assets/chapter-5/272.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 273**
+
+*Historial de commits del Landing Page durante el Sprint 4 y su cierre técnico*
+
+![Historial de commits del Landing Page](../assets/chapter-5/273.png)
+
+*Nota.* Elaboración propia.
+
+**Figura 274**
+
+*Release v1.2.0 de los Web Services de SmartStock*
+
+![Release v1.2.0 del backend](../assets/chapter-5/274.png)
+
+*Nota.* Elaboración propia.
+
+Los cambios registrados reflejan las actividades de estabilización, integración y mejora de los productos digitales de SmartStock. La publicación de la versión v1.2.0 de los Web Services y su posterior sincronización con la rama `develop` constituyen hitos del cierre técnico del producto.
+
+El historial de desarrollo incluye actividades posteriores a la fecha de congelamiento establecida en la planificación inicial. Estas se registran como parte del periodo de cierre técnico, distinguiéndolas del calendario originalmente planificado.
+
+Las evidencias de ejecución, documentación de servicios y despliegue de los productos digitales se presentan en las siguientes secciones del informe.
+
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-Para el cierre del Sprint 4 se verificó, en el entorno local, el flujo de recuperación de contraseña del contexto IAM. La prueba se ejecutó con el perfil `local`, con la entrega de recuperación configurada en `log` (`APP_PASSWORDRESET_DELIVERY=log`) y con un usuario de prueba de datos ficticios, registrado antes con `POST /api/auth/register`. En este perfil el token de recuperación se muestra en el registro de la aplicación; en producción no se muestra. El envío del correo no formó parte de esta prueba. Los valores de los tokens se ocultaron en las capturas.
+Para el cierre del Sprint 4 se verificó, en el entorno local, el flujo de recuperación de contraseña del contexto IAM. La prueba se ejecutó con el perfil `local`, con la entrega de recuperación configurada en `log` (`APP_PASSWORDRESET_DELIVERY=log`) y con un usuario de prueba de datos ficticios, registrado previamente mediante `POST /api/auth/register`. En este perfil, el token de recuperación se muestra en el registro de la aplicación; en producción no se muestra. El envío del correo no formó parte de esta prueba. Los valores de los tokens se ocultaron en las capturas.
 
 **Figura 277**
 
@@ -1858,39 +2097,43 @@ Para el cierre del Sprint 4 se verificó, en el entorno local, el flujo de recup
 
 ![(e) Inicio de sesión con la contraseña anterior](../assets/chapter-5/tb2-277e.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia.
 
 En (a), la solicitud responde 200 con un mensaje genérico, redactado de forma condicional. En (b), el backend registra el token generado para el usuario de prueba. En (c), el token y una contraseña nueva restablecen la contraseña y la API responde 200 con el mensaje "Password updated". En (d), el inicio de sesión con la contraseña nueva responde 200 y entrega un token JWT. En (e), el inicio de sesión con la contraseña anterior es rechazado con código 400 y el detalle `INVALID_CREDENTIALS`.
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-En el Sprint 4 se dejó disponible en producción la documentación OpenAPI de los Web Services. El perfil `prod` habilita Swagger UI y el documento OpenAPI, y usa las cabeceras que envía el proxy de Railway para publicar la dirección HTTPS. La documentación es de consulta pública, pero las operaciones de negocio siguen exigiendo el token JWT: una solicitud sin token recibe 401. La recepción de lecturas de los sensores se autentica con la cabecera `X-Device-Key`.
+Durante el Sprint 4 se verificó la disponibilidad de la documentación OpenAPI de los Web Services de SmartStock en el entorno de producción de Railway. La versión v1.2.0 del backend proporciona documentación mediante Swagger UI y OpenAPI 3.1.0, permitiendo consultar las operaciones de la API REST, sus parámetros, esquemas de datos y códigos de respuesta.
 
-Swagger UI: <https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html>
+La documentación se encuentra disponible para consulta pública mediante HTTPS. Las operaciones de negocio protegidas requieren autenticación mediante JWT, mientras que la recepción de lecturas de los dispositivos IoT contempla el mecanismo de autenticación mediante la cabecera `X-Device-Key`.
 
-Documento OpenAPI: <https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs>
+Las direcciones de acceso a la documentación de los servicios son las siguientes:
+
+- Swagger UI: <https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html>
+- Documento OpenAPI: <https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs>
 
 **Tabla 64**
 
 *Operaciones documentadas en producción por grupo*
 
-| Grupo en Swagger | Operaciones | Ruta base |
-| --- | --- | --- |
+| **Grupo en Swagger** | **Operaciones** | **Rutas de referencia** |
+|---|---:|---|
 | Authentication | 4 | `/api/auth` |
 | Products | 6 | `/api/productos` |
-| Inventory | 2 | `/api/productos/{id}` |
-| Inventory monitoring | 3 | `/api/inventario, /api/movimientos-stock` |
+| Inventory | 2 | `/api/productos/{id}/ajustes`, `/api/productos/{id}/movimientos` |
+| Inventory monitoring | 3 | `/api/productos/{id}/detalle`, `/api/movimientos-stock`, `/api/inventario/comparacion` |
 | Sensors | 9 | `/api/sensores` |
-| Device readings | 1 | `/api/device-readings` |
+| Device readings | 1 | `/api/device-readings/{deviceCode}` |
 | Sales | 3 | `/api/ventas` |
 | Purchasing - Suppliers | 5 | `/api/proveedores` |
 | Purchasing - Purchases | 5 | `/api/compras` |
 | Alerts | 1 | `/api/alertas` |
 | Notifications | 2 | `/api/notificaciones` |
 | Notification channels | 2 | `/api/canales-notificacion` |
-| Analytics | 2 | `/api/dashboard, /api/reportes` |
+| Analytics | 2 | `/api/dashboard`, `/api/reportes` |
+| **Total** | **45** | |
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia a partir del documento OpenAPI de la versión v1.2.0 de los Web Services de SmartStock.
 
 **Figura 278**
 
@@ -1904,63 +2147,367 @@ Documento OpenAPI: <https://smartstock-backend-production-df40118a.up.railway.ap
 
 ![(b) Documento OpenAPI](../assets/chapter-5/tb2-265b.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia.
+
+Para verificar el mecanismo de autenticación de las operaciones protegidas, el 1 de diciembre de 2026 se ejecutaron dos solicitudes al endpoint `GET /api/productos` en el entorno de producción.
+
+La primera solicitud se ejecutó sin proporcionar un token JWT y obtuvo una respuesta HTTP 401 Unauthorized. La segunda solicitud se ejecutó con un token JWT válido y obtuvo una respuesta HTTP 200 OK, recuperando cuatro productos activos del negocio utilizado para las pruebas.
 
 **Figura 279**
 
-*Ruta protegida sin token JWT (401) y con token (200)*
+*Verificación de la autenticación JWT en los Web Services de producción*
 
-**(a) Sin token: 401**
+**(a) Solicitud sin token JWT: respuesta HTTP 401**
 
-![(a) Sin token: 401](../assets/chapter-5/tb2-a13-sin-jwt.png)
+![(a) Solicitud sin token JWT](../assets/chapter-5/tb2-a13-sin-jwt.png)
 
-**(b) Con token: 200**
+**(b) Solicitud con token JWT: respuesta HTTP 200**
 
-![(b) Con token: 200](../assets/chapter-5/tb2-a13-con-jwt.png)
+![(b) Solicitud con token JWT](../assets/chapter-5/tb2-a13-con-jwt.png)
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia.
 
-#### 5.2.4.7. Software Deployment Evidence for Sprint Review
-
-En el Sprint 4 se publicó la versión final de los tres productos. El Landing Page y la Frontend Web Application se despliegan en GitHub Pages; los Web Services y la base de datos MySQL, en Railway.
-
-**Tabla 65**
-
-*Despliegue de la versión final*
-
-| Producto | Plataforma | URL desplegada | Versión desplegada |
-| --- | --- | --- | --- |
-| Landing Page | GitHub Pages | <https://nexostock.github.io/smartstock-landing-page/> | Rama `main`, commit `00caa57` |
-| Frontend Web Application | GitHub Pages | <https://nexostock.github.io/smartstock-frontend/> | Rama `main`, commit `539c8de` |
-| Web Services | Railway | <https://smartstock-backend-production-df40118a.up.railway.app> | Rama `main`, commit `46d6061`, versión v1.2.0 |
-
-*Nota.* Elaboración propia
+Asimismo, se verificó la documentación del endpoint `POST /api/device-readings/{deviceCode}`, correspondiente a la recepción de lecturas de los sensores IoT. Esta operación documenta el código del dispositivo, la cabecera `X-Device-Key` y el cuerpo de la solicitud que contiene el peso medido en kilogramos y la fecha de medición.
 
 **Figura 280**
 
-*Despliegue de la versión final en GitHub Pages y Railway*
+*Documentación del mecanismo de autenticación de los dispositivos IoT mediante X-Device-Key*
 
-**(a) Landing Page**
+![Documentación de X-Device-Key en Swagger](../assets/chapter-5/280.png)
 
-![(a) Landing Page](../assets/chapter-5/tb2-s4-landing.png)
+*Nota.* Elaboración propia.
 
-**(b) Frontend Web Application**
+La revisión permitió confirmar la disponibilidad de Swagger UI y OpenAPI en producción, así como la existencia de 45 operaciones REST distribuidas en 13 grupos funcionales.
 
-![(b) Frontend Web Application](../assets/chapter-5/tb2-s4-frontend.png)
+Las pruebas realizadas sobre el endpoint de consulta de productos evidenciaron el funcionamiento del control de acceso mediante JWT. Se identificó como oportunidad de mejora incorporar explícitamente la respuesta HTTP 401 en la documentación OpenAPI de dicho endpoint, dado que el servidor devuelve correctamente este código, aunque Swagger UI lo presenta como una respuesta no documentada.
 
-**(c) Publicación del frontend en GitHub Pages**
+Respecto a los dispositivos IoT, se verificó la documentación de la cabecera X-Device-Key y de los parámetros necesarios para la recepción de lecturas, sin ejecutar nuevas operaciones que modificaran los datos de inventario durante esta revisión.
 
-![(c) Publicación del frontend en GitHub Pages](../assets/chapter-5/tb2-s4-pages.png)
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-**(d) Integración continua de los Web Services**
+Durante el Sprint 4, el equipo NexoStock consolidó el despliegue de la versión final de SmartStock, integrando sus tres productos de software: el Landing Page, la Frontend Web Application y los Web Services. Asimismo, se verificó la disponibilidad de la base de datos MySQL utilizada para la persistencia de la información del sistema.
 
-![(d) Integración continua de los Web Services](../assets/chapter-5/tb2-s4-backend-ci.png)
+El Landing Page y la Frontend Web Application se encuentran publicados en GitHub Pages, mientras que los Web Services, desarrollados con Spring Boot y Java 27, se encuentran desplegados en Railway junto con la base de datos MySQL.
 
-*Nota.* Elaboración propia
+La publicación de los productos se realizó a partir de la rama `main` de sus respectivos repositorios, siguiendo el flujo de trabajo GitFlow adoptado por el equipo.
+
+Las evidencias de despliegue fueron revisadas el 1 de diciembre de 2026, verificando las ejecuciones exitosas de GitHub Actions, la versión publicada de los Web Services y el estado de los servicios alojados en Railway.
+
+**Tabla 65**
+
+*Despliegue de la versión final de SmartStock*
+
+| **Producto o componente** | **Plataforma** | **URL desplegada** | **Versión o referencia** | **Estado** |
+|---|---|---|---|---|
+| Landing Page | GitHub Pages | <https://nexostock.github.io/smartstock-landing-page/> | Rama `main`, commit `85b11f0` | Desplegado |
+| Frontend Web Application | GitHub Pages | <https://nexostock.github.io/smartstock-frontend/> | Rama `main`, commit `d50bdde` | Desplegado |
+| Web Services | Railway | <https://smartstock-backend-production-df40118a.up.railway.app> | Release `v1.2.0`, asociado al commit `46d6061` de `main` | Online |
+| Base de datos MySQL | Railway | Servicio de persistencia conectado al backend | Esquema de 15 tablas y volumen persistente `mysql-volume` | Online |
+
+*Nota.* Elaboración propia a partir de las evidencias de GitHub Actions, GitHub Releases y Railway, revisadas el 1 de diciembre de 2026.
+
+**Despliegue del Landing Page**
+
+El Landing Page se publicó mediante GitHub Pages desde el repositorio `NexoStock/smartstock-landing-page`.
+
+El 30 de noviembre de 2026, a las 17:18 horas (GMT-5), se ejecutó satisfactoriamente el workflow `pages-build-deployment` #7, correspondiente al commit `85b11f0` de la rama `main`.
+
+La ejecución tuvo una duración total de 40 segundos y completó correctamente los siguientes jobs:
+
+- `build`: construcción del contenido del sitio web.
+- `report-build-status`: reporte del estado de construcción.
+- `deploy`: publicación del sitio web en GitHub Pages.
+
+El Landing Page presenta la propuesta de valor de SmartStock, sus funcionalidades, los planes disponibles y los accesos a la aplicación web.
+
+**Despliegue de la Frontend Web Application**
+
+La Frontend Web Application, desarrollada con Angular, se publicó mediante GitHub Pages desde el repositorio `NexoStock/smartstock-frontend`.
+
+El 30 de noviembre de 2026, a las 14:47 horas (GMT-5), se ejecutó satisfactoriamente el workflow `Deploy to GitHub Pages` #12, asociado al Pull Request #35 y al commit `d50bdde` de la rama `main`.
+
+El workflow completó los jobs `build` y `deploy`, con una duración total de 55 segundos.
+
+La aplicación web se encuentra configurada para consumir los Web Services desplegados en Railway, permitiendo la interacción con las funcionalidades de autenticación, gestión de productos, sensores IoT, inventario, proveedores, compras, ventas, alertas y reportes.
+
+Las advertencias registradas durante las ejecuciones de GitHub Actions no impidieron la publicación del Landing Page ni de la Frontend Web Application.
+
+**Despliegue de los Web Services**
+
+Los Web Services se desplegaron en Railway desde el repositorio `NexoStock/smartstock-backend`, mediante la construcción de una imagen Docker utilizando un Dockerfile multi-stage.
+
+La versión final del backend corresponde al release `v1.2.0`, asociado al commit `46d6061` de la rama `main`, integrado mediante el Pull Request #32 desde la rama `release/1.2.0`.
+
+El 1 de diciembre de 2026, a las 01:21 horas (GMT-5), se registró la ejecución exitosa del workflow de integración continua CI #54, con una duración de 2 minutos y 12 segundos.
+
+En Railway se verificó que el despliegue correspondiente al Pull Request #32 se encontraba activo y presentaba el estado `Deployment successful`.
+
+El servicio se encuentra alojado en la región US East, con una réplica activa y utilizando el perfil de producción `prod`.
+
+Las variables de entorno permiten configurar la conexión con MySQL, la autenticación JWT, los orígenes permitidos mediante CORS, los servicios de notificación y la documentación OpenAPI, sin incorporar las credenciales directamente en el repositorio.
+
+La documentación de los Web Services se encuentra disponible en las siguientes direcciones:
+
+- Swagger UI: <https://smartstock-backend-production-df40118a.up.railway.app/swagger-ui/index.html>
+- Documento OpenAPI: <https://smartstock-backend-production-df40118a.up.railway.app/v3/api-docs>
+
+La disponibilidad de la API en producción también fue respaldada mediante las pruebas documentadas en la sección 5.2.4.6, en las cuales el endpoint `GET /api/productos` respondió con HTTP 401 Unauthorized sin autenticación y HTTP 200 OK al proporcionar un token JWT válido.
+
+**Despliegue de la base de datos MySQL**
+
+La base de datos MySQL se encuentra alojada en el mismo proyecto de Railway que los Web Services, denominado `nexostock-smartstock`, dentro del entorno `production`.
+
+Se verificó que tanto el servicio del backend como el servicio MySQL presentaban el estado `Online`.
+
+La base de datos dispone de un volumen persistente denominado `mysql-volume`, destinado a conservar la información almacenada independientemente del ciclo de despliegue de la aplicación.
+
+El esquema de persistencia de SmartStock contiene las siguientes 15 tablas:
+
+- `accounts`
+- `alerts`
+- `businesses`
+- `movements`
+- `notification_channels`
+- `outbound_messages`
+- `password_reset_tokens`
+- `products`
+- `purchase_items`
+- `purchases`
+- `sale_items`
+- `sales`
+- `sensor_readings`
+- `sensors`
+- `suppliers`
+
+La generación y actualización del esquema se realiza mediante Hibernate, utilizando la configuración establecida en Railway a través de la variable `SPRING_JPA_HIBERNATE_DDL_AUTO=update`.
+
+La disponibilidad de estas tablas permite respaldar la persistencia de los datos correspondientes a los diferentes bounded contexts de SmartStock.
+
+**Figura 281**
+
+*Evidencias del despliegue de la versión final de SmartStock en GitHub Pages y Railway*
+
+**(a) Landing Page publicada en GitHub Pages**
+
+![(a) Landing Page publicada en GitHub Pages](../assets/chapter-5/tb2-s4-landing.png)
+
+**(b) Frontend Web Application publicada en GitHub Pages**
+
+![(b) Frontend Web Application publicada en GitHub Pages](../assets/chapter-5/tb2-s4-frontend.png)
+
+**(c) Ejecución exitosa del workflow de despliegue de la Frontend Web Application**
+
+![(c) Despliegue exitoso del frontend en GitHub Pages](../assets/chapter-5/tb2-s4-pages.png)
+
+**(d) Ejecución exitosa del workflow de integración continua de los Web Services**
+
+![(d) Integración continua de los Web Services correspondiente al release v1.2.0](../assets/chapter-5/tb2-s4-backend-ci.png)
+
+**(e) Despliegue activo de los Web Services en Railway**
+
+![(e) Despliegue activo de los Web Services en Railway](../assets/chapter-5/281e.png)
+
+**(f) Base de datos MySQL en Railway y sus 15 tablas**
+
+![(f) Base de datos MySQL en Railway y sus 15 tablas](../assets/chapter-5/281f.png)
+
+**(g) Ejecución exitosa del workflow de despliegue del Landing Page**
+
+![(g) Despliegue exitoso del Landing Page en GitHub Pages](../assets/chapter-5/281g.png)
+
+*Nota.* Elaboración propia. Evidencias obtenidas el 1 de diciembre de 2026 a partir de las plataformas GitHub Pages, GitHub Actions y Railway.
+
+**Resultados del despliegue**
+
+Las evidencias recopiladas durante la revisión final permitieron confirmar la publicación del Landing Page y de la Frontend Web Application en GitHub Pages, así como la disponibilidad de los Web Services correspondientes al release v1.2.0 y de la base de datos MySQL en Railway.
+
+Los workflows de publicación e integración continua finalizaron satisfactoriamente, respaldando el proceso de construcción y despliegue de los productos de software.
+
+Asimismo, se comprobó la disponibilidad de la documentación OpenAPI mediante HTTPS, el funcionamiento del mecanismo de autenticación JWT en las operaciones evaluadas y la existencia del esquema de persistencia de 15 tablas en el entorno de producción.
+
+Estos resultados respaldan el cumplimiento del objetivo de despliegue del Sprint 4 y la disponibilidad de la versión final de SmartStock para su presentación y evaluación.
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
+Durante el Sprint 4, los cinco integrantes del equipo NexoStock colaboraron en las actividades de estabilización, integración, validación, documentación y despliegue de la versión final de SmartStock.
 
+La distribución de responsabilidades se mantuvo conforme a la matriz de liderazgo y colaboración (LACX) presentada en la Tabla 56. Asimismo, los integrantes participaron en actividades transversales de corrección de funcionalidades, integración de cambios mediante pull requests, preparación de evidencias técnicas y consolidación del informe final.
+
+Para analizar la colaboración del equipo, se revisaron los siguientes repositorios de la organización NexoStock:
+
+- Web Services: <https://github.com/NexoStock/smartstock-backend>
+- Frontend Web Application: <https://github.com/NexoStock/smartstock-frontend>
+- Landing Page: <https://github.com/NexoStock/smartstock-landing-page>
+- Project Report: <https://github.com/NexoStock/smartstock-docs>
+
+**Análisis de contribuciones durante el Sprint 4**
+
+Se realizó una auditoría del historial de Git de los cuatro repositorios, considerando los commits accesibles desde las ramas `main` y `develop`, desde el 25 de noviembre de 2026 hasta el corte de revisión técnica del 1 de diciembre de 2026.
+
+Este período comprende las actividades del Sprint 4 y las correcciones posteriores a su cierre planificado, realizadas como parte de la preparación de la entrega final.
+
+Para la contabilización de las contribuciones individuales se excluyeron los merge commits y se evitó contabilizar dos veces un mismo commit presente en ambas ramas. Los cambios integrados mediante commits con hashes diferentes se contabilizaron como registros independientes.
+
+**Tabla 66**
+
+*Distribución de commits por integrante y repositorio durante el Sprint 4 y su cierre técnico*
+
+| **Team Member (Last Name, First Name)** | **GitHub Username** | **Web Services** | **Frontend Web Application** | **Landing Page** | **Project Report** | **Total** |
+|---|---|---:|---:|---:|---:|---:|
+| Crispin Valdivia, Angel Gabriel | @FaureGalliard | 0 | 0 | 0 | 6 | 6 |
+| Lopez Rimachi, Sebastian Leonardo | @leonardoXd1323 | 0 | 1 | 0 | 7 | 8 |
+| Montañez Salinas, Lorena Ariana | @Lore-MS | 2 | 0 | 0 | 24 | 26 |
+| Tuesta Girón, Kiara Lucia | @kitu05g | 0 | 0 | 0 | 1 | 1 |
+| Vizcarra Mamani, Candy Milagros | @candyvizz | 11 | 9 | 2 | 1 | 23 |
+| **Total** | | **13** | **10** | **2** | **39** | **64** |
+
+*Nota.* Elaboración propia a partir de la auditoría del historial de Git de las ramas `main` y `develop`, realizada el 1 de diciembre de 2026. Se excluyen los merge commits y los cambios locales que todavía no han sido publicados en los repositorios remotos.
+
+Se identificaron 64 commits distribuidos entre los cuatro repositorios. De este total, 13 corresponden a los Web Services (20.31 %), 10 a la Frontend Web Application (15.63 %), 2 al Landing Page (3.13 %) y 39 al Project Report (60.94 %).
+
+La mayor concentración de commits en el repositorio de documentación refleja las actividades de consolidación del informe, incorporación de evidencias, actualización de enlaces, revisión de resultados y preparación de los entregables finales.
+
+El número de commits constituye un indicador cuantitativo de actividad en los repositorios, pero no representa de manera exclusiva el esfuerzo, la complejidad, la calidad ni la totalidad de las actividades desarrolladas por cada integrante. También se consideran las pruebas funcionales, las revisiones de código, las integraciones mediante pull requests y las actividades de coordinación.
+
+**Tabla 67**
+
+*Principales contribuciones de los integrantes durante el Sprint 4*
+
+| **Integrante** | **Aspecto de colaboración** | **Principales contribuciones identificadas** |
+|---|---|---|
+| Crispin Valdivia, Angel Gabriel | IoT Device y despliegue de servicios | Integración de los pull requests #31 y #32 del frontend, relacionados con el registro de sensores. Documentación de las evidencias de ejecución de sensores, Swagger UI, configuración de despliegue y publicación de los Web Services. |
+| Lopez Rimachi, Sebastian Leonardo | Alerts & Restocking, Sales y documentación | Implementación de los términos y condiciones bilingües en la Frontend Web Application. Incorporación del Sprint Backlog 4, evidencias de ventas y alertas, documentación Swagger y actualización de su Student Outcome. |
+| Montañez Salinas, Lorena Ariana | IAM, documentación y preparación del release | Configuración de Twilio WhatsApp mediante Content SID, preparación del release v1.2.0, sincronización de las ramas principales, documentación de recuperación de contraseña, entrevistas de validación, conclusiones y generación del informe en PDF. |
+| Tuesta Girón, Kiara Lucia | Inventory Monitoring, Analytics & Reporting y documentación | Incorporación de imágenes y evidencias al informe final mediante el pull request #54 del repositorio de documentación. |
+| Vizcarra Mamani, Candy Milagros | Product Catalog, Purchasing e integración final | Implementación del endpoint de estado de conexión de sensores, correcciones de productos, compras y ventas, habilitación de Swagger en producción, integración de Mailtrap, recuperación de contraseña, comprobantes imprimibles, actualización de enlaces del Landing Page e integración de pull requests. |
+
+*Nota.* Elaboración propia a partir del historial de commits y merge commits de los repositorios de SmartStock.
+
+**Colaboración mediante GitFlow**
+
+Durante el Sprint 4 se mantuvo el flujo de trabajo GitFlow establecido en los sprints anteriores. Las ramas de funcionalidad y corrección permitieron desarrollar cambios específicos antes de integrarlos en las ramas principales del proyecto.
+
+Los pull requests facilitaron la incorporación de funcionalidades, correcciones y actualizaciones documentales, proporcionando trazabilidad sobre los cambios realizados.
+
+Entre las principales integraciones de los Web Services se identificaron:
+
+- Pull Request #18: incorporación del endpoint de estado de conexión de sensores correspondiente a TS05.
+- Pull Request #19: corrección de los detalles de compras y movimientos de inventario.
+- Pull Request #20: integración de los cambios relacionados con Railway.
+- Pull Request #21: habilitación de Swagger UI y OpenAPI en producción.
+- Pull Request #22: desactivación del usuario de seguridad generado por defecto.
+- Pull Requests #24, #25, #26 y #27: configuración y ajustes del flujo de recuperación de contraseña mediante Mailtrap.
+- Pull Requests #28 y #29: integración del envío de notificaciones de stock mediante Mailtrap API.
+- Pull Request #30: configuración del Content SID para las notificaciones de WhatsApp mediante Twilio.
+- Pull Request #31: sincronización de los cambios de la rama `main` hacia `develop`.
+- Pull Request #32: integración del release v1.2.0 en la rama `main`.
+- Pull Request #33: sincronización de la versión publicada hacia la rama `develop`.
+
+En la Frontend Web Application se identificaron integraciones relacionadas con los términos y condiciones bilingües, la recuperación de contraseña, la actualización de la URL de producción de Railway, la gestión de sensores, los detalles de compras y ventas y la generación de comprobantes imprimibles.
+
+La publicación del release `v1.2.0` de los Web Services representó un hito del cierre técnico del Sprint 4, respaldado por la ejecución exitosa del workflow de integración continua y el despliegue activo en Railway, conforme a las evidencias de la sección 5.2.4.7.
+
+**Evidencias de colaboración mediante GitHub Insights**
+
+Para complementar la auditoría del historial de Git, se utilizaron las herramientas Contributors, Pulse y Network graph de GitHub Insights.
+
+Las capturas de Contributors corresponden al período seleccionado de los últimos tres meses y muestran los commits registrados en la rama `main`, excluyendo los merge commits. Por lo tanto, representan la participación acumulada de los integrantes durante el desarrollo del proyecto y no exclusivamente las actividades del Sprint 4.
+
+**Figura 282**
+
+*Contributors del repositorio de Web Services*
+
+![Contributors del repositorio de Web Services](../assets/chapter-5/282.png)
+
+*Nota.* Elaboración propia. Captura de GitHub Insights obtenida el 1 de diciembre de 2026.
+
+La Figura 282 evidencia la participación de los cinco integrantes en el desarrollo acumulado de los Web Services de SmartStock. Las contribuciones corresponden a los diferentes bounded contexts, las funcionalidades de soporte técnico y las actividades de integración del backend.
+
+**Figura 283**
+
+*Pulse del repositorio de Web Services*
+
+![Pulse del repositorio de Web Services](../assets/chapter-5/283.png)
+
+*Nota.* Elaboración propia. Captura de GitHub Insights correspondiente al período del 24 de noviembre al 1 de diciembre de 2026.
+
+La herramienta Pulse permitió identificar la actividad reciente del repositorio de Web Services durante el período comprendido entre el 24 de noviembre y el 1 de diciembre de 2026.
+
+Los principales indicadores registrados fueron los siguientes:
+
+- 15 pull requests integrados.
+- 0 pull requests abiertos dentro del resumen del período.
+- 3 autores activos.
+- 13 commits en la rama `main`, excluyendo merge commits.
+- 27 commits en el conjunto de ramas considerado por GitHub Pulse.
+- 17 archivos modificados en la rama `main`.
+- 413 líneas de código añadidas.
+- 17 líneas de código eliminadas.
+- 1 release publicado, correspondiente a la versión v1.2.0.
+
+Estos resultados evidencian la actividad de integración y preparación de la versión final del backend.
+
+Las cifras de GitHub Pulse presentan un alcance y período diferentes a los de la auditoría de Git de la Tabla 66, por lo que ambos conjuntos de indicadores se interpretan de manera complementaria.
+
+**Figura 284**
+
+*Network graph del repositorio de Web Services*
+
+![Network graph del repositorio de Web Services](../assets/chapter-5/284.png)
+
+*Nota.* Elaboración propia. Captura de GitHub Insights obtenida el 1 de diciembre de 2026.
+
+El Network graph permite visualizar la evolución reciente de las ramas del repositorio, incluyendo las ramas de funcionalidad, corrección, sincronización y preparación del release.
+
+Se identifican las integraciones relacionadas con la habilitación de Swagger en producción, la recuperación de contraseña, la configuración de Mailtrap y Twilio WhatsApp, así como la preparación de la versión `release/1.2.0` y su integración en las ramas principales.
+
+Esta evidencia respalda la aplicación del flujo de trabajo GitFlow durante las actividades de estabilización y cierre técnico de SmartStock.
+
+**Figura 285**
+
+*Contributors del repositorio de Frontend Web Application*
+
+![Contributors del repositorio de Frontend Web Application](../assets/chapter-5/285.png)
+
+*Nota.* Elaboración propia. Captura de GitHub Insights obtenida el 1 de diciembre de 2026.
+
+La Figura 285 muestra la participación acumulada de los cinco integrantes en el repositorio de la Frontend Web Application. Durante el Sprint 4 y su cierre técnico, las actividades identificadas se concentraron en la corrección de funcionalidades, la integración con los Web Services de producción y la mejora de los flujos de negocio disponibles en la aplicación web.
+
+**Figura 286**
+
+*Contributors del repositorio de Landing Page*
+
+![Contributors del repositorio de Landing Page](../assets/chapter-5/286.png)
+
+*Nota.* Elaboración propia. Captura de GitHub Insights obtenida el 1 de diciembre de 2026.
+
+La Figura 286 evidencia la participación acumulada de los cinco integrantes en el desarrollo del Landing Page.
+
+Durante el período específico de revisión del Sprint 4, se identificaron dos commits relacionados con la actualización de los enlaces de los videos del proyecto y la publicación del contenido actualizado en GitHub Pages.
+
+**Figura 287**
+
+*Contributors del repositorio de documentación del proyecto*
+
+![Contributors del repositorio de documentación del proyecto](../assets/chapter-5/287.png)
+
+*Nota.* Elaboración propia. Captura de GitHub Insights obtenida el 1 de diciembre de 2026.
+
+La Figura 287 muestra la participación acumulada de los cinco integrantes en la elaboración y actualización del informe del proyecto.
+
+Durante el Sprint 4 y su cierre técnico, el repositorio de documentación concentró 39 commits sin incluir merge commits, correspondientes a la incorporación de evidencias de implementación, actualización del Sprint Backlog, documentación de servicios, entrevistas de validación, conclusiones, anexos y preparación del informe final.
+
+**Análisis de la colaboración del equipo**
+
+Los resultados obtenidos mediante la auditoría de Git y las herramientas GitHub Insights permiten identificar la participación de los cinco integrantes en la consolidación de SmartStock.
+
+Durante el Sprint 4, el trabajo evolucionó desde la implementación de funcionalidades hacia la estabilización del producto, la integración de correcciones, la validación de los servicios desplegados y la preparación de los entregables finales.
+
+El uso de ramas independientes y pull requests permitió conservar la trazabilidad de los cambios y organizar la incorporación de las contribuciones de los integrantes. Asimismo, la integración continua y los mecanismos de despliegue proporcionaron evidencias técnicas sobre la publicación de los productos.
+
+Como oportunidad de mejora, se identificó la necesidad de mantener actualizadas las evidencias de colaboración durante cada sprint, unificar los criterios de contabilización de commits y registrar las actividades de revisión, pruebas e integración que no se reflejan directamente en el número de contribuciones individuales.
+
+Finalmente, la colaboración del equipo permitió consolidar los tres productos de software de SmartStock, disponer de los Web Services y la base de datos MySQL en producción, mantener la documentación OpenAPI disponible mediante HTTPS y avanzar en la preparación del informe final del proyecto.
 
 ## 5.3. Validation Interviews
 
@@ -1975,9 +2522,9 @@ Para agilizar las sesiones, se aplicará una demostración guiada e interactiva:
 
 **Elementos de la sesión de validación**
 
-El Landing Page se evalúa para comprobar la comprensión de la propuesta de valor, los planes, las preguntas frecuentes y el acceso al registro o contacto. Su dirección, escrita como texto simple, es: [(completar - LORENA: dirección del Landing Page de SmartStock, del repositorio de NexoStock).](https://nexostock.github.io/smartstock-landing-page/)
+El Landing Page se evalúa para comprobar la comprensión de la propuesta de valor, los planes, las preguntas frecuentes y el acceso al registro o contacto. Su dirección es: <https://nexostock.github.io/smartstock-landing-page/>
 
-La Web Application se evalúa con los cuatro user flows de cada segmento, que se describen más abajo. Su dirección, escrita como texto simple, es: [(completar - LORENA: dirección de la Web Application de SmartStock, del repositorio de NexoStock).](https://nexostock.github.io/smartstock-frontend/)
+La Web Application se evalúa con los cuatro user flows de cada segmento, que se describen más abajo. Su dirección es: <https://nexostock.github.io/smartstock-frontend/>
 
 **Preparación de la sesión**
 
@@ -2070,7 +2617,7 @@ La Figura 270 muestra el video y los tiempos de cada entrevista son:
 - Entrevista 05: 27:13 - 34:49
 - Entrevista 06: 34:50 - 45:00
 
-**Figura 270**
+**Figura 288**
 
 *Video de entrevistas de validación a propietarios y administradores de minimarkets y bodegas de barrio*
 
@@ -2080,7 +2627,7 @@ La Figura 270 muestra el video y los tiempos de cada entrevista son:
 
 ### Primer Segmento Objetivo (Propietarios y administradores de minimarkets)
 
-**Tabla 55**
+**Tabla 68**
 
 *Registro de la entrevista 1 a propietarios y administradores de minimarkets*
 
@@ -2096,7 +2643,7 @@ La Figura 270 muestra el video y los tiempos de cada entrevista son:
 
 *Nota. Elaboración propia*
 
-**Tabla 56**
+**Tabla 69**
 
 *Registro de la entrevista 2 a propietarios y administradores de minimarkets*
 
@@ -2112,7 +2659,7 @@ La Figura 270 muestra el video y los tiempos de cada entrevista son:
 
 *Nota. Elaboración propia*
 
-**Tabla 57**
+**Tabla 70**
 
 *Registro de la entrevista 3 a propietarios y administradores de minimarkets*
 
@@ -2130,7 +2677,7 @@ La Figura 270 muestra el video y los tiempos de cada entrevista son:
 
 ### Segundo Segmento Objetivo (Propietarios y administradores de bodegas de barrio)
 
-**Tabla 58**
+**Tabla 71**
 
 *Registro de la entrevista 1 a propietarios y administradores de bodegas de barrio*
 
@@ -2146,7 +2693,7 @@ La Figura 270 muestra el video y los tiempos de cada entrevista son:
 
 *Nota. Elaboración propia*
 
-**Tabla 59**
+**Tabla 72**
 
 *Registro de la entrevista 2 a propietarios y administradores de bodegas de barrio*
 
@@ -2162,7 +2709,7 @@ La Figura 270 muestra el video y los tiempos de cada entrevista son:
 
 *Nota. Elaboración propia*
 
-**Tabla XX**
+**Tabla 73**
 
 *Registro de la entrevista 3 a propietarios y administradores de bodegas de barrio*
 
@@ -2186,7 +2733,7 @@ Para este análisis se utilizó la transcripción completa de cuatro entrevistas
 
 #### Primer segmento objetivo: propietarios y administradores de minimarkets
 
-Participaron José Montañez, Cristopher Benavides y Yngrid Ruiz, con edades declaradas de 51, 23 y 23 años, respectivamente. El 66,7 % de los participantes tiene 23 años. José y Cristopher señalaron residir en Jesús María, mientras que el distrito de Yngrid no se especificó en la entrevista disponible.
+En este segmento participaron José Martín Montañez, Cristopher Benavides y Yngrid Ruiz. Las entrevistas permitieron identificar sus percepciones sobre la utilidad de SmartStock y las dificultades observadas durante la demostración guiada.
 
 Los tres participantes relacionaron SmartStock con el control del inventario. José destacó su utilidad para gestionar las existencias, las reposiciones y las alertas; Cristopher reconoció el registro de entradas y salidas de productos; y Yngrid identificó la solución como una herramienta para registrar y administrar el inventario. Asimismo, los tres expresaron confianza en las alertas para decidir cuándo reponer productos.
 
@@ -2194,7 +2741,7 @@ Se identificaron dificultades específicas durante la demostración. José manif
 
 **Hallazgos identificados en las entrevistas de validación de minimarkets**
 
-**Tabla 60**
+**Tabla 74**
 
 *Hallazgos de las entrevistas de validación a propietarios y administradores de minimarkets*
 
@@ -2224,7 +2771,7 @@ Respecto a la adopción, Lincoln prefirió comenzar con el plan Inicial para apr
 
 **Hallazgos identificados en las entrevistas de validación de bodegas de barrio**
 
-**Tabla 61**
+**Tabla 75**
 
 *Hallazgos de las entrevistas de validación a propietarios y administradores de bodegas de barrio*
 
@@ -2285,7 +2832,7 @@ Estas exclusiones delimitan las tareas evaluadas durante las entrevistas; no imp
 
 La severidad se asigna considerando el impacto del problema sobre la tarea y la evidencia disponible.
 
-**Tabla 62**
+**Tabla 76**
 
 *Escala de severidad de los problemas de usabilidad*
 
@@ -2300,7 +2847,7 @@ La severidad se asigna considerando el impacto del problema sobre la tarea y la 
 
 ## Tabla resumen
 
-**Tabla 63**
+**Tabla 77**
 
 *Resumen de los problemas de usabilidad identificados*
 
@@ -2326,7 +2873,7 @@ La severidad se asigna considerando el impacto del problema sobre la tarea y la 
 
 La columna de estado de la pantalla de sensores muestra los valores En línea, Desconectado y Disponible sin explicar qué significan ni qué acción corresponde. José Martín Montañez pudo leer los estados, pero indicó que no los entendía. Cristopher Benavides los interpretó como si el producto estaba siendo contabilizado o si no había datos suficientes. Lincoln Bruno entendió que los sensores estaban «activados». Los tres participantes a quienes se les preguntó por esta columna dieron una lectura distinta o ninguna, lo que muestra que los términos no se corresponden con el lenguaje del usuario. Además, al cierre de su entrevista Lincoln pidió que se explique cómo funciona el sensor.
 
-**Figura 271**
+**Figura 290**
 
 *Pantalla de Sensores con la columna de estado (En línea, Desconectado y Disponible)*
 
@@ -2348,7 +2895,7 @@ Agregar una breve leyenda junto a la columna de estado que explique cada valor: 
 
 Al pedirles que indicaran cómo registrar una venta, Cristopher Benavides y Lincoln Bruno señalaron la opción Comprobante. Cristopher la entendió como el lugar para ver los productos vendidos; Lincoln, como la acción para emitir el comprobante. En cambio, José Martín Montañez encontró el botón Nueva venta. Dos de tres participantes que realizaron esta tarea no encontraron la acción principal de la pantalla, por lo que la acción de registrar y la de consultar una venta no se diferencian con claridad.
 
-**Figura 272**
+**Figura 290**
 
 *Pantalla de Ventas con las opciones Nueva venta y Comprobante*
 
@@ -2370,7 +2917,7 @@ Destacar el botón Nueva venta como acción principal, con mayor tamaño y color
 
 Lincoln Bruno solicitó comprender mejor cómo funcionan los sensores y cómo permiten controlar estantes con numerosos productos. Ian San Martin planteó dudas sobre su funcionamiento, los posibles costos adicionales y los requisitos necesarios para implementarlos en una bodega. Aunque la Landing Page presenta información y preguntas sobre los sensores, las respuestas disponibles muestran que persistieron dudas después de la explicación. Por ello, el hallazgo corresponde a la claridad y suficiencia de la información presentada; no demuestra que dicha información esté completamente ausente.
 
-**Figura 273**
+**Figura 291**
 
 *Landing Page, sección donde se mencionan los sensores de peso*
 
@@ -2392,7 +2939,7 @@ Incluir en la Landing Page y en la aplicación una sección breve «Cómo funcio
 
 José Martín Montañez indicó que lo más importante que faltaba era la lectura del código de barras en ventas y compras, porque las facturas de sus proveedores llegan con 15, 20, 30 y hasta 40 ítems y digitarlos uno por uno toma mucho tiempo. El problema fue señalado por un solo participante, pero afecta a una tarea que el negocio repite a diario.
 
-**Figura 274**
+**Figura 292**
 
 *Formulario Nueva compra de la aplicación web*
 
@@ -2414,7 +2961,7 @@ Incorporar la lectura de códigos de barras en los formularios de venta y compra
 
 Lincoln Bruno esperaba ir de la alerta directamente a la compra, y Cristopher Benavides dijo que la usaría para registrar una nueva compra. Los participantes entendieron bien qué hacer ante la alerta (contactar al proveedor o hacer el pedido), por lo que el problema es leve: el atajo hacia la compra no fue evidente durante la demostración.
 
-**Figura 275**
+**Figura 293**
 
 *Pantalla de Alertas de stock bajo*
 
@@ -2437,7 +2984,7 @@ El video About-the-Product presenta SmartStock a los visitantes del Landing Page
 
 Yngrid Ruiz, participante del segmento de minimarkets, consideró que la aplicación era completa y afirmó que confiaría en las alertas para decidir cuándo reponer, porque los productos estarían registrados en la aplicación (entrevista 3 del video de validación, desde 14:28).
 
-**Figura 276**
+**Figura 294**
 
 *Video About-the-Product publicado en YouTube*
 

@@ -587,7 +587,7 @@ El wireframe de SmartStock organiza de forma clara la página de inicio, mostran
 
 ![Landing Page Wireframe 1](../assets/chapter-4/landingpagewireframe1.png)
 
-* Nota. Wireframe de la estructura principal de inicio del landing page de SmartStock en versión de escritorio.*
+*Nota. Wireframe de la estructura principal de inicio del landing page de SmartStock en versión de escritorio.*
 
 **Figura 34**
 
@@ -1180,7 +1180,7 @@ Los wireflows muestran las rutas que siguen los usuarios entre las diferentes pa
 Se elaboraron wireflows para los dos segmentos objetivo de SmartStock: propietarios y administradores de minimarkets, y propietarios y administradores de bodegas de barrio. Los flujos cubren el acceso a la cuenta, la gestión del catálogo, el monitoreo del stock con sensores IoT, el registro de compras, ventas y proveedores, la reposición desde una alerta de stock bajo y la comparación de inventario. El conjunto completo de wireflows puede consultarse en el siguiente enlace. 
 
 **Link:**
-`https://www.figma.com/board/Tdon4igryTEOc1wl7f5I15/Wireflow-diagrams-SmartStock?node-id=0-1&t=ik1xWHtOIA29fNXh-1`
+<https://www.figma.com/board/Tdon4igryTEOc1wl7f5I15/Wireflow-diagrams-SmartStock?node-id=0-1&t=ik1xWHtOIA29fNXh-1>
 
 #### Dueños y administradores de Minimarkets
 
@@ -1719,7 +1719,7 @@ Los user flows muestran, desde el punto de vista del usuario, el recorrido que s
 Se elaboraron user flows para los dos segmentos objetivo de SmartStock: propietarios y administradores de minimarkets, y propietarios y administradores de bodegas de barrio. Los flujos cubren el acceso a la cuenta, la gestión del catálogo, el monitoreo del stock con sensores IoT, el registro de compras, ventas y proveedores, y la reposición desde una alerta de stock bajo. El conjunto completo puede consultarse en el siguiente enlace.
 
 **Link:**
-`https://www.figma.com/board/Q4SExEhBOi9wb1iWULW9ce/User-Flow-diagrams-SmartStock?node-id=0-1&t=GD9ioBq6MAOymx5J-1`
+<https://www.figma.com/board/Q4SExEhBOi9wb1iWULW9ce/User-Flow-diagrams-SmartStock?node-id=0-1&t=GD9ioBq6MAOymx5J-1>
 
 #### Dueños y administradores de Minimarkets
 
@@ -1946,19 +1946,19 @@ El prototipo interactivo de la aplicación web se elaboró en Figma a partir de 
 
 **Link:**
 
-`https://www.figma.com/proto/UmhwfXcaFyV0VVuE27ASL8/NexoStock-SmartStock-Open-Source?node-id=67-2322&t=AVcSMMYJ210vCUeU-1&scaling=min-zoom&content-scaling=fixed&page-id=3%3A2&starting-point-node-id=67%3A2322`
+<https://www.figma.com/proto/UmhwfXcaFyV0VVuE27ASL8/NexoStock-SmartStock-Open-Source?node-id=67-2322&t=AVcSMMYJ210vCUeU-1&scaling=min-zoom&content-scaling=fixed&page-id=3%3A2&starting-point-node-id=67%3A2322>
 
 ### Segmento 2: Propietarios y administradores de bodegas de barrio
 
 **Link:**
 
-`https://www.figma.com/proto/UmhwfXcaFyV0VVuE27ASL8/NexoStock-SmartStock-Open-Source?node-id=294-757&t=xqYqzXGZf9cDlHhC-1&scaling=min-zoom&content-scaling=fixed&page-id=3%3A3`
+<https://www.figma.com/proto/UmhwfXcaFyV0VVuE27ASL8/NexoStock-SmartStock-Open-Source?node-id=294-757&t=xqYqzXGZf9cDlHhC-1&scaling=min-zoom&content-scaling=fixed&page-id=3%3A3>
 
 ### Prototipo Mobile
 
 **Link:**
 
-`https://www.figma.com/design/ZXJ7Yk6gBQYIItE5B7hcvj/Wireframes-y-mockup-Mobile?node-id=0-1&t=gTdd0STYXGH6kUgr-1`
+<https://www.figma.com/design/ZXJ7Yk6gBQYIItE5B7hcvj/Wireframes-y-mockup-Mobile?node-id=0-1&t=gTdd0STYXGH6kUgr-1>
 
 ## 4.6. Domain-Driven Software Architecture
 
@@ -1979,7 +1979,7 @@ Se utilizó la guía de Philippe Bourgau, proporcionada en la rúbrica del Final
 
 **Miro Board Link:**
 
-`https://miro.com/welcomeonboard/WXlEQy9hRngvZnRPQkVlR3pJMDN5M25TTmpLSUY1Rk1kckJOVU15UnczNVNWQURZN3dUVFAxcitFSFJsUXJFaU5ET1JCc2VweWsrNytLZFliMGRLeEU2Y0VkT2ZMMEZSQmZXeXFHL3dBZ1VuR1Y3emdReUdaZHV1WFFLd3BrWDVNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=815705743217`
+<https://miro.com/welcomeonboard/WXlEQy9hRngvZnRPQkVlR3pJMDN5M25TTmpLSUY1Rk1kckJOVU15UnczNVNWQURZN3dUVFAxcitFSFJsUXJFaU5ET1JCc2VweWsrNytLZFliMGRLeEU2Y0VkT2ZMMEZSQmZXeXFHL3dBZ1VuR1Y3emdReUdaZHV1WFFLd3BrWDVNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=815705743217>
 
 **Figura 184**
 

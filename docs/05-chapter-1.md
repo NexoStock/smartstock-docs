@@ -34,6 +34,8 @@ A continuación, se presentan la misión, visión y valores que guían a nuestra
 | **Visión** | Convertirnos en una startup referente en soluciones inteligentes para la gestión de inventarios en pequeños comercios, contribuyendo a su transformación digital, eficiencia operativa y crecimiento sostenible. |
 | **Valores** | Innovación: buscamos mejorar continuamente nuestras soluciones tecnológicas.<br>Confianza: brindamos información clara y confiable para la toma de decisiones.<br>Eficiencia: promovemos una mejor gestión de recursos e inventarios.<br>Responsabilidad: desarrollamos soluciones orientadas a las necesidades reales de los usuarios.<br>Colaboración: fomentamos una mejor comunicación entre los comercios y sus proveedores mediante información oportuna. |
 
+*Nota. Elaboración propia*
+
 ### 1.1.2. Perfiles de integrantes del equipo
 
 ![Perfil de Angel Gabriel Crispin Valdivia](../assets/chapter-1/angelphoto.png)
@@ -400,7 +402,7 @@ Las hipótesis serán evaluadas mediante pruebas con usuarios pertenecientes a l
 
 #### 1.2.2.4. Lean UX Canvas
 
-Disponible en: `https://drive.google.com/file/d/1i2XQWFPxlGg8gTD2oAxxuiqZ7nckHCu0/view?usp=sharing`
+Disponible en: <https://drive.google.com/file/d/1i2XQWFPxlGg8gTD2oAxxuiqZ7nckHCu0/view?usp=sharing>
 
 **Figura 6**
 
@@ -437,7 +439,7 @@ Como contexto empresarial, PRODUCE reporta que en 2024 existían 2 331 173 Mipym
 
 Fuente: Ministerio de la Producción (2025). Las Mipyme en cifras 2024.
 
-`https://drive.google.com/file/d/1cA56NNQ19692vqOC5qiFTh7LyHq6A3dG/view?usp=sharing`
+<https://drive.google.com/file/d/1cA56NNQ19692vqOC5qiFTh7LyHq6A3dG/view?usp=sharing>
 
 ### Propietarios y administradores de bodegas de barrio
 
@@ -462,7 +464,7 @@ Como contexto del sector comercial, el INEI señala que en Lima Metropolitana y 
 
 Fuente: Instituto Nacional de Estadística e Informática (2025). Demografía empresarial en el Perú, IV trimestre 2024. 
 
-`https://www.gob.pe/institucion/inei/informes-publicaciones/6550169-demografia-empresarial-en-el-peru-iv-trimestre-2024`
+<https://www.gob.pe/institucion/inei/informes-publicaciones/6550169-demografia-empresarial-en-el-peru-iv-trimestre-2024>
 
 ### Relación con los User Personas
 

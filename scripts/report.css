@@ -24,3 +24,16 @@ table { table-layout: auto; width: 100%; max-width: 100%; }
 td:not(:first-child), th:not(:first-child) { overflow-wrap: anywhere; word-break: break-word; }
 img, svg, video, iframe { max-width: 100% !important; height: auto; }
 td:nth-child(2), th:nth-child(2) { min-width: 5.5em; }
+/* Enlaces negros y clicables para el informe */
+a,
+a:link,
+a:visited {
+    color: #222222 !important;
+    text-decoration: none !important;
+}
+
+/* Ajuste de enlaces largos en las tablas */
+table td {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}

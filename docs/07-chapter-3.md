@@ -87,11 +87,50 @@ Nota sobre roles: SmartStock cuenta con un único actor real, el Store Owner/Man
 
 ## 3.2. Impact Mapping
 
-El Impact Mapping de SmartStock relaciona las metas del negocio con las personas, los cambios esperados en su comportamiento, los entregables y las historias de usuario.
-Business Goals (¿Por qué?): Se mantienen cuatro metas propuestas: alcanzar información consistente entre el stock físico y registrado en el 80 % de los productos monitoreados durante los primeros tres meses de cada negocio (BG1); lograr que el 80 % de los usuarios considere que las alertas permiten anticipar la reposición durante su primer mes de uso (BG2); y alcanzar 300 minimarkets y 150 bodegas como negocios activos durante los primeros seis meses de operación (BG3 y BG4). Estas metas orientan la evaluación futura y no representan resultados alcanzados.
-Actors (¿Quiénes?): Yngrid Ruiz representa a los propietarios y administradores de minimarkets; Lincoln Bruno, a los propietarios y administradores de bodegas de barrio.
-Impacts (¿Cómo?): Se busca que los usuarios revisen las alertas y gestionen la reposición antes de que los productos se agoten, registren sus ventas y la recepción de compras, y consulten los movimientos de inventario. Para minimarkets, se contempla también revisar los sensores y las discrepancias entre el stock físico y registrado. La comunicación de la propuesta de valor apoya la decisión de registrarse.
-Deliverables (¿Qué?): Monitoreo de sensores, configuración de umbrales y notificaciones, comparación de inventario para minimarkets y Landing Page. Se incorporan el registro y consulta de compras y ventas, y la gestión de proveedores (US26–US31), junto con el inicio de una compra desde una alerta de stock bajo (US32). Las ventas descuentan el stock registrado; las compras lo aumentan al confirmar su recepción.
+El Impact Mapping de SmartStock relaciona las metas del negocio con los actores involucrados, los cambios esperados en su comportamiento, los entregables y las historias de usuario. Esta estructura permite visualizar cómo las funcionalidades propuestas contribuyen al cumplimiento de los objetivos estratégicos del producto.
+
+### Business Goals (¿Por qué?)
+
+Se mantienen cuatro metas de negocio propuestas:
+
+- **BG1:** Alcanzar información consistente entre el stock físico y registrado en el 80 % de los productos monitoreados durante los primeros tres meses de cada negocio.
+- **BG2:** Lograr que el 80 % de los usuarios considere que las alertas permiten anticipar la reposición durante su primer mes de uso.
+- **BG3:** Alcanzar 300 minimarkets como negocios activos durante los primeros seis meses de operación.
+- **BG4:** Alcanzar 150 bodegas como negocios activos durante los primeros seis meses de operación.
+
+Estas metas orientan la evaluación futura del producto y no representan resultados alcanzados.
+
+### Actors (¿Quiénes?)
+
+Se identifican los siguientes actores principales:
+
+- **Yngrid Ruiz:** Representa a los propietarios y administradores de minimarkets.
+- **Lincoln Bruno:** Representa a los propietarios y administradores de bodegas de barrio.
+
+### Impacts (¿Cómo?)
+
+Se busca generar los siguientes cambios en el comportamiento de los usuarios:
+
+- Revisar las alertas y gestionar la reposición antes de que los productos se agoten.
+- Registrar las ventas y la recepción de compras.
+- Consultar los movimientos de inventario para mantener un mejor control de las existencias.
+- Revisar los sensores y las discrepancias entre el stock físico y registrado, especialmente en los minimarkets.
+- Comprender la propuesta de valor de SmartStock y utilizar la Landing Page como medio para decidir si desean registrarse.
+
+### Deliverables (¿Qué?)
+
+Para alcanzar los impactos esperados, SmartStock contempla los siguientes entregables:
+
+- **Monitoreo de inventario:** integración de sensores y comparación entre el stock físico y registrado.
+- **Gestión de alertas:** configuración de umbrales mínimos y envío de notificaciones cuando los productos presentan niveles bajos de stock.
+- **Gestión de compras y ventas:** registro y consulta de operaciones para mantener actualizado el inventario.
+- **Gestión de proveedores:** funcionalidades para registrar y consultar proveedores.
+- **Reposición de productos:** posibilidad de iniciar una compra desde una alerta de stock bajo (US32).
+- **Landing Page:** presentación de la propuesta de valor del producto y apoyo al proceso de registro.
+
+Asimismo, se incorporan las historias de usuario **US26–US31**, relacionadas con el registro y consulta de compras y ventas, y la gestión de proveedores.
+
+Las ventas descuentan las existencias del stock registrado, mientras que las compras incrementan dicho stock al confirmar su recepción.
 
 **Figura 15**
 
@@ -120,7 +159,7 @@ Las 32 User Stories y las 15 Technical Stories fueron organizadas en el Product 
 Como evidencia de la organización y gestión del Product Backlog, se presenta a continuación la captura del tablero utilizado en Trello y el enlace de acceso correspondiente.
 
 **Enlace del Product Backlog en Trello:**
-`https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello`
+<https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello>
 
 **Figura 16**
 

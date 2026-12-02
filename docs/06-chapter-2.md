@@ -28,7 +28,7 @@ A diferencia de SmartStock, Alegra se concentra principalmente en el registro di
 - **Fuente:** Alegra Perú.
 - **URL de costos:** Planes de Alegra Punto de Venta
 
-`https://www.alegra.com/peru/punto-venta/precios/`
+<https://www.alegra.com/peru/punto-venta/precios/>
 
 ### Vendty
 
@@ -45,7 +45,7 @@ Vendty se enfoca principalmente en el registro transaccional y la gestión del p
 - **Fuente:** Vendty.
 - **URL de costos:** Planes de Vendty
 
-`https://www.vendty.com/precios`
+<https://www.vendty.com/precios>
 
 ### Microsoft Excel y registros manuales
 
@@ -67,7 +67,7 @@ SmartStock busca reducir estas limitaciones mediante el registro digital de movi
 - **Fuente:** Microsoft Perú.
 - **URL de costos:** Microsoft 365 Personal
 
-`https://www.microsoft.com/es-pe/microsoft-365/buy/microsoft-365-family`
+<https://www.microsoft.com/es-pe/microsoft-365/buy/microsoft-365-family>
 
 ### Trax Retail
 
@@ -87,7 +87,7 @@ Mientras Trax emplea principalmente visión computacional e inteligencia artific
 - **Fuente:** Trax Retail.
 - **URL de costos / contacto:** Trax Retail - Contacto
 
-`https://traxretail.com/es/get-in-touch/`
+<https://traxretail.com/es/get-in-touch/>
 
 ### Benchmark de precios
 
@@ -97,11 +97,13 @@ Mientras Trax emplea principalmente visión computacional e inteligencia artific
 
 | Solución | Precio de referencia | Moneda | Modalidad | Fecha de consulta | Fuente / URL |
 | --- | --- | --- | --- | --- | --- |
-| **Alegra POS** | Desde S/ 81.00/mes | PEN | Suscripción mensual o anual | 06/10/2026 | `https://www.alegra.com/peru/punto-venta/precios/` |
-| **Vendty** | Según plan publicado | Según mercado | Suscripción mensual o anual | 06/10/2026 | `https://www.vendty.com/precios` |
-| **Microsoft 365 Personal / Excel** | S/ 30.99/mes o S/ 308.99/año | PEN | Suscripción | 06/10/2026 | `https://www.microsoft.com/es-pe/microsoft-365/buy/microsoft-365-family` |
+| **Alegra POS** | Desde S/ 81.00/mes | PEN | Suscripción mensual o anual | 06/10/2026 | <https://www.alegra.com/peru/punto-venta/precios/> |
+| **Vendty** | Según plan publicado | Según mercado | Suscripción mensual o anual | 06/10/2026 | <https://www.vendty.com/precios> |
+| **Microsoft 365 Personal / Excel** | S/ 30.99/mes o S/ 308.99/año | PEN | Suscripción | 06/10/2026 | <https://www.microsoft.com/es-pe/microsoft-365/buy/microsoft-365-family> |
 | **Registros manuales** | Sin costo directo de software | — | Manual | 06/10/2026 | Alternativa tradicional |
-| **Trax Retail** | No publicado | — | Cotización personalizada | 06/10/2026 | `https://traxretail.com/es/get-in-touch/` |
+| **Trax Retail** | No publicado | — | Cotización personalizada | 06/10/2026 | <https://traxretail.com/es/get-in-touch/> |
+
+*Nota. Elaboración propia.*
 
 A partir del benchmark se observa que las soluciones dirigidas a pequeños negocios utilizan principalmente modelos de suscripción, mientras que las soluciones empresariales como Trax Retail requieren cotización personalizada. SmartStock busca diferenciarse al integrar la gestión digital del inventario con el monitoreo físico mediante sensores IoT, orientándose específicamente a bodegas y minimarkets.
 
@@ -627,7 +629,7 @@ Para el desarrollo del Big Picture Event Storming se aplicó la guía Step-by-St
 - Close
 
 Enlace al tablero de Miro:
-`https://miro.com/welcomeonboard/UHk1SzhpUVZrN1hGMDFlMnpHa2NUOUJMbHBId2xlc2YydGhaYmxUcC96S2hnOWpMWmdwaUVkbGRMWHFlSkhiS0t2TXR6V0JXWEhDU0JKWUNhRWFWRncyeXpmaS84aTEyUHJyU1VmcDNrWWhLd1BTZ09xNlphNUFlVWsxb1h1UXVNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=472690857440`
+<https://miro.com/welcomeonboard/UHk1SzhpUVZrN1hGMDFlMnpHa2NUOUJMbHBId2xlc2YydGhaYmxUcC96S2hnOWpMWmdwaUVkbGRMWHFlSkhiS0t2TXR6V0JXWEhDU0JKWUNhRWFWRncyeXpmaS84aTEyUHJyU1VmcDNrWWhLd1BTZ09xNlphNUFlVWsxb1h1UXVNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=472690857440>
 
 **Figura 14**
 
