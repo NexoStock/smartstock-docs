@@ -3,7 +3,7 @@
 
 **Repositorio de la documentación del proyecto:**
 
-`https://github.com/NexoStock/smartstock-docs.git`
+<https://github.com/NexoStock/smartstock-docs.git>
 
 En esta sección se presentan las evidencias del trabajo colaborativo realizado por los integrantes de NexoStock durante el desarrollo de SmartStock. Se documenta la evolución de las contribuciones al repositorio del informe a lo largo de las entregas AV1, TB1, AV2 y TB2.
 
